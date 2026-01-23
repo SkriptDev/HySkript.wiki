@@ -3,11 +3,14 @@
    - `[on] load[ing]`
 - **ContextValues**:
    - `context-sender`
-### Event: EvtPlayerJoin
+### Event: Player Join/Quit
+- **Description**:
+  Events triggered when a player joins or quits the server.
 - **Patterns**:
    - `[on] player connect`
    - `[on] player ready`
    - `[on] player quit`
+- **Since**: INSERT VERSION
 - **ContextValues**:
    - `context-player`
 ### Event: EvtAtTime

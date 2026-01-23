@@ -1,6 +1,13 @@
-### Effect: EffSendMessage
+### Effect: Send Message
+- **Description**:
+  Sends a message to a command sender such as a player or the console.
 - **Patterns**:
    - `send [message[s]] %strings% [to %-commandSenders%]`
+- **Examples**:  
+```applescript
+send "Welcome to the server" to player
+```
+- **Since**: INSERT VERSION
 ### Effect: EffAsk
 - **Patterns**:
    - `(ask [for] [input]|input) %string%`

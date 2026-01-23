@@ -1,35 +1,133 @@
-### Expression: ExprInventory
-- **Patterns**:
-   - `inventory of %livingEntity%`
-- **Return Type**: inventories
-
-### Expression: ExprItemStack
-- **Patterns**:
-   - `item[ ]stack of %item%`
-- **Return Type**: itemstacks
-
 ### Expression: ExprClassInfoOf
 - **Patterns**:
    - `class[ ]info of %objects%`
 - **Return Type**: string
 
-### Expression: ExprStringCase
+### Expression: Inventory
+- **Description**:
+  Returns the inventory of a living entity.
 - **Patterns**:
-   - `%strings% in (1:upper|2:lower)[ ]case`
-   - `(1:upper|2:lower)[ ]case %strings%`
-   - `capitali(s|z)e[d] %strings%`
-   - `%strings% in [(0:lenient|3:strict) ](proper|title)[ ]case`
-   - `[(0:lenient|3:strict) ](proper|title)[ ]case %strings%`
-   - `%strings% in [(0:lenient|3:strict) ]camel[ ]case`
-   - `[(0:lenient|3:strict) ]camel[ ]case %strings%`
-   - `%strings% in [(0:lenient|3:strict) ]pascal[ ]case`
-   - `[(0:lenient|3:strict) ]pascal[ ]case %strings%`
-   - `%strings% in [(1:upper|2:lower|1:capital|1:screaming)[ ]]snake[ ]case`
-   - `[(1:upper|2:lower|1:capital|1:screaming)[ ]]snake[ ]case %strings%`
-   - `%strings% in [(1:upper|2:lower|1:capital)[ ]]kebab[ ]case`
-   - `[(1:upper|2:lower|1:capital)[ ]]kebab[ ]case %strings%`
-   - `(reverse[d]|mirror[ed]) %string%`
+   - `inventory of %livingEntity%`
+- **Examples**:  
+```applescript
+set {_inv} to inventory of player
+```
+- **Since**: INSERT VERSION
+- **Return Type**: inventories
+
+### Expression: World
+- **Description**:
+  Get a world by name or UUID.
+- **Patterns**:
+   - `world [(named|with uuid|from)] %string/uuid%`
+- **Examples**:  
+```applescript
+set {_world} to world "default"
+```
+- **Since**: INSERT VERSION
+- **Return Type**: worlds
+
+### Expression: ItemStack
+- **Description**:
+  Create a new itemstack from an item.
+- **Patterns**:
+   - `[new] item[ ]stack of [%-number% of] %item%`
+- **Examples**:  
+```applescript
+set {_stack} to itemstack of Food_Fish_Grilled
+add itemstack of 3 of Food_Fish_Grilled to inventory of player
+```
+- **Since**: INSERT VERSION
+- **Return Type**: itemstacks
+
+### Expression: Item Type
+- **Description**:
+  Returns the item type of an itemstack.
+- **Patterns**:
+   - `%itemstack%'[s] item[[ ]type]`
+   - `[the] item[[ ]type] of %itemstack%`
+- **Examples**:  
+```applescript
+set {_item} to itemtype of {_item}
+```
+- **Since**: INSERT VERSION
+- **Return Type**: items
+
+### Expression: Name of Object
+- **Description**:
+  Returns the name of an object.
+  Currently supports players, entities, and worlds.
+- **Patterns**:
+   - `%object%'[s] name[s]`
+   - `[the] name[s] of %object%`
+- **Examples**:  
+```applescript
+set {_name} to name of player
+set {_w} to name of world of player
+```
+- **Since**: INSERT VERSION
 - **Return Type**: strings
+
+### Expression: UUID - Random
+- **Description**:
+  Generates a random UUID.
+- **Patterns**:
+   - `random uuid`
+- **Examples**:  
+```applescript
+set {_uuid} to random uuid
+```
+- **Since**: INSERT VERSION
+- **Return Type**: uuids
+
+### Expression: World of Entity
+- **Description**:
+  Returns the world of an entity.
+- **Patterns**:
+   - `%entities%'[s] world`
+   - `[the] world of %entities%`
+- **Examples**:  
+```applescript
+set {_world} to world of context-player
+```
+- **Since**: INSERT VERSION
+- **Return Type**: worlds
+
+### Expression: UUID of Object
+- **Description**:
+  Get the UUID of a player, entity, or world.
+- **Patterns**:
+   - `%objects%'[s] uuid`
+   - `[the] uuid of %objects%`
+- **Examples**:  
+```applescript
+set {_uuid} to uuid of {_player}
+```
+- **Since**: INSERT VERSION
+- **Return Type**: uuids
+
+### Expression: ExprBinaryMathFunctions
+- **Patterns**:
+   - `log[arithm] [base] %number% of %number%`
+   - `root %number% of %number%`
+- **Return Type**: number
+
+### Expression: ExprDurationSinceUntil
+- **Patterns**:
+   - `[the] (duration|time) [passed] since [date] %date%`
+   - `[the] (duration|time) (until|till) [date] %date%`
+- **Return Type**: duration
+
+### Expression: ExprColorValues
+- **Patterns**:
+   - `%colors%'[s] (0:hex[adecimal]|1:red|2:green|3:blue|4:alpha) value`
+   - `[the] (0:hex[adecimal]|1:red|2:green|3:blue|4:alpha) value of %colors%`
+- **Return Type**: objects
+
+### Expression: ExprDateFormatted
+- **Patterns**:
+   - `[date] %date% formatted as %string%`
+- **Return Type**: string
 
 ### Expression: Random Number
 - **Description**:
@@ -45,23 +143,21 @@ set {_random} to random number between 10.5 and 20.5
 - **Since**: INSERT VERSION
 - **Return Type**: number
 
-### Expression: CondExprMatch
+### Expression: ExprWhether
 - **Patterns**:
-   - `%strings% [(1:do[es](n't| not))] [(2:part[ial]ly)] match[es] %strings%`
+   - `whether %~=boolean%`
 - **Return Type**: boolean
 
-### Expression: CondExprStartsEnds
+### Expression: CondExprIsDivisible
 - **Patterns**:
-   - `%strings% (0:start|1:end)[s] with %strings%`
-   - `%strings% do[es](n't| not) (0:start|1:end) with %strings%`
+   - `%numbers% (is|are) divisible by %integer%`
+   - `%numbers% (is|are)( not|n't) divisible by %integer%`
 - **Return Type**: boolean
 
-### Expression: ExprMutableList
+### Expression: ExprColorFromHex
 - **Patterns**:
-   - `reverse[d] %objects%`
-   - `shuffle[d] %objects%`
-   - `sort[ed] %objects%`
-- **Return Type**: objects
+   - `[the] color (from|of) [the] hex[adecimal] [value] %string%`
+- **Return Type**: color
 
 ### Expression: ExprPrimeNumber
 - **Patterns**:
@@ -77,62 +173,10 @@ set {_random} to random number between 10.5 and 20.5
    - `[all [[of] the]] [white[ ]]space char[acter]s in %strings%`
 - **Return Type**: strings
 
-### Expression: ExprParseAs
+### Expression: ExprSingleParameter
 - **Patterns**:
-   - `%string% parsed as %*type% [(using format|formatted as) %string%]`
+   - `[the] (input|parameter)`
 - **Return Type**: object
-
-### Expression: ExprDateInformation
-- **Patterns**:
-   - `[the] (0:year[s]|1:month[s]|2:day[s] (of|in) year|3:day[s] (of|in) month|4:day[s] (of|in) week|5:hour[s]|6:minute[s]|7:second[s]|8:milli[second][s]) (of|in) %date/time%`
-   - `[the] (0:era|1:month|2:(weekday|day [(of|in) week])) [name] (of|in) [date] %date%`
-- **Return Type**: object
-
-### Expression: CondExprIsPrime
-- **Patterns**:
-   - `%numbers% (is|are) [a] prime [number[s]]`
-   - `%numbers% (is|are)( not|n't) [a] prime [number[s]]`
-- **Return Type**: boolean
-
-### Expression: CondExprContains
-- **Patterns**:
-   - `%string% [(1:does(n't| not))] contain[s] %string%`
-   - `%objects% [(1:do[es](n't| not))] contain[s] %objects%`
-- **Return Type**: boolean
-
-### Expression: ExprTernary
-- **Patterns**:
-   - `%objects% if %=boolean%[,] (otherwise|else) %objects%`
-   - `%=boolean% ? %objects% : %objects%`
-- **Return Type**: objects
-
-### Expression: CondExprIsEmpty
-- **Patterns**:
-   - `%objects% (is|are)[(1:( not|n't))] empty`
-   - `%strings% (is|are)[(1:( not|n't))] [an] empty string[s]`
-- **Return Type**: boolean
-
-### Expression: ExprDefaultValue
-- **Patterns**:
-   - `%objects% (otherwise|?) %objects%`
-- **Return Type**: objects
-
-### Expression: LitTimeConstants
-- **Patterns**:
-   - `(0:noon|0:midday|1:midnight)`
-   - `%*integer% o'[ ]clock`
-- **Return Type**: time
-
-### Expression: CondExprIsDivisible
-- **Patterns**:
-   - `%numbers% (is|are) divisible by %integer%`
-   - `%numbers% (is|are)( not|n't) divisible by %integer%`
-- **Return Type**: boolean
-
-### Expression: ExprColorFromHex
-- **Patterns**:
-   - `[the] color (from|of) [the] hex[adecimal] [value] %string%`
-- **Return Type**: color
 
 ### Expression: LitScriptName
 - **Patterns**:
@@ -140,34 +184,40 @@ set {_random} to random number between 10.5 and 20.5
    - `name of [the] script`
 - **Return Type**: string
 
-### Expression: ExprWhether
+### Expression: ExprDateTimestamp
 - **Patterns**:
-   - `whether %~=boolean%`
-- **Return Type**: boolean
+   - `[date] %date%'[s] [(1:unix)] timestamp`
+   - `[the] [(1:unix)] timestamp of [date] %date%`
+- **Return Type**: numbers
 
-### Expression: ExprDateFromUnix
+### Expression: ExprDateInformation
 - **Patterns**:
-   - `[the] date (from|of) [the] [(1:unix)] timestamp %integer%`
-- **Return Type**: date
+   - `[the] (0:year[s]|1:month[s]|2:day[s] (of|in) year|3:day[s] (of|in) month|4:day[s] (of|in) week|5:hour[s]|6:minute[s]|7:second[s]|8:milli[second][s]) (of|in) %date/time%`
+   - `[the] (0:era|1:month|2:(weekday|day [(of|in) week])) [name] (of|in) [date] %date%`
+- **Return Type**: object
 
-### Expression: ExprStringSplitJoin
+### Expression: ExprNumberConvertBase
 - **Patterns**:
-   - `(concat[enate]|join) %strings% [(with|using|by) [[the] delimiter] %string%]`
-   - `(split %string%|%string% split) (at|using|by) [[the] (delimiter|1:regex [pattern])] %string%`
-   - `(split %string%|%string% split) (using|every) %integer% [char[acter][s]]`
+   - `%integers% [converted] to (2:binary|8:octal|16:hex[adecimal]|64:base[ ]64|custom:base %integer%)`
+   - `(2:binary|8:octal|10:decimal|16:hex[adecimal]|64:base[ ]64) %strings% [converted] to (2:binary|8:octal|10:decimal|16:hex[adecimal]|64:base[ ]64|custom:base %integer%)`
 - **Return Type**: strings
 
-### Expression: ExprSubstring
+### Expression: CondExprIsSet
 - **Patterns**:
-   - `[the] (part|sub[ ](text|string)) of %string% (between|from) [(ind(ex[es]|ices)|char[acter][s])] %integer% (and|to) [(index|char[acter])] %integer%`
-   - `[the] (0:first|1:last) [%integer%] char[acter][s] (of|in) %string%`
-   - `[the] %integer% (0:first|1:last) char[acter]s (of|in) %string%`
-- **Return Type**: string
+   - `%~objects% (is|are) set`
+   - `%~objects% (is|are)( not|n't) set`
+- **Return Type**: boolean
 
-### Expression: ExprDateTodayAt
+### Expression: ExprColorFromRGB
 - **Patterns**:
-   - `today [at %time%]`
-- **Return Type**: date
+   - `[the] color (from|of) [the] rgb[a] [value] %integers%`
+- **Return Type**: color
+
+### Expression: CondExprDateCompare
+- **Patterns**:
+   - `%dates% (was|were)( more|(n't| not) less) than %duration% [ago]`
+   - `%dates% (was|were)((n't| not) more| less) than %duration% [ago]`
+- **Return Type**: boolean
 
 ### Expression: ExprUnaryMathFunctions
 - **Patterns**:
@@ -190,11 +240,62 @@ set {_random} to random number between 10.5 and 20.5
    - `ln %number%`
 - **Return Type**: number
 
-### Expression: CondExprDateCompare
+### Expression: CondExprContains
 - **Patterns**:
-   - `%dates% (was|were)( more|(n't| not) less) than %duration% [ago]`
-   - `%dates% (was|were)((n't| not) more| less) than %duration% [ago]`
+   - `%string% [(1:does(n't| not))] contain[s] %string%`
+   - `%objects% [(1:do[es](n't| not))] contain[s] %objects%`
 - **Return Type**: boolean
+
+### Expression: ExprStringCase
+- **Patterns**:
+   - `%strings% in (1:upper|2:lower)[ ]case`
+   - `(1:upper|2:lower)[ ]case %strings%`
+   - `capitali(s|z)e[d] %strings%`
+   - `%strings% in [(0:lenient|3:strict) ](proper|title)[ ]case`
+   - `[(0:lenient|3:strict) ](proper|title)[ ]case %strings%`
+   - `%strings% in [(0:lenient|3:strict) ]camel[ ]case`
+   - `[(0:lenient|3:strict) ]camel[ ]case %strings%`
+   - `%strings% in [(0:lenient|3:strict) ]pascal[ ]case`
+   - `[(0:lenient|3:strict) ]pascal[ ]case %strings%`
+   - `%strings% in [(1:upper|2:lower|1:capital|1:screaming)[ ]]snake[ ]case`
+   - `[(1:upper|2:lower|1:capital|1:screaming)[ ]]snake[ ]case %strings%`
+   - `%strings% in [(1:upper|2:lower|1:capital)[ ]]kebab[ ]case`
+   - `[(1:upper|2:lower|1:capital)[ ]]kebab[ ]case %strings%`
+   - `(reverse[d]|mirror[ed]) %string%`
+- **Return Type**: strings
+
+### Expression: ExprLoopValue
+- **Patterns**:
+   - `[the] loop-<.+>`
+- **Return Type**: object
+
+### Expression: ExprTernary
+- **Patterns**:
+   - `%objects% if %=boolean%[,] (otherwise|else) %objects%`
+   - `%=boolean% ? %objects% : %objects%`
+- **Return Type**: objects
+
+### Expression: ExprVariableIndices
+- **Patterns**:
+   - `[all [[of] the]] ind(exes|ices) of %^objects%`
+- **Return Type**: strings
+
+### Expression: CondExprIsEmpty
+- **Patterns**:
+   - `%objects% (is|are)[(1:( not|n't))] empty`
+   - `%strings% (is|are)[(1:( not|n't))] [an] empty string[s]`
+- **Return Type**: boolean
+
+### Expression: LitTimeConstants
+- **Patterns**:
+   - `(0:noon|0:midday|1:midnight)`
+   - `%*integer% o'[ ]clock`
+- **Return Type**: time
+
+### Expression: ExprAnswer
+- **Patterns**:
+   - `[the] [last] (answer|response)`
+- **Return Type**: string
 
 ### Expression: CondExprCompare
 - **Patterns**:
@@ -208,21 +309,52 @@ set {_random} to random number between 10.5 and 20.5
    - `[(1:neither)] %objects% [(8:each)] ((is|are) [(8:each)] [(equal to|the same as)]|=[=]) %objects% [(0x10:(each|0x18:respectively))]`
 - **Return Type**: boolean
 
-### Expression: ExprAmount
+### Expression: ExprRange
 - **Patterns**:
-   - `%~objects%'[s] [(1:recursive)] (amount|number|size)`
-   - `[the] [(1:recursive)] (amount|number|size) of %~objects%`
-- **Return Type**: numbers
+   - `[the] range from %object% to %object%`
+- **Return Type**: objects
 
-### Expression: ExprVariableIndices
+### Expression: ExprStringSplitJoin
 - **Patterns**:
-   - `[all [[of] the]] ind(exes|ices) of %^objects%`
+   - `(concat[enate]|join) %strings% [(with|using|by) [[the] delimiter] %string%]`
+   - `(split %string%|%string% split) (at|using|by) [[the] (delimiter|1:regex [pattern])] %string%`
+   - `(split %string%|%string% split) (using|every) %integer% [char[acter][s]]`
 - **Return Type**: strings
 
-### Expression: ExprDateFormatted
+### Expression: ExprSubstring
 - **Patterns**:
-   - `[date] %date% formatted as %string%`
+   - `[the] (part|sub[ ](text|string)) of %string% (between|from) [(ind(ex[es]|ices)|char[acter][s])] %integer% (and|to) [(index|char[acter])] %integer%`
+   - `[the] (0:first|1:last) [%integer%] char[acter][s] (of|in) %string%`
+   - `[the] %integer% (0:first|1:last) char[acter]s (of|in) %string%`
 - **Return Type**: string
+
+### Expression: ExprStringOccurrence
+- **Patterns**:
+   - `[the] (0:first|1:last) occurrence of %string% in %string%`
+- **Return Type**: number
+
+### Expression: ExprDateNow
+- **Patterns**:
+   - `(0:yesterday|1:now|2:tomorrow)`
+- **Return Type**: date
+
+### Expression: ExprMutableList
+- **Patterns**:
+   - `reverse[d] %objects%`
+   - `shuffle[d] %objects%`
+   - `sort[ed] %objects%`
+- **Return Type**: objects
+
+### Expression: CondExprIsPrime
+- **Patterns**:
+   - `%numbers% (is|are) [a] prime [number[s]]`
+   - `%numbers% (is|are)( not|n't) [a] prime [number[s]]`
+- **Return Type**: boolean
+
+### Expression: ExprDifference
+- **Patterns**:
+   - `[the] difference (between|of) %object% and %object%`
+- **Return Type**: object
 
 ### Expression: ExprDateAgoLater
 - **Patterns**:
@@ -230,86 +362,30 @@ set {_random} to random number between 10.5 and 20.5
    - `%duration% (later|in the future|(from|after) [the] [date] %date%)`
 - **Return Type**: date
 
-### Expression: ExprDateNow
+### Expression: ExprDefaultValue
 - **Patterns**:
-   - `(0:yesterday|1:now|2:tomorrow)`
+   - `%objects% (otherwise|?) %objects%`
+- **Return Type**: objects
+
+### Expression: CondExprStartsEnds
+- **Patterns**:
+   - `%strings% (0:start|1:end)[s] with %strings%`
+   - `%strings% do[es](n't| not) (0:start|1:end) with %strings%`
+- **Return Type**: boolean
+
+### Expression: ExprDateTodayAt
+- **Patterns**:
+   - `today [at %time%]`
 - **Return Type**: date
 
-### Expression: ExecExprListOperators
+### Expression: ExprDateFromUnix
 - **Patterns**:
-   - `extract [the] (0:last|1:first|2:%integer%(st|nd|rd|th)) element out [of] %objects%`
-   - `pop %objects%`
-   - `(shift|poll) %objects%`
-   - `splice %objects% (0:from %integer% to %integer%|1:starting (at|from) %integer%|2:up to %integer%) [[with] step %integer%]`
-- **Return Type**: objects
+   - `[the] date (from|of) [the] [(1:unix)] timestamp %integer%`
+- **Return Type**: date
 
-### Expression: ExprLoopValue
+### Expression: LitMathConstants
 - **Patterns**:
-   - `[the] loop-<.+>`
-- **Return Type**: object
-
-### Expression: ExprNumberConvertBase
-- **Patterns**:
-   - `%integers% [converted] to (2:binary|8:octal|16:hex[adecimal]|64:base[ ]64|custom:base %integer%)`
-   - `(2:binary|8:octal|10:decimal|16:hex[adecimal]|64:base[ ]64) %strings% [converted] to (2:binary|8:octal|10:decimal|16:hex[adecimal]|64:base[ ]64|custom:base %integer%)`
-- **Return Type**: strings
-
-### Expression: ExprStringOccurrence
-- **Patterns**:
-   - `[the] (0:first|1:last) occurrence of %string% in %string%`
-- **Return Type**: number
-
-### Expression: ExprDurationSinceUntil
-- **Patterns**:
-   - `[the] (duration|time) [passed] since [date] %date%`
-   - `[the] (duration|time) (until|till) [date] %date%`
-- **Return Type**: duration
-
-### Expression: ExprAnswer
-- **Patterns**:
-   - `[the] [last] (answer|response)`
-- **Return Type**: string
-
-### Expression: ExprBinaryMathFunctions
-- **Patterns**:
-   - `log[arithm] [base] %number% of %number%`
-   - `root %number% of %number%`
-- **Return Type**: number
-
-### Expression: ExprLength
-- **Patterns**:
-   - `%string%'[s] length`
-   - `[the] length of %string%`
-- **Return Type**: numbers
-
-### Expression: ExprSingleParameter
-- **Patterns**:
-   - `[the] (input|parameter)`
-- **Return Type**: object
-
-### Expression: ExprDateTimestamp
-- **Patterns**:
-   - `[date] %date%'[s] [(1:unix)] timestamp`
-   - `[the] [(1:unix)] timestamp of [date] %date%`
-- **Return Type**: numbers
-
-### Expression: ExprRange
-- **Patterns**:
-   - `[the] range from %object% to %object%`
-- **Return Type**: objects
-
-### Expression: ExprDifference
-- **Patterns**:
-   - `[the] difference (between|of) %object% and %object%`
-- **Return Type**: object
-
-### Expression: ExprArithmeticOperators
-- **Patterns**:
-   - `%number%[ ]+[ ]%number%`
-   - `%number%[ ]-[ ]%number%`
-   - `%number%[ ]*[ ]%number%`
-   - `%number%[ ]/[ ]%number%`
-   - `%number%[ ]^[ ]%number%`
+   - `(0:pi|1:e|2:phi)`
 - **Return Type**: number
 
 ### Expression: ExprElement
@@ -320,33 +396,20 @@ set {_random} to random number between 10.5 and 20.5
    - `%objects%[%integer%]`
 - **Return Type**: object
 
-### Expression: LitMathConstants
+### Expression: ExprLength
 - **Patterns**:
-   - `(0:pi|1:e|2:phi)`
+   - `%string%'[s] length`
+   - `[the] length of %string%`
+- **Return Type**: numbers
+
+### Expression: ExprArithmeticOperators
+- **Patterns**:
+   - `%number%[ ]+[ ]%number%`
+   - `%number%[ ]-[ ]%number%`
+   - `%number%[ ]*[ ]%number%`
+   - `%number%[ ]/[ ]%number%`
+   - `%number%[ ]^[ ]%number%`
 - **Return Type**: number
-
-### Expression: ExprStringCharAt
-- **Patterns**:
-   - `[the] char[acter][s] at [(ind(ex[es]|ices)|pos[ition][s])] %integers% (of|in) %string%`
-- **Return Type**: strings
-
-### Expression: ExecExprReplace
-- **Patterns**:
-   - `replace [(0:all|0:every|1:[the] first|2:[the] last)] [(regex:regex [pattern[s]])] %strings% in %strings% with %string%`
-   - `replace [(0:all|0:every|1:[the] first|2:[the] last)] [(regex:regex [pattern[s]])] %strings% with %string% in %strings%`
-- **Return Type**: strings
-
-### Expression: ExprColorValues
-- **Patterns**:
-   - `%colors%'[s] (0:hex[adecimal]|1:red|2:green|3:blue|4:alpha) value`
-   - `[the] (0:hex[adecimal]|1:red|2:green|3:blue|4:alpha) value of %colors%`
-- **Return Type**: objects
-
-### Expression: CondExprIsSet
-- **Patterns**:
-   - `%~objects% (is|are) set`
-   - `%~objects% (is|are)( not|n't) set`
-- **Return Type**: boolean
 
 ### Expression: ExprBooleanOperators
 - **Patterns**:
@@ -355,8 +418,38 @@ set {_random} to random number between 10.5 and 20.5
    - `%=boolean% (and|&&) %=boolean%`
 - **Return Type**: boolean
 
-### Expression: ExprColorFromRGB
+### Expression: ExprParseAs
 - **Patterns**:
-   - `[the] color (from|of) [the] rgb[a] [value] %integers%`
-- **Return Type**: color
+   - `%string% parsed as %*type% [(using format|formatted as) %string%]`
+- **Return Type**: object
+
+### Expression: ExecExprListOperators
+- **Patterns**:
+   - `extract [the] (0:last|1:first|2:%integer%(st|nd|rd|th)) element out [of] %objects%`
+   - `pop %objects%`
+   - `(shift|poll) %objects%`
+   - `splice %objects% (0:from %integer% to %integer%|1:starting (at|from) %integer%|2:up to %integer%) [[with] step %integer%]`
+- **Return Type**: objects
+
+### Expression: ExprAmount
+- **Patterns**:
+   - `%~objects%'[s] [(1:recursive)] (amount|number|size)`
+   - `[the] [(1:recursive)] (amount|number|size) of %~objects%`
+- **Return Type**: numbers
+
+### Expression: ExprStringCharAt
+- **Patterns**:
+   - `[the] char[acter][s] at [(ind(ex[es]|ices)|pos[ition][s])] %integers% (of|in) %string%`
+- **Return Type**: strings
+
+### Expression: CondExprMatch
+- **Patterns**:
+   - `%strings% [(1:do[es](n't| not))] [(2:part[ial]ly)] match[es] %strings%`
+- **Return Type**: boolean
+
+### Expression: ExecExprReplace
+- **Patterns**:
+   - `replace [(0:all|0:every|1:[the] first|2:[the] last)] [(regex:regex [pattern[s]])] %strings% in %strings% with %string%`
+   - `replace [(0:all|0:every|1:[the] first|2:[the] last)] [(regex:regex [pattern[s]])] %strings% with %string% in %strings%`
+- **Return Type**: strings
 

@@ -91,6 +91,14 @@ coming soon
 - **Description**:
   Represents the Hytale server.
 - **Since**: INSERT VERSION
+### Type: UUID
+- **Description**:
+  Represents a UUID.
+- **Examples**:  
+```applescript
+set {_uuid} to uuid of {_player}
+```
+- **Since**: INSERT VERSION
 ### Type: Weather
 - **Description**:
   Represents the types of weather in the game.
