@@ -8,7 +8,7 @@
 - **Description**:
   Represents the groups of blocks in the game.
 - **Usage**:  
-[Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-Block Group)
+[Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-Block-Group)
 - **Since**: INSERT VERSION
 ### Type: BlockType
 - **Description**:
@@ -32,7 +32,7 @@ set {_block} to blocktype of block at player
 - **Description**:
   Represents the crafting recipes in the game.
 - **Usage**:  
-[Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-Crafting Recipe)
+[Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-Crafting-Recipe)
 - **Since**: INSERT VERSION
 ### Type: Damage Cause
 - **Description**:
@@ -50,7 +50,7 @@ bludgeoning, command, drowning, elemental, environment, environmental, fall, fir
 - **Description**:
   Represents the types of effects that can be applied to entities.
 - **Usage**:  
-[Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-Entity Effect)
+[Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-Entity-Effect)
 - **Since**: INSERT VERSION
 ### Type: Environment
 - **Description**:
@@ -115,7 +115,7 @@ set {_i} to itemstack of Food_Fish_Grilled
 - **Description**:
   Represents the type of NPCs in the game.
 - **Usage**:  
-[Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-NPC Role)
+[Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-NPC-Role)
 - **Examples**:  
 ```applescript
 coming soon
@@ -135,7 +135,7 @@ coming soon
 - **Description**:
   Represents the types of resources in the game, such as woods and stones.
 - **Usage**:  
-[Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-Resource Type)
+[Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-Resource-Type)
 - **Since**: INSERT VERSION
 ### Type: Server
 - **Description**:
@@ -145,7 +145,7 @@ coming soon
 - **Description**:
   Represents the types of sounds in the game.
 - **Usage**:  
-[Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-Sound Event)
+[Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-Sound-Event)
 - **Since**: INSERT VERSION
 ### Type: UUID
 - **Description**:
