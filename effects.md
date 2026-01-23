@@ -1,3 +1,13 @@
+### Effect: Broadcast
+- **Description**:
+  Broadcasts a message to all players in the server or in a specific world.
+- **Patterns**:
+   - `broadcast %strings% [(to|in) %worlds%]`
+- **Examples**:  
+```applescript
+broadcast "HELLO EVERYONE!!!"
+broadcast "Free Cheese At Spawn" in world named "default"
+```
 ### Effect: Send Message
 - **Description**:
   Sends a message to a command sender such as a player or the console.
@@ -6,6 +16,17 @@
 - **Examples**:  
 ```applescript
 send "Welcome to the server" to player
+```
+- **Since**: INSERT VERSION
+### Effect: Teleport
+- **Description**:
+  Teleport entities to a location.
+- **Patterns**:
+   - `teleport %entities% to %location%`
+- **Examples**:  
+```applescript
+teleport all players to {_location}
+teleport player to bed location of player
 ```
 - **Since**: INSERT VERSION
 ### Effect: EffAsk
