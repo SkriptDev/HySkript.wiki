@@ -1,6 +1,19 @@
+### Type: Biome
+- **Description**:
+  Represents the types of biomes in the game.
+- **Usage**:  
+<details>
+  <summary>Usages</summary>
+
+`
+arches, basic, basicforest, boreal1_hedera, boreal1_henges, cursebreakerkeyartbiome, default_flat, default_void, desert1_oasis, desert1_river, desert1_rocky, desert1_shore, desert1_stacks, dunes, example_cellnoise2d, example_curve_mapper, example_curve_remapping, example_fluid, example_mixer, example_mixer_gradient, example_multi_mixer_curve, example_multi_mixer_horizontal, example_prop, example_runtime, example_twist_crater, fake3dnoise, forestrivers, generaitve_boulders_sandstone, generative_arches, generative_boulders_chalk, generative_buildings, generative_pillars_marble_large, generative_pillars_marble_small, generative_ruins, generative_veins, glacial1_mountains, glacial1_river, interpolation_a, interpolation_b, islands_roots, mountains, oceans, plains1_deeproot, plains1_gorges, plains1_mountains, plains1_oak, plains1_river, plains1_shore, plateaus, reefs, rotten_pumpkin, runtime_defect, scifiblocklandscape, singleinstance_test, something, taiga1_mountains, taiga1_redwood, taiga1_redwood_2dcliffs, taiga1_river, taiga1_shore, vectorprovider, void, void_buffer, void_buffer_oasis, volcanic1_caldera, volcanic1_jungle, volcanic1_river, volcanic1_shore, zone4
+`
+</details>
+
+- **Since**: INSERT VERSION
 ### Type: BlockType
 - **Description**:
-  Represents the type of blocks in the game.
+  Represents the types of blocks in the game.
 - **Usage**:  
 <details>
   <summary>Usages</summary>
@@ -21,9 +34,12 @@ set {_block} to blocktype of block at player
   Represents any entity in the game, including players and mobs.
 - **Since**: INSERT VERSION
 ### Type: Inventory
+- **Description**:
+  Represents an inventory of an entity or block.
+- **Since**: INSERT VERSION
 ### Type: Item
 - **Description**:
-  Represents the type of items in the game.
+  Represents the types of items in the game.
 - **Usage**:  
 <details>
   <summary>Usages</summary>
@@ -46,7 +62,10 @@ set {_i} to itemstack of Food_Fish_Grilled
 set {_i} to itemstack of Food_Fish_Grilled
 ```
 - **Since**: INSERT VERSION
-### Type: Livingentity
+### Type: Living Entity
+- **Description**:
+  Represents any living entity in the game, including players and mobs.
+- **Since**: INSERT VERSION
 ### Type: NPC Role
 - **Description**:
   Represents the type of NPCs in the game.
@@ -65,6 +84,30 @@ coming soon
 ```
 - **Since**: INSERT VERSION
 ### Type: Player
+- **Description**:
+  Represents a player in the game.
+- **Since**: INSERT VERSION
+### Type: Server
+- **Description**:
+  Represents the Hytale server.
+- **Since**: INSERT VERSION
+### Type: Weather
+- **Description**:
+  Represents the types of weather in the game.
+- **Usage**:  
+<details>
+  <summary>Usages</summary>
+
+`
+blood_moon, cave_deep, cave_fog, cave_goblin, cave_shallow, cave_volcanic, creative_hub, dungeon_cursed_crypt, dungeon_cursed_crypt_graveyard, forgotten_temple, hedera_forest, poison_test, poisonlands_heavy, poisonlands_purpletwirl, poisonlands_red, portals_void_event_intense, portals_void_event_light, skylands_light, skylands_mushroom_forest_cloudy, skylands_mystic_forest_cloudy, skylands_rapid_marsh_cloudy_medium, skylands_rapid_marsh_stormy, skylands_rapids_marsh_cloudy_medium, skylands_sunny, terror_weather, unknown, void, zone1_autumn_forest_windy, zone1_azurewood_fireflies, zone1_cloudy_medium, zone1_foggy_light, zone1_gully, zone1_oak_forest_windy, zone1_rain, zone1_rain_light, zone1_storm, zone1_sunny, zone1_sunny_fireflies, zone1_swamp, zone1_swamp_foggy, zone1_swamp_rain, zone2_blazing_light, zone2_cloudy_heavy, zone2_cloudy_light, zone2_corrupted_oasis, zone2_corrupted_oasis_night, zone2_desert_haze, zone2_sand_storm, zone2_story_dungeon_exterior, zone2_story_dungeon_interior1, zone2_story_dungeon_interior_corrupted, zone2_sunny, zone2_thunder_storm, zone3_cave_deep, zone3_cave_shallow, zone3_cave_volcanic, zone3_cloudy_boreal, zone3_cloudy_light, zone3_cloudy_medium, zone3_hedera, zone3_northern_lights, zone3_rain, zone3_snow, zone3_snow_heavy, zone3_snow_storm, zone4_ashwastes, zone4_ashwastes_storm, zone4_caves_jungles, zone4_forest_burnt, zone4_forest_root, zone4_geyser, zone4_ghostforest, zone4_ghostforest_rain, zone4_lava_fields, zone4_light, zone4_ruined_city, zone4_spooky, zone4_storm, zone4_swamp_gloomy, zone4_swamp_storm, zone4_underground_jungle, zone4_underground_jungle_pink, zone4_underground_jungle_red, zone4_wastes, zone4_wastes_rain, zone4_wastes_rain_heavy
+`
+</details>
+
+- **Since**: INSERT VERSION
+### Type: World
+- **Description**:
+  Represents a world in the game.
+- **Since**: INSERT VERSION
 ### Type: Boolean
 ### Type: Color
 ### Type: Date
