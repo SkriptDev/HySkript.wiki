@@ -1,15 +1,16 @@
-### Expression: World of Entity
+### Expression: All Players
 - **Description**:
-  Returns the world of an entity.  
+  Returns all players in the server or in a specific world.  
 - **Patterns**:
-   - `%entities%'[s] world`
-   - `[the] world of %entities%`
+   - `all players [in %world%]`
 - **Examples**:  
 ```applescript
-set {_world} to world of context-player
+broadcast "There are %size of all players% players online!"
+loop all players in world of player:
+loop all players:
+kill all players
 ```
-- **Since**: INSERT VERSION
-- **Return Type**: worlds
+- **Return Type**: players
 
 ### Expression: Block Type
 - **Description**:
@@ -25,6 +26,64 @@ if blocktype at vector3i(1,1,1) = rock_stone_brick:
 ```
 - **Since**: INSERT VERSION
 - **Return Type**: blockType
+
+### Expression: ExprClassInfoOf
+- **Patterns**:
+   - `class[ ]info of %objects%`
+- **Return Type**: string
+
+### Expression: Inventory
+- **Description**:
+  Returns the inventory of a living entity.  
+  An inventory can also be cleared.  
+- **Patterns**:
+   - `inventory of %livingEntity%`
+- **Examples**:  
+```applescript
+set {_inv} to inventory of player
+clear inventory of player
+```
+- **Since**: INSERT VERSION
+- **Return Type**: inventories
+
+### Expression: ItemStack
+- **Description**:
+  Create a new itemstack from an item.  
+- **Patterns**:
+   - `[new] item[ ]stack of [%-number% of] %item%`
+- **Examples**:  
+```applescript
+set {_stack} to itemstack of Food_Fish_Grilled
+add itemstack of 3 of Food_Fish_Grilled to inventory of player
+```
+- **Since**: INSERT VERSION
+- **Return Type**: itemstacks
+
+### Expression: Item Type
+- **Description**:
+  Returns the item type of an itemstack.  
+- **Patterns**:
+   - `%itemstack%'[s] item[[ ]type]`
+   - `[the] item[[ ]type] of %itemstack%`
+- **Examples**:  
+```applescript
+set {_item} to itemtype of {_item}
+```
+- **Since**: INSERT VERSION
+- **Return Type**: items
+
+### Expression: Location of Entity
+- **Description**:
+  Returns the location of an entity.  
+- **Patterns**:
+   - `%entities%'[s] location`
+   - `[the] location of %entities%`
+- **Examples**:  
+```applescript
+set {_loc} to location of context-player
+```
+- **Since**: INSERT VERSION
+- **Return Type**: locations
 
 ### Expression: Name of Object
 - **Description**:
@@ -66,35 +125,6 @@ set {_uuid} to random uuid
 - **Since**: INSERT VERSION
 - **Return Type**: uuids
 
-### Expression: World of Location
-- **Description**:
-  Returns the world of a location.  
-  The world of a location can also be set.  
-- **Patterns**:
-   - `%locations%'[s] world`
-   - `[the] world of %locations%`
-- **Examples**:  
-```applescript
-set {_world} to world of {_location}
-set world of {_loc} to world of player
-```
-- **Since**: INSERT VERSION
-- **Return Type**: worlds
-
-### Expression: All Players
-- **Description**:
-  Returns all players in the server or in a specific world.  
-- **Patterns**:
-   - `all players [in %world%]`
-- **Examples**:  
-```applescript
-broadcast "There are %size of all players% players online!"
-loop all players in world of player:
-loop all players:
-kill all players
-```
-- **Return Type**: players
-
 ### Expression: Vector3d
 - **Description**:
   Represents a vector in 3D space using doubles.  
@@ -109,45 +139,6 @@ set {_pos} to Vector3d(1.1, 2.5, 3)
 ```
 - **Since**: INSERT VERSION
 - **Return Type**: vector3d
-
-### Expression: Inventory
-- **Description**:
-  Returns the inventory of a living entity.  
-  An inventory can also be cleared.  
-- **Patterns**:
-   - `inventory of %livingEntity%`
-- **Examples**:  
-```applescript
-set {_inv} to inventory of player
-clear inventory of player
-```
-- **Since**: INSERT VERSION
-- **Return Type**: inventories
-
-### Expression: ItemStack
-- **Description**:
-  Create a new itemstack from an item.  
-- **Patterns**:
-   - `[new] item[ ]stack of [%-number% of] %item%`
-- **Examples**:  
-```applescript
-set {_stack} to itemstack of Food_Fish_Grilled
-add itemstack of 3 of Food_Fish_Grilled to inventory of player
-```
-- **Since**: INSERT VERSION
-- **Return Type**: itemstacks
-
-### Expression: World
-- **Description**:
-  Get a world by name or UUID.  
-- **Patterns**:
-   - `world [(named|with uuid|from)] %string/uuid%`
-- **Examples**:  
-```applescript
-set {_world} to world "default"
-```
-- **Since**: INSERT VERSION
-- **Return Type**: worlds
 
 ### Expression: Vector3f
 - **Description**:
@@ -164,11 +155,6 @@ set {_pos} to vector3f(1.1, 2.5, 3)
 - **Since**: INSERT VERSION
 - **Return Type**: vector3f
 
-### Expression: ExprClassInfoOf
-- **Patterns**:
-   - `class[ ]info of %objects%`
-- **Return Type**: string
-
 ### Expression: Vector3i
 - **Description**:
   Represents a vector in 3D space using integers.  
@@ -184,31 +170,315 @@ set {_pos} to vector3i(1, 2, 3)
 - **Since**: INSERT VERSION
 - **Return Type**: vector3i
 
-### Expression: Item Type
+### Expression: World
 - **Description**:
-  Returns the item type of an itemstack.  
+  Get a world by name or UUID.  
 - **Patterns**:
-   - `%itemstack%'[s] item[[ ]type]`
-   - `[the] item[[ ]type] of %itemstack%`
+   - `world [(named|with uuid|from)] %string/uuid%`
 - **Examples**:  
 ```applescript
-set {_item} to itemtype of {_item}
+set {_world} to world "default"
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: items
+- **Return Type**: worlds
 
-### Expression: Location of Entity
+### Expression: World of Entity
 - **Description**:
-  Returns the location of an entity.  
+  Returns the world of an entity.  
 - **Patterns**:
-   - `%entities%'[s] location`
-   - `[the] location of %entities%`
+   - `%entities%'[s] world`
+   - `[the] world of %entities%`
 - **Examples**:  
 ```applescript
-set {_loc} to location of context-player
+set {_world} to world of context-player
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: locations
+- **Return Type**: worlds
+
+### Expression: World of Location
+- **Description**:
+  Returns the world of a location.  
+  The world of a location can also be set.  
+- **Patterns**:
+   - `%locations%'[s] world`
+   - `[the] world of %locations%`
+- **Examples**:  
+```applescript
+set {_world} to world of {_location}
+set world of {_loc} to world of player
+```
+- **Since**: INSERT VERSION
+- **Return Type**: worlds
+
+
+
+
+
+
+
+
+
+
+### Expression: ExecExprListOperators
+- **Patterns**:
+   - `extract [the] (0:last|1:first|2:%integer%(st|nd|rd|th)) element out [of] %objects%`
+   - `pop %objects%`
+   - `(shift|poll) %objects%`
+   - `splice %objects% (0:from %integer% to %integer%|1:starting (at|from) %integer%|2:up to %integer%) [[with] step %integer%]`
+- **Return Type**: objects
+
+### Expression: ExecExprReplace
+- **Patterns**:
+   - `replace [(0:all|0:every|1:[the] first|2:[the] last)] [(regex:regex [pattern[s]])] %strings% in %strings% with %string%`
+   - `replace [(0:all|0:every|1:[the] first|2:[the] last)] [(regex:regex [pattern[s]])] %strings% with %string% in %strings%`
+- **Return Type**: strings
+
+### Expression: Amount
+- **Description**:
+  Returns the amount of elements in a given list.  
+- **Patterns**:
+   - `%~objects%'[s] [(1:recursive)] (amount|number|size)`
+   - `[the] [(1:recursive)] (amount|number|size) of %~objects%`
+- **Examples**:  
+```applescript
+set {_size} to size of {_var::*}
+if size of all players > 10:
+```
+- **Since**: INSERT VERSION
+- **Return Type**: numbers
+
+### Expression: ExprAnswer
+- **Patterns**:
+   - `[the] [last] (answer|response)`
+- **Return Type**: string
+
+### Expression: ExprArithmeticOperators
+- **Patterns**:
+   - `%number%[ ]+[ ]%number%`
+   - `%number%[ ]-[ ]%number%`
+   - `%number%[ ]*[ ]%number%`
+   - `%number%[ ]/[ ]%number%`
+   - `%number%[ ]^[ ]%number%`
+- **Return Type**: number
+
+### Expression: ExprBinaryMathFunctions
+- **Patterns**:
+   - `log[arithm] [base] %number% of %number%`
+   - `root %number% of %number%`
+- **Return Type**: number
+
+### Expression: ExprBooleanOperators
+- **Patterns**:
+   - `not %=boolean%`
+   - `%=boolean% (or|||) %=boolean%`
+   - `%=boolean% (and|&&) %=boolean%`
+- **Return Type**: boolean
+
+### Expression: ExprColorFromHex
+- **Patterns**:
+   - `[the] color (from|of) [the] hex[adecimal] [value] %string%`
+- **Return Type**: color
+
+### Expression: ExprColorFromRGB
+- **Patterns**:
+   - `[the] color (from|of) [the] rgb[a] [value] %integers%`
+- **Return Type**: color
+
+### Expression: ExprColorValues
+- **Patterns**:
+   - `%colors%'[s] (0:hex[adecimal]|1:red|2:green|3:blue|4:alpha) value`
+   - `[the] (0:hex[adecimal]|1:red|2:green|3:blue|4:alpha) value of %colors%`
+- **Return Type**: objects
+
+### Expression: ExprDateAgoLater
+- **Patterns**:
+   - `%duration% (ago|in the past|before [the] [date] %date%)`
+   - `%duration% (later|in the future|(from|after) [the] [date] %date%)`
+- **Return Type**: date
+
+### Expression: ExprDateFormatted
+- **Patterns**:
+   - `[date] %date% formatted as %string%`
+- **Return Type**: string
+
+### Expression: ExprDateFromUnix
+- **Patterns**:
+   - `[the] date (from|of) [the] [(1:unix)] timestamp %integer%`
+- **Return Type**: date
+
+### Expression: ExprDateInformation
+- **Patterns**:
+   - `[the] (0:year[s]|1:month[s]|2:day[s] (of|in) year|3:day[s] (of|in) month|4:day[s] (of|in) week|5:hour[s]|6:minute[s]|7:second[s]|8:milli[second][s]) (of|in) %date/time%`
+   - `[the] (0:era|1:month|2:(weekday|day [(of|in) week])) [name] (of|in) [date] %date%`
+- **Return Type**: object
+
+### Expression: ExprDateNow
+- **Patterns**:
+   - `(0:yesterday|1:now|2:tomorrow)`
+- **Return Type**: date
+
+### Expression: ExprDateTimestamp
+- **Patterns**:
+   - `[date] %date%'[s] [(1:unix)] timestamp`
+   - `[the] [(1:unix)] timestamp of [date] %date%`
+- **Return Type**: numbers
+
+### Expression: ExprDateTodayAt
+- **Patterns**:
+   - `today [at %time%]`
+- **Return Type**: date
+
+### Expression: ExprDefaultValue
+- **Patterns**:
+   - `%objects% (otherwise|?) %objects%`
+- **Return Type**: objects
+
+### Expression: ExprDifference
+- **Patterns**:
+   - `[the] difference (between|of) %object% and %object%`
+- **Return Type**: object
+
+### Expression: ExprDurationSinceUntil
+- **Patterns**:
+   - `[the] (duration|time) [passed] since [date] %date%`
+   - `[the] (duration|time) (until|till) [date] %date%`
+- **Return Type**: duration
+
+### Expression: ExprElement
+- **Patterns**:
+   - `(0:[the] first|1:[the] last|2:[a] random|3:[the] %integer%(st|nd|rd|th)) element out [of] %objects%`
+   - `[the] (0:first|1:last) %integer% elements out [of] %objects%`
+   - `%integer% random elements out [of] %objects%`
+   - `%objects%[%integer%]`
+- **Return Type**: object
+
+### Expression: ExprLength
+- **Patterns**:
+   - `%string%'[s] length`
+   - `[the] length of %string%`
+- **Return Type**: numbers
+
+### Expression: Loop Value/Index
+- **Description**:
+  The currently looped value or index.  
+  Index will always be represented as a string.  
+- **Patterns**:
+   - `[the] loop-<.+>`
+- **Examples**:  
+```applescript
+loop all players:
+	send "hi" to loop-player
+
+loop {_var::*}
+	if loop-index = "bob":
+		add loop-value to inventory of player
+```
+- **Since**: INSERT VERSION
+- **Return Type**: object
+
+### Expression: ExprMutableList
+- **Patterns**:
+   - `reverse[d] %objects%`
+   - `shuffle[d] %objects%`
+   - `sort[ed] %objects%`
+- **Return Type**: objects
+
+### Expression: ExprNumberConvertBase
+- **Patterns**:
+   - `%integers% [converted] to (2:binary|8:octal|16:hex[adecimal]|64:base[ ]64|custom:base %integer%)`
+   - `(2:binary|8:octal|10:decimal|16:hex[adecimal]|64:base[ ]64) %strings% [converted] to (2:binary|8:octal|10:decimal|16:hex[adecimal]|64:base[ ]64|custom:base %integer%)`
+- **Return Type**: strings
+
+### Expression: ExprParseAs
+- **Patterns**:
+   - `%string% parsed as %*type% [(using format|formatted as) %string%]`
+- **Return Type**: object
+
+### Expression: ExprPrimeNumber
+- **Patterns**:
+   - `[the] %integer%(st|nd|rd|th) prime [number]`
+- **Return Type**: number
+
+### Expression: Random Number
+- **Description**:
+  Generates a random number between two numbers.  
+- **Patterns**:
+   - `[a] random integer [(1:strictly)] (from|between) %integer% (to|and) %integer%`
+   - `[a] random number [(1:strictly)] (from|between) %number% (to|and) %number%`
+- **Examples**:  
+```applescript
+set {_random} to random integer between 10 and 20
+set {_random} to random number between 10.5 and 20.5
+```
+- **Since**: INSERT VERSION
+- **Return Type**: number
+
+### Expression: ExprRange
+- **Patterns**:
+   - `[the] range from %object% to %object%`
+- **Return Type**: objects
+
+### Expression: ExprSingleParameter
+- **Patterns**:
+   - `[the] (input|parameter)`
+- **Return Type**: object
+
+### Expression: ExprStringCase
+- **Patterns**:
+   - `%strings% in (1:upper|2:lower)[ ]case`
+   - `(1:upper|2:lower)[ ]case %strings%`
+   - `capitali(s|z)e[d] %strings%`
+   - `%strings% in [(0:lenient|3:strict) ](proper|title)[ ]case`
+   - `[(0:lenient|3:strict) ](proper|title)[ ]case %strings%`
+   - `%strings% in [(0:lenient|3:strict) ]camel[ ]case`
+   - `[(0:lenient|3:strict) ]camel[ ]case %strings%`
+   - `%strings% in [(0:lenient|3:strict) ]pascal[ ]case`
+   - `[(0:lenient|3:strict) ]pascal[ ]case %strings%`
+   - `%strings% in [(1:upper|2:lower|1:capital|1:screaming)[ ]]snake[ ]case`
+   - `[(1:upper|2:lower|1:capital|1:screaming)[ ]]snake[ ]case %strings%`
+   - `%strings% in [(1:upper|2:lower|1:capital)[ ]]kebab[ ]case`
+   - `[(1:upper|2:lower|1:capital)[ ]]kebab[ ]case %strings%`
+   - `(reverse[d]|mirror[ed]) %string%`
+- **Return Type**: strings
+
+### Expression: ExprStringCharAt
+- **Patterns**:
+   - `[the] char[acter][s] at [(ind(ex[es]|ices)|pos[ition][s])] %integers% (of|in) %string%`
+- **Return Type**: strings
+
+### Expression: ExprStringChars
+- **Patterns**:
+   - `[all [[of] the]] upper[ ]case char[acter]s in %strings%`
+   - `[all [[of] the]] lower[ ]case char[acter]s in %strings%`
+   - `[all [[of] the]] digit char[acter]s in %strings%`
+   - `[all [[of] the]] special char[acter]s in %strings%`
+   - `[all [[of] the]] [white[ ]]space char[acter]s in %strings%`
+- **Return Type**: strings
+
+### Expression: ExprStringOccurrence
+- **Patterns**:
+   - `[the] (0:first|1:last) occurrence of %string% in %string%`
+- **Return Type**: number
+
+### Expression: ExprStringSplitJoin
+- **Patterns**:
+   - `(concat[enate]|join) %strings% [(with|using|by) [[the] delimiter] %string%]`
+   - `(split %string%|%string% split) (at|using|by) [[the] (delimiter|1:regex [pattern])] %string%`
+   - `(split %string%|%string% split) (using|every) %integer% [char[acter][s]]`
+- **Return Type**: strings
+
+### Expression: ExprSubstring
+- **Patterns**:
+   - `[the] (part|sub[ ](text|string)) of %string% (between|from) [(ind(ex[es]|ices)|char[acter][s])] %integer% (and|to) [(index|char[acter])] %integer%`
+   - `[the] (0:first|1:last) [%integer%] char[acter][s] (of|in) %string%`
+   - `[the] %integer% (0:first|1:last) char[acter]s (of|in) %string%`
+- **Return Type**: string
+
+### Expression: ExprTernary
+- **Patterns**:
+   - `%objects% if %=boolean%[,] (otherwise|else) %objects%`
+   - `%=boolean% ? %objects% : %objects%`
+- **Return Type**: objects
 
 ### Expression: ExprUnaryMathFunctions
 - **Patterns**:
@@ -231,136 +501,20 @@ set {_loc} to location of context-player
    - `ln %number%`
 - **Return Type**: number
 
-### Expression: ExprArithmeticOperators
-- **Patterns**:
-   - `%number%[ ]+[ ]%number%`
-   - `%number%[ ]-[ ]%number%`
-   - `%number%[ ]*[ ]%number%`
-   - `%number%[ ]/[ ]%number%`
-   - `%number%[ ]^[ ]%number%`
-- **Return Type**: number
-
-### Expression: ExprBooleanOperators
-- **Patterns**:
-   - `not %=boolean%`
-   - `%=boolean% (or|||) %=boolean%`
-   - `%=boolean% (and|&&) %=boolean%`
-- **Return Type**: boolean
-
-### Expression: Random Number
-- **Description**:
-  Generates a random number between two numbers.  
-- **Patterns**:
-   - `[a] random integer [(1:strictly)] (from|between) %integer% (to|and) %integer%`
-   - `[a] random number [(1:strictly)] (from|between) %number% (to|and) %number%`
-- **Examples**:  
-```applescript
-set {_random} to random integer between 10 and 20
-set {_random} to random number between 10.5 and 20.5
-```
-- **Since**: INSERT VERSION
-- **Return Type**: number
-
-### Expression: ExprStringCase
-- **Patterns**:
-   - `%strings% in (1:upper|2:lower)[ ]case`
-   - `(1:upper|2:lower)[ ]case %strings%`
-   - `capitali(s|z)e[d] %strings%`
-   - `%strings% in [(0:lenient|3:strict) ](proper|title)[ ]case`
-   - `[(0:lenient|3:strict) ](proper|title)[ ]case %strings%`
-   - `%strings% in [(0:lenient|3:strict) ]camel[ ]case`
-   - `[(0:lenient|3:strict) ]camel[ ]case %strings%`
-   - `%strings% in [(0:lenient|3:strict) ]pascal[ ]case`
-   - `[(0:lenient|3:strict) ]pascal[ ]case %strings%`
-   - `%strings% in [(1:upper|2:lower|1:capital|1:screaming)[ ]]snake[ ]case`
-   - `[(1:upper|2:lower|1:capital|1:screaming)[ ]]snake[ ]case %strings%`
-   - `%strings% in [(1:upper|2:lower|1:capital)[ ]]kebab[ ]case`
-   - `[(1:upper|2:lower|1:capital)[ ]]kebab[ ]case %strings%`
-   - `(reverse[d]|mirror[ed]) %string%`
-- **Return Type**: strings
-
-### Expression: ExprSubstring
-- **Patterns**:
-   - `[the] (part|sub[ ](text|string)) of %string% (between|from) [(ind(ex[es]|ices)|char[acter][s])] %integer% (and|to) [(index|char[acter])] %integer%`
-   - `[the] (0:first|1:last) [%integer%] char[acter][s] (of|in) %string%`
-   - `[the] %integer% (0:first|1:last) char[acter]s (of|in) %string%`
-- **Return Type**: string
-
-### Expression: ExprAnswer
-- **Patterns**:
-   - `[the] [last] (answer|response)`
-- **Return Type**: string
-
 ### Expression: ExprVariableIndices
 - **Patterns**:
    - `[all [[of] the]] ind(exes|ices) of %^objects%`
 - **Return Type**: strings
 
-### Expression: Amount
-- **Description**:
-  Returns the amount of elements in a given list.  
+### Expression: ExprWhether
 - **Patterns**:
-   - `%~objects%'[s] [(1:recursive)] (amount|number|size)`
-   - `[the] [(1:recursive)] (amount|number|size) of %~objects%`
-- **Examples**:  
-```applescript
-set {_size} to size of {_var::*}
-if size of all players > 10:
-```
-- **Since**: INSERT VERSION
-- **Return Type**: numbers
-
-### Expression: ExprColorFromRGB
-- **Patterns**:
-   - `[the] color (from|of) [the] rgb[a] [value] %integers%`
-- **Return Type**: color
-
-### Expression: ExprPrimeNumber
-- **Patterns**:
-   - `[the] %integer%(st|nd|rd|th) prime [number]`
-- **Return Type**: number
-
-### Expression: ExprDateFormatted
-- **Patterns**:
-   - `[date] %date% formatted as %string%`
-- **Return Type**: string
-
-### Expression: ExprNumberConvertBase
-- **Patterns**:
-   - `%integers% [converted] to (2:binary|8:octal|16:hex[adecimal]|64:base[ ]64|custom:base %integer%)`
-   - `(2:binary|8:octal|10:decimal|16:hex[adecimal]|64:base[ ]64) %strings% [converted] to (2:binary|8:octal|10:decimal|16:hex[adecimal]|64:base[ ]64|custom:base %integer%)`
-- **Return Type**: strings
-
-
+   - `whether %~=boolean%`
+- **Return Type**: boolean
 
 ### Expression: LitMathConstants
 - **Patterns**:
    - `(0:pi|1:e|2:phi)`
 - **Return Type**: number
-
-### Expression: ExprDateTimestamp
-- **Patterns**:
-   - `[date] %date%'[s] [(1:unix)] timestamp`
-   - `[the] [(1:unix)] timestamp of [date] %date%`
-- **Return Type**: numbers
-
-### Expression: ExprDifference
-- **Patterns**:
-   - `[the] difference (between|of) %object% and %object%`
-- **Return Type**: object
-
-
-### Expression: ExprDateFromUnix
-- **Patterns**:
-   - `[the] date (from|of) [the] [(1:unix)] timestamp %integer%`
-- **Return Type**: date
-
-### Expression: ExprMutableList
-- **Patterns**:
-   - `reverse[d] %objects%`
-   - `shuffle[d] %objects%`
-   - `sort[ed] %objects%`
-- **Return Type**: objects
 
 ### Expression: LitScriptName
 - **Patterns**:
@@ -368,163 +522,9 @@ if size of all players > 10:
    - `name of [the] script`
 - **Return Type**: string
 
-### Expression: ExprTernary
-- **Patterns**:
-   - `%objects% if %=boolean%[,] (otherwise|else) %objects%`
-   - `%=boolean% ? %objects% : %objects%`
-- **Return Type**: objects
-
-### Expression: ExprParseAs
-- **Patterns**:
-   - `%string% parsed as %*type% [(using format|formatted as) %string%]`
-- **Return Type**: object
-
-
-### Expression: Loop Value/Index
-- **Description**:
-  The currently looped value or index.  
-  Index will always be represented as a string.  
-- **Patterns**:
-   - `[the] loop-<.+>`
-- **Examples**:  
-```applescript
-loop all players:
-	send "hi" to loop-player
-
-loop {_var::*}
-	if loop-index = "bob":
-		add loop-value to inventory of player
-```
-- **Since**: INSERT VERSION
-- **Return Type**: object
-
 ### Expression: LitTimeConstants
 - **Patterns**:
    - `(0:noon|0:midday|1:midnight)`
    - `%*integer% o'[ ]clock`
 - **Return Type**: time
-
-### Expression: ExprSingleParameter
-- **Patterns**:
-   - `[the] (input|parameter)`
-- **Return Type**: object
-
-### Expression: ExecExprListOperators
-- **Patterns**:
-   - `extract [the] (0:last|1:first|2:%integer%(st|nd|rd|th)) element out [of] %objects%`
-   - `pop %objects%`
-   - `(shift|poll) %objects%`
-   - `splice %objects% (0:from %integer% to %integer%|1:starting (at|from) %integer%|2:up to %integer%) [[with] step %integer%]`
-- **Return Type**: objects
-
-### Expression: ExprColorFromHex
-- **Patterns**:
-   - `[the] color (from|of) [the] hex[adecimal] [value] %string%`
-- **Return Type**: color
-
-### Expression: ExprStringSplitJoin
-- **Patterns**:
-   - `(concat[enate]|join) %strings% [(with|using|by) [[the] delimiter] %string%]`
-   - `(split %string%|%string% split) (at|using|by) [[the] (delimiter|1:regex [pattern])] %string%`
-   - `(split %string%|%string% split) (using|every) %integer% [char[acter][s]]`
-- **Return Type**: strings
-
-### Expression: ExprStringChars
-- **Patterns**:
-   - `[all [[of] the]] upper[ ]case char[acter]s in %strings%`
-   - `[all [[of] the]] lower[ ]case char[acter]s in %strings%`
-   - `[all [[of] the]] digit char[acter]s in %strings%`
-   - `[all [[of] the]] special char[acter]s in %strings%`
-   - `[all [[of] the]] [white[ ]]space char[acter]s in %strings%`
-- **Return Type**: strings
-
-### Expression: ExprDefaultValue
-- **Patterns**:
-   - `%objects% (otherwise|?) %objects%`
-- **Return Type**: objects
-
-### Expression: ExprLength
-- **Patterns**:
-   - `%string%'[s] length`
-   - `[the] length of %string%`
-- **Return Type**: numbers
-
-### Expression: ExprDateAgoLater
-- **Patterns**:
-   - `%duration% (ago|in the past|before [the] [date] %date%)`
-   - `%duration% (later|in the future|(from|after) [the] [date] %date%)`
-- **Return Type**: date
-
-### Expression: ExprDateTodayAt
-- **Patterns**:
-   - `today [at %time%]`
-- **Return Type**: date
-
-### Expression: ExprColorValues
-- **Patterns**:
-   - `%colors%'[s] (0:hex[adecimal]|1:red|2:green|3:blue|4:alpha) value`
-   - `[the] (0:hex[adecimal]|1:red|2:green|3:blue|4:alpha) value of %colors%`
-- **Return Type**: objects
-
-### Expression: ExprElement
-- **Patterns**:
-   - `(0:[the] first|1:[the] last|2:[a] random|3:[the] %integer%(st|nd|rd|th)) element out [of] %objects%`
-   - `[the] (0:first|1:last) %integer% elements out [of] %objects%`
-   - `%integer% random elements out [of] %objects%`
-   - `%objects%[%integer%]`
-- **Return Type**: object
-
-
-### Expression: ExprStringCharAt
-- **Patterns**:
-   - `[the] char[acter][s] at [(ind(ex[es]|ices)|pos[ition][s])] %integers% (of|in) %string%`
-- **Return Type**: strings
-
-
-### Expression: ExprRange
-- **Patterns**:
-   - `[the] range from %object% to %object%`
-- **Return Type**: objects
-
-
-### Expression: ExprDateInformation
-- **Patterns**:
-   - `[the] (0:year[s]|1:month[s]|2:day[s] (of|in) year|3:day[s] (of|in) month|4:day[s] (of|in) week|5:hour[s]|6:minute[s]|7:second[s]|8:milli[second][s]) (of|in) %date/time%`
-   - `[the] (0:era|1:month|2:(weekday|day [(of|in) week])) [name] (of|in) [date] %date%`
-- **Return Type**: object
-
-### Expression: ExprWhether
-- **Patterns**:
-   - `whether %~=boolean%`
-- **Return Type**: boolean
-
-### Expression: ExprBinaryMathFunctions
-- **Patterns**:
-   - `log[arithm] [base] %number% of %number%`
-   - `root %number% of %number%`
-- **Return Type**: number
-
-
-### Expression: ExprStringOccurrence
-- **Patterns**:
-   - `[the] (0:first|1:last) occurrence of %string% in %string%`
-- **Return Type**: number
-
-
-### Expression: ExecExprReplace
-- **Patterns**:
-   - `replace [(0:all|0:every|1:[the] first|2:[the] last)] [(regex:regex [pattern[s]])] %strings% in %strings% with %string%`
-   - `replace [(0:all|0:every|1:[the] first|2:[the] last)] [(regex:regex [pattern[s]])] %strings% with %string% in %strings%`
-- **Return Type**: strings
-
-### Expression: ExprDateNow
-- **Patterns**:
-   - `(0:yesterday|1:now|2:tomorrow)`
-- **Return Type**: date
-
-### Expression: ExprDurationSinceUntil
-- **Patterns**:
-   - `[the] (duration|time) [passed] since [date] %date%`
-   - `[the] (duration|time) (until|till) [date] %date%`
-- **Return Type**: duration
 

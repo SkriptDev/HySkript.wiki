@@ -1,21 +1,38 @@
-### Condition: CondExprStartsEnds
+### Condition: CondExprCompare
 - **Patterns**:
-   - `%strings% (0:start|1:end)[s] with %strings%`
-   - `%strings% do[es](n't| not) (0:start|1:end) with %strings%`
+   - `[(1:neither)] %objects% [(8:each)] ((is|are)(2:(n't [(8:each)]|[(8: each)] not|4:[(8: each)] neither)| [(8:each)]) (greater|more|higher|bigger|larger|above) [than] or (equal to|the same as)|>=) %objects% [(0x10:(each|0x18:respectively))]`
+   - `[(1:neither)] %objects% [(8:each)] ((is|are)(2:(n't [(8:each)]|[(8: each)] not|4:[(8: each)] neither)| [(8:each)]) (less|smaller|below) [than] or (equal to|the same as)|<=) %objects% [(0x10:(each|0x18:respectively))]`
+   - `[(1:neither)] %objects% [(8:each)] ((is|are)(2:(n't [(8:each)]|[(8: each)] not|4:[(8: each)] neither)| [(8:each)]) ((greater|more|higher|bigger|larger) than|above)|>) %objects% [(0x10:(each|0x18:respectively))]`
+   - `[(1:neither)] %objects% [(8:each)] ((is|are)(2:(n't [(8:each)]|[(8: each)] not|4:[(8: each)] neither)| [(8:each)]) ((less|smaller) than|below)|<) %objects% [(0x10:(each|0x18:respectively))]`
+   - `[(1:neither)] %objects% [(8:each)] (is|are)(2:n't [(8:each)]|2:[(8: each)] not) between %objects% and %objects% [(0x10:(each|0x18:respectively))]`
+   - `[(1:neither)] %objects% [(8:each)] (is|are) [(8:each)] between %objects% and %objects% [(0x10:(each|0x18:respectively))]`
+   - `[(1:neither)] %objects% [(8:each)] ((is|are)(2:(n't [(8:each)]|[(8: each)] not|4:[(8: each)] neither)) [equal to]|2:!=) %objects% [(0x10:(each|0x18:respectively))]`
+   - `[(1:neither)] %objects% [(8:each)] ((is|are) [(8:each)] [(equal to|the same as)]|=[=]) %objects% [(0x10:(each|0x18:respectively))]`
+- **Return Type**: boolean
+### Condition: CondExprContains
+- **Patterns**:
+   - `%string% [(1:does(n't| not))] contain[s] %string%`
+   - `%objects% [(1:do[es](n't| not))] contain[s] %objects%`
+- **Return Type**: boolean
+### Condition: CondExprDateCompare
+- **Patterns**:
+   - `%dates% (was|were)( more|(n't| not) less) than %duration% [ago]`
+   - `%dates% (was|were)((n't| not) more| less) than %duration% [ago]`
 - **Return Type**: boolean
 ### Condition: CondExprIsDivisible
 - **Patterns**:
    - `%numbers% (is|are) divisible by %integer%`
    - `%numbers% (is|are)( not|n't) divisible by %integer%`
 - **Return Type**: boolean
-### Condition: CondExprMatch
-- **Patterns**:
-   - `%strings% [(1:do[es](n't| not))] [(2:part[ial]ly)] match[es] %strings%`
-- **Return Type**: boolean
 ### Condition: CondExprIsEmpty
 - **Patterns**:
    - `%objects% (is|are)[(1:( not|n't))] empty`
    - `%strings% (is|are)[(1:( not|n't))] [an] empty string[s]`
+- **Return Type**: boolean
+### Condition: CondExprIsPrime
+- **Patterns**:
+   - `%numbers% (is|are) [a] prime [number[s]]`
+   - `%numbers% (is|are)( not|n't) [a] prime [number[s]]`
 - **Return Type**: boolean
 ### Condition: Is Set
 - **Description**:
@@ -29,29 +46,12 @@ if {_var} is set:
 ```
 - **Since**: INSERT VERSION
 - **Return Type**: boolean
-### Condition: CondExprDateCompare
+### Condition: CondExprMatch
 - **Patterns**:
-   - `%dates% (was|were)( more|(n't| not) less) than %duration% [ago]`
-   - `%dates% (was|were)((n't| not) more| less) than %duration% [ago]`
+   - `%strings% [(1:do[es](n't| not))] [(2:part[ial]ly)] match[es] %strings%`
 - **Return Type**: boolean
-### Condition: CondExprIsPrime
+### Condition: CondExprStartsEnds
 - **Patterns**:
-   - `%numbers% (is|are) [a] prime [number[s]]`
-   - `%numbers% (is|are)( not|n't) [a] prime [number[s]]`
-- **Return Type**: boolean
-### Condition: CondExprContains
-- **Patterns**:
-   - `%string% [(1:does(n't| not))] contain[s] %string%`
-   - `%objects% [(1:do[es](n't| not))] contain[s] %objects%`
-- **Return Type**: boolean
-### Condition: CondExprCompare
-- **Patterns**:
-   - `[(1:neither)] %objects% [(8:each)] ((is|are)(2:(n't [(8:each)]|[(8: each)] not|4:[(8: each)] neither)| [(8:each)]) (greater|more|higher|bigger|larger|above) [than] or (equal to|the same as)|>=) %objects% [(0x10:(each|0x18:respectively))]`
-   - `[(1:neither)] %objects% [(8:each)] ((is|are)(2:(n't [(8:each)]|[(8: each)] not|4:[(8: each)] neither)| [(8:each)]) (less|smaller|below) [than] or (equal to|the same as)|<=) %objects% [(0x10:(each|0x18:respectively))]`
-   - `[(1:neither)] %objects% [(8:each)] ((is|are)(2:(n't [(8:each)]|[(8: each)] not|4:[(8: each)] neither)| [(8:each)]) ((greater|more|higher|bigger|larger) than|above)|>) %objects% [(0x10:(each|0x18:respectively))]`
-   - `[(1:neither)] %objects% [(8:each)] ((is|are)(2:(n't [(8:each)]|[(8: each)] not|4:[(8: each)] neither)| [(8:each)]) ((less|smaller) than|below)|<) %objects% [(0x10:(each|0x18:respectively))]`
-   - `[(1:neither)] %objects% [(8:each)] (is|are)(2:n't [(8:each)]|2:[(8: each)] not) between %objects% and %objects% [(0x10:(each|0x18:respectively))]`
-   - `[(1:neither)] %objects% [(8:each)] (is|are) [(8:each)] between %objects% and %objects% [(0x10:(each|0x18:respectively))]`
-   - `[(1:neither)] %objects% [(8:each)] ((is|are)(2:(n't [(8:each)]|[(8: each)] not|4:[(8: each)] neither)) [equal to]|2:!=) %objects% [(0x10:(each|0x18:respectively))]`
-   - `[(1:neither)] %objects% [(8:each)] ((is|are) [(8:each)] [(equal to|the same as)]|=[=]) %objects% [(0x10:(each|0x18:respectively))]`
+   - `%strings% (0:start|1:end)[s] with %strings%`
+   - `%strings% do[es](n't| not) (0:start|1:end) with %strings%`
 - **Return Type**: boolean
