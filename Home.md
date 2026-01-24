@@ -8,4 +8,5 @@ Temp Docs:
 - [Events](https://github.com/SkriptDev/HySkript/wiki/events)
 - [Effects](https://github.com/SkriptDev/HySkript/wiki/effects)
 - [Expressions](https://github.com/SkriptDev/HySkript/wiki/expressions)
+- [Expressions](https://github.com/SkriptDev/HySkript/wiki/conditions)
 - [Sections](https://github.com/SkriptDev/HySkript/wiki/sections)
