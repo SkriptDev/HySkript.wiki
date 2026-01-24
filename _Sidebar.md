@@ -1,1 +1,6 @@
-test
+- [Types](https://github.com/SkriptDev/HySkript/wiki/types)
+- [Events](https://github.com/SkriptDev/HySkript/wiki/events)
+- [Effects](https://github.com/SkriptDev/HySkript/wiki/effects)
+- [Expressions](https://github.com/SkriptDev/HySkript/wiki/expressions)
+- [Conditions](https://github.com/SkriptDev/HySkript/wiki/conditions)
+- [Sections](https://github.com/SkriptDev/HySkript/wiki/sections)
