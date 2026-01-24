@@ -135,6 +135,10 @@ set {_i} to itemstack of Food_Fish_Grilled
 - **Description**:
   Represents a receiver of messages such as a player or the console.  
 - **Since**: INSERT VERSION
+### Type: NPC Entity
+- **Description**:
+  Represents an NPC entity in the game.  
+- **Since**: INSERT VERSION
 ### Type: NPC Role
 - **Description**:
   Represents the type of NPCs in the game.  

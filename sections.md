@@ -1,3 +1,17 @@
+### Section: Spawn NPC
+- **Description**:
+  Spawn an npc at a location.  
+- **Patterns**:
+   - `spawn [(a|an)] %npcrole% at %location%`
+- **Examples**:  
+```applescript
+player command /sheep:
+	trigger:
+		set {_p} to player
+		spawn a sheep at location of player:
+			send "ooOOoo a sheep has joined you" to {_p}
+```
+- **Since**: INSERT VERSION
 ### Section: SecAsync
 - **Patterns**:
    - `async[hronous[ly]]`

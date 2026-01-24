@@ -85,6 +85,20 @@ set {_loc} to location of context-player
 - **Since**: INSERT VERSION
 - **Return Type**: locations
 
+### Expression: NPC Type of Entity
+- **Description**:
+  Returns the NPC type of an NPC entity.  
+- **Patterns**:
+   - `%entities%'[s] npc type`
+   - `[the] npc type of %entities%`
+- **Examples**:  
+```applescript
+set {_type} to npc type of target entity
+if npc type of {_entity} = sheep:
+```
+- **Since**: INSERT VERSION
+- **Return Type**: npcroles
+
 ### Expression: Name of Object
 - **Description**:
   Returns the name of an object.  
