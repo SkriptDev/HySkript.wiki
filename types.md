@@ -1,18 +1,24 @@
 ### Type: Biome
 - **Description**:
   Represents the types of biomes in the game.
+  This type is auto-generated with values from Hytale.
+Currently generated with Hytale Server version '2026.01.23-6e2d4fc36'.
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-Biome)
 - **Since**: INSERT VERSION
 ### Type: Block Group
 - **Description**:
   Represents the groups of blocks in the game.
+  This type is auto-generated with values from Hytale.
+Currently generated with Hytale Server version '2026.01.23-6e2d4fc36'.
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-Block-Group)
 - **Since**: INSERT VERSION
 ### Type: BlockType
 - **Description**:
   Represents the types of blocks in the game.
+  This type is auto-generated with values from Hytale.
+Currently generated with Hytale Server version '2026.01.23-6e2d4fc36'.
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-BlockType)
 - **Examples**:  
@@ -31,12 +37,16 @@ set {_block} to blocktype of block at player
 ### Type: Crafting Recipe
 - **Description**:
   Represents the crafting recipes in the game.
+  This type is auto-generated with values from Hytale.
+Currently generated with Hytale Server version '2026.01.23-6e2d4fc36'.
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-Crafting-Recipe)
 - **Since**: INSERT VERSION
 ### Type: Damage Cause
 - **Description**:
   Represents the types of damage that can be caused to entities.
+  This type is auto-generated with values from Hytale.
+Currently generated with Hytale Server version '2026.01.23-6e2d4fc36'.
 - **Usage**:  
 `
 bludgeoning, command, drowning, elemental, environment, environmental, fall, fire, ice, outofworld, physical, poison, projectile, slashing, suffocation
@@ -49,18 +59,24 @@ bludgeoning, command, drowning, elemental, environment, environmental, fall, fir
 ### Type: Entity Effect
 - **Description**:
   Represents the types of effects that can be applied to entities.
+  This type is auto-generated with values from Hytale.
+Currently generated with Hytale Server version '2026.01.23-6e2d4fc36'.
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-Entity-Effect)
 - **Since**: INSERT VERSION
 ### Type: Environment
 - **Description**:
   Represents the types of environments in the game.
+  This type is auto-generated with values from Hytale.
+Currently generated with Hytale Server version '2026.01.23-6e2d4fc36'.
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-Environment)
 - **Since**: INSERT VERSION
 ### Type: Fluid
 - **Description**:
   Represents the types of fluids in the game.
+  This type is auto-generated with values from Hytale.
+Currently generated with Hytale Server version '2026.01.23-6e2d4fc36'.
 - **Usage**:  
 `
 empty, lava, lava_source, poison, poison_source, slime, slime_red, slime_red_source, slime_source, tar, tar_source, unknown, water, water_finite, water_source
@@ -69,6 +85,8 @@ empty, lava, lava_source, poison, poison_source, slime, slime_red, slime_red_sou
 ### Type: Interaction
 - **Description**:
   Represents the types of interactions that can be performed by entities.
+  This type is auto-generated with values from Hytale.
+Currently generated with Hytale Server version '2026.01.23-6e2d4fc36'.
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-Interaction)
 - **Since**: INSERT VERSION
@@ -87,6 +105,8 @@ PutAll, QuickStack, Sort, TakeAll
 ### Type: Item
 - **Description**:
   Represents the types of items in the game.
+  This type is auto-generated with values from Hytale.
+Currently generated with Hytale Server version '2026.01.23-6e2d4fc36'.
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-Item)
 - **Examples**:  
@@ -136,12 +156,16 @@ coming soon
 ### Type: Projectile
 - **Description**:
   Represents the types of projectiles in the game.
+  This type is auto-generated with values from Hytale.
+Currently generated with Hytale Server version '2026.01.23-6e2d4fc36'.
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-Projectile)
 - **Since**: INSERT VERSION
 ### Type: Resource Type
 - **Description**:
   Represents the types of resources in the game, such as woods and stones.
+  This type is auto-generated with values from Hytale.
+Currently generated with Hytale Server version '2026.01.23-6e2d4fc36'.
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-Resource-Type)
 - **Since**: INSERT VERSION
@@ -152,6 +176,8 @@ coming soon
 ### Type: Sound Event
 - **Description**:
   Represents the types of sounds in the game.
+  This type is auto-generated with values from Hytale.
+Currently generated with Hytale Server version '2026.01.23-6e2d4fc36'.
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-Sound-Event)
 - **Since**: INSERT VERSION
@@ -181,6 +207,8 @@ set {_uuid} to uuid of {_player}
 ### Type: Weather
 - **Description**:
   Represents the types of weather in the game.
+  This type is auto-generated with values from Hytale.
+Currently generated with Hytale Server version '2026.01.23-6e2d4fc36'.
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-Weather)
 - **Since**: INSERT VERSION
