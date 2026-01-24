@@ -1172,6 +1172,7 @@ salvage_tool_hatchet_thorium
 salvage_tool_hoe_copper
 salvage_tool_hoe_crude
 salvage_tool_hoe_iron
+salvage_tool_hoe_thorium
 salvage_tool_pickaxe_adamantite
 salvage_tool_pickaxe_cobalt
 salvage_tool_pickaxe_copper

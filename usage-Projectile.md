@@ -27,6 +27,7 @@ gunpvp_handgun_bullet
 ice_ball
 ice_bolt
 ingredient_poop
+npc_rubble_stone
 outlander_cultist_dagger
 outlander_hunter_arrow
 outlander_stalker_arrow

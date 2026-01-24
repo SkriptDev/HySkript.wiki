@@ -8,11 +8,23 @@
 broadcast "HELLO EVERYONE!!!"
 broadcast "Free Cheese At Spawn" in world named "default"
 ```
+### Effect: Cancel Event
+- **Description**:
+  Cancels/uncancels the current event.
+- **Patterns**:
+   - `cancel event`
+   - `uncancel event`
+- **Examples**:  
+```applescript
+on chat:
+	cancel event
+```
+- **Since**: INSERT VERSION
 ### Effect: Send Message
 - **Description**:
   Sends a message to a command sender such as a player or the console.
 - **Patterns**:
-   - `send [message[s]] %strings% [to %-commandSenders%]`
+   - `send [message[s]] %strings% [to %-messageReceivers%]`
 - **Examples**:  
 ```applescript
 send "Welcome to the server" to player
