@@ -1,3 +1,6 @@
+### Event: Command
+- **Patterns**:
+   - `[on] command <.+>`
 ### Event: EvtLoad
 - **Patterns**:
    - `[on] load[ing]`
@@ -5,8 +8,8 @@
    - `context-sender`
 ### Event: Player Chat
 - **Description**:
-  Event triggered when a player sends a message in chat.
-  This event can be cancelled.
+  Event triggered when a player sends a message in chat.  
+  This event can be cancelled.  
 - **Patterns**:
    - `[on] [player] chat`
 - **Examples**:  
@@ -23,7 +26,7 @@ on player chat:
    - `context-sender`
 ### Event: Player Join/Quit
 - **Description**:
-  Events triggered when a player joins or quits the server.
+  Events triggered when a player joins or quits the server.  
 - **Patterns**:
    - `[on] player connect`
    - `[on] player ready`

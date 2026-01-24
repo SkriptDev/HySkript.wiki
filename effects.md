@@ -1,6 +1,6 @@
 ### Effect: Broadcast
 - **Description**:
-  Broadcasts a message to all players in the server or in a specific world.
+  Broadcasts a message to all players in the server or in a specific world.  
 - **Patterns**:
    - `broadcast %strings% [(to|in) %worlds%]`
 - **Examples**:  
@@ -10,7 +10,7 @@ broadcast "Free Cheese At Spawn" in world named "default"
 ```
 ### Effect: Cancel Event
 - **Description**:
-  Cancels/uncancels the current event.
+  Cancels/uncancels the current event.  
 - **Patterns**:
    - `cancel event`
    - `uncancel event`
@@ -22,7 +22,7 @@ on chat:
 - **Since**: INSERT VERSION
 ### Effect: Send Message
 - **Description**:
-  Sends a message to a command sender such as a player or the console.
+  Sends a message to a command sender such as a player or the console.  
 - **Patterns**:
    - `send [message[s]] %strings% [to %-messageReceivers%]`
 - **Examples**:  
@@ -32,7 +32,7 @@ send "Welcome to the server" to player
 - **Since**: INSERT VERSION
 ### Effect: Teleport
 - **Description**:
-  Teleport entities to a location.
+  Teleport entities to a location.  
 - **Patterns**:
    - `teleport %entities% to %location%`
 - **Examples**:  
