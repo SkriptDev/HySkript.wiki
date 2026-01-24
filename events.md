@@ -1,12 +1,13 @@
 ### Event: Command
 - **Description**:
   Create a command.  
+  **Entries**:  
   - `Description` = The description for your command that will show in the commands gui (required).  
   - `Permission` = The permission required to execute the command (optional).  
 - **Patterns**:
-   - `[on] [global] command <.+>`
-   - `[on] player command <.+>`
-   - `[on] world command <.+>`
+   - `[global] command <.+>`
+   - `player command <.+>`
+   - `world command <.+>`
 - **Examples**:  
 ```applescript
 command /kill:
