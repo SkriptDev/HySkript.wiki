@@ -217,12 +217,39 @@ Currently generated with Hytale Server version '2026.01.23-6e2d4fc36'.
   Represents a world in the game.
 - **Since**: INSERT VERSION
 ### Type: Boolean
+- **Description**:
+  A boolean value, represented as 'true' or 'false'.
+- **Since**: INSERT VERSION
 ### Type: Color
+- **Description**:
+  Represents a color.
+- **Since**: INSERT VERSION
 ### Type: Date
+- **Description**:
+  A date, represented as a string in the format 'yyyy-MM-dd HH:mm:ss'.
+- **Since**: INSERT VERSION
 ### Type: Duration
+- **Description**:
+  Represents a time-based amount of time, such as '34.5 seconds'.
 ### Type: Integer
 ### Type: Number
 ### Type: Object
+- **Description**:
+  Any possible object.
+- **Since**: INSERT VERSION
 ### Type: String
+- **Description**:
+  A string of characters.
+- **Examples**:  
+```applescript
+set {_string} to "Hello World!"
+```
+- **Since**: INSERT VERSION
 ### Type: Time
+- **Description**:
+  A time, represented as a string in the format 'HH:mm:ss'.
+- **Since**: INSERT VERSION
 ### Type: Type
+- **Description**:
+  Represents a type/class.
+- **Since**: INSERT VERSION
