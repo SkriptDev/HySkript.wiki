@@ -1,6 +1,37 @@
 ### Event: Command
+- **Description**:
+  Create a command.  
+  - `Description` = The description for your command that will show in the commands gui (required).  
+  - `Permission` = The permission required to execute the command (optional).  
 - **Patterns**:
-   - `[on] command <.+>`
+   - `[on] [global] command <.+>`
+   - `[on] player command <.+>`
+   - `[on] world command <.+>`
+- **Examples**:  
+```applescript
+command /kill:
+	description: Kill all the players
+	trigger:
+		kill all players
+
+player command /clear:
+	permission: my.script.command.clear
+	description: Clear your inventory
+	trigger:
+		clear inventory of player
+		send "Your inventory has been cleared" to player
+
+world command /spawn:
+	description: Will teleport all players to the world spawn
+	trigger:
+		teleport all players to spawn location of context-world
+```
+- **Since**: INSERT VERSION
+- **ContextValues**:
+   - `context-player`
+   - `context-sender`
+   - `context-world`
+   - `context-command`
 ### Event: EvtLoad
 - **Patterns**:
    - `[on] load[ing]`
