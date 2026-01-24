@@ -1,7 +1,7 @@
 Welcome to the HySkript wiki!
 
 > [!IMPORTANT]
-> These docs have very little details due to the current skript-parser lacking an option to actually add documentation.
+> These docs have very little details due to the current skript-parser previously lacking an option to actually add documentation.
 
 Temp Docs:
 - [Types](https://github.com/SkriptDev/HySkript/wiki/types)
