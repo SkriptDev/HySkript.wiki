@@ -27,6 +27,21 @@ if blocktype at vector3i(1,1,1) = rock_stone_brick:
 - **Since**: INSERT VERSION
 - **Return Type**: blockType
 
+### Expression: Chat Message
+- **Description**:
+  Returns the message sent in chat, can be changed.  
+- **Patterns**:
+   - `chat message`
+- **Examples**:  
+```applescript
+on chat:
+	loop {badwords::*}:
+		if chat message contains loop-value:
+			replace loop-value with "****" in chat message
+```
+- **Since**: INSERT VERSION
+- **Return Type**: string
+
 ### Expression: ExprClassInfoOf
 - **Patterns**:
    - `class[ ]info of %objects%`
@@ -84,6 +99,91 @@ set {_loc} to location of context-player
 ```
 - **Since**: INSERT VERSION
 - **Return Type**: locations
+
+### Expression: Message
+- **Description**:
+  Create a new message from a string.  
+  The translated option will use a translation key from the game's lang file instead of a raw string.  
+- **Patterns**:
+   - `[new] [raw] message from %string%`
+   - `[new] translated message from %string%`
+   - `"[new] message translation from %string%"`
+- **Examples**:  
+```applescript
+on player ready:
+	set {_message} to message from "Welcome to the server %context-player%"
+	set message color of {_message} to "##0CB1F7"
+	send {_message} to player
+set {_message} to message translation from "server.chat.playerMessage"
+```
+- **Since**: INSERT VERSION
+- **Return Type**: message
+
+### Expression: Message Color
+- **Description**:
+  Get/set the color of a message.  
+- **Patterns**:
+   - `%messages%'[s] message color`
+   - `[the] message color of %messages%`
+- **Examples**:  
+```applescript
+set message color of {_msg} to ""
+on player ready:
+	set {_message} to message from "Welcome to the server %context-player%"
+	set message color of {_message} to "##0CB1F7"
+	send {_message} to player
+```
+- **Since**: INSERT VERSION
+- **Return Type**: strings
+
+### Expression: Message Link
+- **Description**:
+  Get/set the link of a message.  
+- **Patterns**:
+   - `%message%'[s] message link`
+   - `[the] message link of %message%`
+- **Examples**:  
+```applescript
+on player ready:
+	set {_message} to message from "Don't forget to check out our discord!"
+	set message link of {_message} to "https://discord.com/my_link"
+	send {_message} to player
+```
+- **Since**: INSERT VERSION
+- **Return Type**: strings
+
+### Expression: Message Parameter
+- **Description**:
+  Get/set a parameters of a message.  
+  These are used for filling in placeholders in translated message.  
+- **Patterns**:
+   - `[message] string param %string% of %message%`
+   - `[message] bool[ean] param %string% of %message%`
+   - `[message] double param %string% of %message%`
+   - `[message] int param %string% of %message%`
+   - `[message] long param %string% of %message%`
+   - `[message] formatted [message] param %string% of %message%`
+- **Examples**:  
+```applescript
+on player ready:
+	set {_m} to translated message from "server.chat.playerMessage"
+	set message string param "username" of {_m} to "SomeUserName"
+	set message string param "message" of {_m} to "some message I guess"
+	send {_m} to player
+```
+- **Since**: INSERT VERSION
+- **Return Type**: object
+
+### Expression: Message Properties
+- **Description**:
+  Get/set different properties of a message.  
+- **Examples**:  
+```applescript
+set bold property of {_msg} to true
+set monospace property of {_msg} to false
+```
+- **Since**: INSERT VERSION
+- **Return Type**: boolean
 
 ### Expression: NPC Type of Entity
 - **Description**:

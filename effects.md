@@ -20,11 +20,23 @@ on chat:
 	cancel event
 ```
 - **Since**: INSERT VERSION
+### Effect: Kill Entity
+- **Description**:
+  Kills the specified entities with an optional damage cause.  
+- **Patterns**:
+   - `kill %entities%`
+   - `kill %entities% with damage cause %damageCause%`
+- **Examples**:  
+```applescript
+kill all players
+kill all players with damage cause slashing
+```
+- **Since**: INSERT VERSION
 ### Effect: Send Message
 - **Description**:
   Sends a message to a command sender such as a player or the console.  
 - **Patterns**:
-   - `send [message[s]] %strings% [to %-messageReceivers%]`
+   - `send [message[s]] %strings/messages% [to %-messageReceivers%]`
 - **Examples**:  
 ```applescript
 send "Welcome to the server" to player
