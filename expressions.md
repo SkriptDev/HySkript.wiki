@@ -194,8 +194,8 @@ set monospace property of {_msg} to false
 - **Description**:
   Returns the NPC type of an NPC entity.  
 - **Patterns**:
-   - `%entities%'[s] npc type`
-   - `[the] npc type of %entities%`
+   - `%entities%'[s] npc (type|role)`
+   - `[the] npc (type|role) of %entities%`
 - **Examples**:  
 ```applescript
 set {_type} to npc type of target entity
@@ -422,10 +422,13 @@ if not {_boolean}:
    - `[the] color (from|of) [the] rgb[a] [value] %integers%`
 - **Return Type**: color
 
-### Expression: ExprColorValues
+### Expression: Color Value
+- **Description**:
+  The value of a certain color component.  
 - **Patterns**:
    - `%colors%'[s] (0:hex[adecimal]|1:red|2:green|3:blue|4:alpha) value`
    - `[the] (0:hex[adecimal]|1:red|2:green|3:blue|4:alpha) value of %colors%`
+- **Since**: INSERT VERSION
 - **Return Type**: objects
 
 ### Expression: ExprDateAgoLater
@@ -458,10 +461,13 @@ if not {_boolean}:
 - **Since**: INSERT VERSION
 - **Return Type**: date
 
-### Expression: ExprDateTimestamp
+### Expression: Unix Timestamp
+- **Description**:
+  The unix timestamp of a date.  
 - **Patterns**:
    - `[date] %date%'[s] [(1:unix)] timestamp`
    - `[the] [(1:unix)] timestamp of [date] %date%`
+- **Since**: INSERT VERSION
 - **Return Type**: numbers
 
 ### Expression: ExprDateTodayAt
@@ -488,10 +494,18 @@ if not {_boolean}:
    - `%objects%[%integer%]`
 - **Return Type**: object
 
-### Expression: ExprLength
+### Expression: ExprFunctionCall
+- **Patterns**:
+   - `<(^[a-zA-Z0-9_]*)\((.*)\)>`
+- **Return Type**: object
+
+### Expression: Length
+- **Description**:
+  The length of a string.  
 - **Patterns**:
    - `%string%'[s] length`
    - `[the] length of %string%`
+- **Since**: INSERT VERSION
 - **Return Type**: numbers
 
 ### Expression: Loop Value/Index
