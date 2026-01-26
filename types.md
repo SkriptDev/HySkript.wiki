@@ -3,7 +3,7 @@
   Represents the types of arguments that can be used in commands.  
 - **Usage**:  
 `
-
+bool, boolean, double, float, int, integer, npc_role, npcrole, player_ref, playerref, role, rotation, string, text, uuid, vector3f, vector3i, world
 `
 - **Since**: INSERT VERSION
 ### Type: Biome
