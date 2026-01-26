@@ -12,7 +12,7 @@ bool, boolean, double, float, int, integer, npc_role, npcrole, player_ref, playe
   This type is auto-generated with values from Hytale.  
   Currently generated with Hytale Server version `2026.01.24-6e2d4fc36`.  
 - **Usage**:  
-[Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-Biome)
+[Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Biome)
 - **Since**: INSERT VERSION
 ### Type: Block Group
 - **Description**:
@@ -20,7 +20,7 @@ bool, boolean, double, float, int, integer, npc_role, npcrole, player_ref, playe
   This type is auto-generated with values from Hytale.  
   Currently generated with Hytale Server version `2026.01.24-6e2d4fc36`.  
 - **Usage**:  
-[Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-Block-Group)
+[Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Block-Group)
 - **Since**: INSERT VERSION
 ### Type: BlockType
 - **Description**:
@@ -28,7 +28,7 @@ bool, boolean, double, float, int, integer, npc_role, npcrole, player_ref, playe
   This type is auto-generated with values from Hytale.  
   Currently generated with Hytale Server version `2026.01.24-6e2d4fc36`.  
 - **Usage**:  
-[Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-BlockType)
+[Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-BlockType)
 - **Examples**:  
 ```applescript
 set {_block} to blocktype of block at player
@@ -48,7 +48,7 @@ set {_block} to blocktype of block at player
   This type is auto-generated with values from Hytale.  
   Currently generated with Hytale Server version `2026.01.24-6e2d4fc36`.  
 - **Usage**:  
-[Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-Crafting-Recipe)
+[Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Crafting-Recipe)
 - **Since**: INSERT VERSION
 ### Type: Damage Cause
 - **Description**:
@@ -70,7 +70,7 @@ bludgeoning, command, drowning, elemental, environment, environmental, fall, fir
   This type is auto-generated with values from Hytale.  
   Currently generated with Hytale Server version `2026.01.24-6e2d4fc36`.  
 - **Usage**:  
-[Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-Entity-Effect)
+[Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Entity-Effect)
 - **Since**: INSERT VERSION
 ### Type: Environment
 - **Description**:
@@ -78,7 +78,7 @@ bludgeoning, command, drowning, elemental, environment, environmental, fall, fir
   This type is auto-generated with values from Hytale.  
   Currently generated with Hytale Server version `2026.01.24-6e2d4fc36`.  
 - **Usage**:  
-[Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-Environment)
+[Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Environment)
 - **Since**: INSERT VERSION
 ### Type: Fluid
 - **Description**:
@@ -96,7 +96,7 @@ empty, lava, lava_source, poison, poison_source, slime, slime_red, slime_red_sou
   This type is auto-generated with values from Hytale.  
   Currently generated with Hytale Server version `2026.01.24-6e2d4fc36`.  
 - **Usage**:  
-[Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-Interaction)
+[Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Interaction)
 - **Since**: INSERT VERSION
 ### Type: Inventory
 - **Description**:
@@ -116,7 +116,7 @@ PutAll, QuickStack, Sort, TakeAll
   This type is auto-generated with values from Hytale.  
   Currently generated with Hytale Server version `2026.01.24-6e2d4fc36`.  
 - **Usage**:  
-[Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-Item)
+[Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Item)
 - **Examples**:  
 ```applescript
 set {_i} to itemstack of Food_Fish_Grilled
@@ -155,7 +155,7 @@ set {_i} to itemstack of Food_Fish_Grilled
 - **Description**:
   Represents the type of NPCs in the game.  
 - **Usage**:  
-[Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-NPC-Role)
+[Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-NPC-Role)
 - **Examples**:  
 ```applescript
 coming soon
@@ -175,7 +175,7 @@ coming soon
   This type is auto-generated with values from Hytale.  
   Currently generated with Hytale Server version `2026.01.24-6e2d4fc36`.  
 - **Usage**:  
-[Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-Projectile)
+[Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Projectile)
 - **Since**: INSERT VERSION
 ### Type: Resource Type
 - **Description**:
@@ -183,7 +183,7 @@ coming soon
   This type is auto-generated with values from Hytale.  
   Currently generated with Hytale Server version `2026.01.24-6e2d4fc36`.  
 - **Usage**:  
-[Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-Resource-Type)
+[Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Resource-Type)
 - **Since**: INSERT VERSION
 ### Type: Server
 - **Description**:
@@ -195,7 +195,7 @@ coming soon
   This type is auto-generated with values from Hytale.  
   Currently generated with Hytale Server version `2026.01.24-6e2d4fc36`.  
 - **Usage**:  
-[Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-Sound-Event)
+[Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Sound-Event)
 - **Since**: INSERT VERSION
 ### Type: UUID
 - **Description**:
@@ -226,7 +226,7 @@ set {_uuid} to uuid of {_player}
   This type is auto-generated with values from Hytale.  
   Currently generated with Hytale Server version `2026.01.24-6e2d4fc36`.  
 - **Usage**:  
-[Click Here](https://github.com/SkriptDev/HySkript/wiki/usage-Weather)
+[Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Weather)
 - **Since**: INSERT VERSION
 ### Type: World
 - **Description**:
