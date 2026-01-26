@@ -1,3 +1,4 @@
+
 ### Expression: All Players
 - **Description**:
   Returns all players in the server or in a specific world.  
@@ -104,10 +105,12 @@ set {_loc} to location of context-player
 - **Description**:
   Create a new message from a string.  
   The translated option will use a translation key from the game's lang file instead of a raw string.  
+  The formatted option will parse the string as a TinyMessage string.  
 - **Patterns**:
    - `[new] [raw] message from %string%`
    - `[new] translated message from %string%`
-   - `"[new] message translation from %string%"`
+   - `[new] message translation from %string%`
+   - `[new] formatted message from %string%`
 - **Examples**:  
 ```applescript
 on player ready:
@@ -115,6 +118,8 @@ on player ready:
 	set message color of {_message} to "##0CB1F7"
 	send {_message} to player
 set {_message} to message translation from "server.chat.playerMessage"
+on player ready:
+	send formatted message from "<gradient:F5330C:27F5D6>WELCOME TO THE SERVER!!!" to player
 ```
 - **Since**: INSERT VERSION
 - **Return Type**: message
@@ -324,6 +329,21 @@ set world of {_loc} to world of player
 - **Since**: INSERT VERSION
 - **Return Type**: worlds
 
+### Expression: World Spawn Location
+- **Description**:
+  Get/set the spawn location of a world.  
+  When setting you can use a location, vector3i, vector3d, or a vector3f.  
+- **Patterns**:
+   - `%worlds%'[s] world spawn [location]`
+   - `[the] world spawn [location] of %worlds%`
+- **Examples**:  
+```applescript
+teleport all players to world spawn of world of player
+set world spawn of world of player to location of player
+```
+- **Since**: INSERT VERSION
+- **Return Type**: locations
+
 
 
 
@@ -361,11 +381,6 @@ if size of all players > 10:
 - **Since**: INSERT VERSION
 - **Return Type**: numbers
 
-### Expression: ExprAnswer
-- **Patterns**:
-   - `[the] [last] (answer|response)`
-- **Return Type**: string
-
 ### Expression: ExprArithmeticOperators
 - **Patterns**:
    - `%number%[ ]+[ ]%number%`
@@ -381,11 +396,20 @@ if size of all players > 10:
    - `root %number% of %number%`
 - **Return Type**: number
 
-### Expression: ExprBooleanOperators
+### Expression: Boolean Operators
+- **Description**:
+  Performs boolean operations on booleans.  
 - **Patterns**:
    - `not %=boolean%`
    - `%=boolean% (or|||) %=boolean%`
    - `%=boolean% (and|&&) %=boolean%`
+- **Examples**:  
+```applescript
+if {_boolean} and {_boolean2}:
+if {_boolean} or {_boolean2}:
+if not {_boolean}:
+```
+- **Since**: INSERT VERSION
 - **Return Type**: boolean
 
 ### Expression: ExprColorFromHex
@@ -426,9 +450,12 @@ if size of all players > 10:
    - `[the] (0:era|1:month|2:(weekday|day [(of|in) week])) [name] (of|in) [date] %date%`
 - **Return Type**: object
 
-### Expression: ExprDateNow
+### Expression: Current Date
+- **Description**:
+  The current date, the one from yesterday or the one from tomorrow.  
 - **Patterns**:
    - `(0:yesterday|1:now|2:tomorrow)`
+- **Since**: INSERT VERSION
 - **Return Type**: date
 
 ### Expression: ExprDateTimestamp
@@ -441,11 +468,6 @@ if size of all players > 10:
 - **Patterns**:
    - `today [at %time%]`
 - **Return Type**: date
-
-### Expression: ExprDefaultValue
-- **Patterns**:
-   - `%objects% (otherwise|?) %objects%`
-- **Return Type**: objects
 
 ### Expression: ExprDifference
 - **Patterns**:
@@ -630,10 +652,13 @@ set {_random} to random number between 10.5 and 20.5
    - `(0:pi|1:e|2:phi)`
 - **Return Type**: number
 
-### Expression: LitScriptName
+### Expression: Script Name
+- **Description**:
+  The name of the current executed script, without the extension.  
 - **Patterns**:
    - `[the] script[['s] name]`
    - `name of [the] script`
+- **Since**: INSERT VERSION
 - **Return Type**: string
 
 ### Expression: LitTimeConstants

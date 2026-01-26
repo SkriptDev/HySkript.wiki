@@ -1,3 +1,32 @@
+### Effect: Ban Player
+- **Description**:
+  Ban/unban the specified players with an optional reason, duration and by whom.  
+  If the sender is not specified, the ban will be issued by the console.  
+  If the duration is not specified, the ban will be permanent.  
+- **Patterns**:
+   - `ban %players/playerRefs/uuids%`
+   - `ban %players/playerRefs/uuids% by %commandSender%`
+   - `ban %players/playerRefs/uuids% for %duration%`
+   - `ban %players/playerRefs/uuids% for %duration% by %commandSender%`
+   - `ban %players/playerRefs/uuids% (for reason|due to|because) %string%`
+   - `ban %players/playerRefs/uuids% (for reason|due to|because) %string% by %commandSender%`
+   - `ban %players/playerRefs/uuids% for %duration% (for reason|due to|because) %string%`
+   - `ban %players/playerRefs/uuids% for %duration% (for reason|due to|because) %string% by %commandSender%`
+   - `unban %players/playerRefs/uuids%`
+- **Examples**:  
+```applescript
+ban player
+ban {_player} by player
+ban player for 10 minutes
+ban {_player} for 1 week by {_player}
+ban player due to "You cheated!"
+ban {_someUUID} due to "You cheated!" by player
+ban {_p} for 1 hour due to "You cheated!"
+ban {_p} for 10 minutes due to "Be nicer in chat" by player
+unban player
+unban {_uuid}
+```
+- **Since**: INSERT VERSION
 ### Effect: Broadcast
 - **Description**:
   Broadcasts a message to all players in the server or in a specific world.  
@@ -18,6 +47,19 @@ broadcast "Free Cheese At Spawn" in world named "default"
 ```applescript
 on chat:
 	cancel event
+```
+- **Since**: INSERT VERSION
+### Effect: Kick Player
+- **Description**:
+  Kicks the specified players with an optional reason.  
+- **Patterns**:
+   - `kick %players/playerRefs%`
+   - `kick %players/playerRefs% (for reason|due to|because) %string%`
+- **Examples**:  
+```applescript
+kick all players due to "Cheating!"
+kick player due to "Bad chat message!"
+kick all players
 ```
 - **Since**: INSERT VERSION
 ### Effect: Kill Entity
@@ -53,9 +95,6 @@ teleport all players to {_location}
 teleport player to bed location of player
 ```
 - **Since**: INSERT VERSION
-### Effect: EffAsk
-- **Patterns**:
-   - `(ask [for] [input]|input) %string%`
 ### Effect: EffAsync
 - **Patterns**:
    - `async[hronous[ly]] [(do|execute)] <.+>`
@@ -88,15 +127,9 @@ teleport player to bed location of player
 ### Effect: EffInlineCondition
 - **Patterns**:
    - `continue [only] if %=boolean%`
-### Effect: EffPrint
-- **Patterns**:
-   - `print %strings% [to [the] console]`
 ### Effect: EffReturn
 - **Patterns**:
    - `return %objects%`
-### Effect: EffShutdown
-- **Patterns**:
-   - `shut[ ]down [[the] [current] session]`
 ### Effect: EffWait
 - **Patterns**:
    - `(wait|halt) [for] %duration%`

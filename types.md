@@ -1,3 +1,11 @@
+### Type: Argument Type
+- **Description**:
+  Represents the types of arguments that can be used in commands.  
+- **Usage**:  
+`
+
+`
+- **Since**: INSERT VERSION
 ### Type: Biome
 - **Description**:
   Represents the types of biomes in the game.  
@@ -236,11 +244,25 @@ set {_uuid} to uuid of {_player}
 - **Description**:
   A date, represented as a string in the format 'yyyy-MM-dd HH:mm:ss'.  
 - **Since**: INSERT VERSION
+### Type: Double
+- **Description**:
+  A double floating-point number.  
+- **Since**: INSERT VERSION
 ### Type: Duration
 - **Description**:
   Represents a time-based amount of time, such as '34.5 seconds'.  
+### Type: Float
+- **Description**:
+  A floating-point number.  
+- **Since**: INSERT VERSION
 ### Type: Integer
+- **Description**:
+  A whole number.  
+- **Since**: INSERT VERSION
 ### Type: Number
+- **Description**:
+  A number (can be an integer/float/double/etc).  
+- **Since**: INSERT VERSION
 ### Type: Object
 - **Description**:
   Any possible object.  

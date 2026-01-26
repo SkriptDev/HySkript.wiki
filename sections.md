@@ -1,3 +1,9 @@
+### Section: Sub Command
+- **Description**:
+  Creates a sub command for a top level command or another sub command.  
+- **Patterns**:
+   - `sub command <.+>`
+- **Since**: INSERT VERSION
 ### Section: Spawn NPC
 - **Description**:
   Spawn an npc at a location.  
