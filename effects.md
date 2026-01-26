@@ -144,3 +144,6 @@ teleport player to bed location of player
 - **Patterns**:
    - `replace [(0:all|0:every|1:[the] first|2:[the] last)] [(regex:regex [pattern[s]])] %strings% in %strings% with %string%`
    - `replace [(0:all|0:every|1:[the] first|2:[the] last)] [(regex:regex [pattern[s]])] %strings% with %string% in %strings%`
+### Effect: EffFunctionCall
+- **Patterns**:
+   - `<(^[a-zA-Z0-9_]*)\((.*)\)>`

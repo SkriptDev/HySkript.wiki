@@ -251,6 +251,11 @@ set {_uuid} to uuid of {_player}
 ### Type: Duration
 - **Description**:
   Represents a time-based amount of time, such as '34.5 seconds'.  
+- **Usage**:  
+`
+year, week, day, hour, minute, second, millisecond
+`
+- **Since**: INSERT VERSION
 ### Type: Float
 - **Description**:
   A floating-point number.  

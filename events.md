@@ -106,3 +106,4 @@ world command /spawn:
 ### Event: EvtWhen
 - **Patterns**:
    - `when %=boolean%`
+### Event: StructFunction
