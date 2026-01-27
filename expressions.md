@@ -673,6 +673,11 @@ set {_random} to random number between 10.5 and 20.5
    - `whether %~=boolean%`
 - **Return Type**: boolean
 
+### Expression: LitFunctionParameter
+- **Patterns**:
+   - `<^[a-zA-Z0-9_]*>: <.+>`
+- **Return Type**: functionparameter
+
 ### Expression: LitMathConstants
 - **Patterns**:
    - `(0:pi|1:e|2:phi)`

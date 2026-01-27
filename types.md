@@ -260,6 +260,7 @@ year, week, day, hour, minute, second, millisecond
 - **Description**:
   A floating-point number.  
 - **Since**: INSERT VERSION
+### Type: Functionparameter
 ### Type: Integer
 - **Description**:
   A whole number.  
