@@ -1,5 +1,5 @@
-### Usage: Projectile
-```
+# Usage: Projectile
+```yaml
 arrow_fire
 arrow_frost
 arrow_fullcharge

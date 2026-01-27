@@ -1,5 +1,5 @@
-### Usage: Interaction
-```
+# Usage: Interaction
+```yaml
 ****************golem_crystal_earth_spin_heavy_next_interactions_0_interactions_0_next_next_next_next_next_interactions_0_interactions_0_next_next_next_next_hitentity_interactions_0
 ****************golem_crystal_flame_spin_heavy_next_interactions_0_interactions_0_next_next_next_next_next_interactions_0_interactions_0_next_next_next_next_hitentity_interactions_0
 ****************golem_crystal_frost_spin_heavy_next_interactions_0_interactions_0_next_next_next_next_next_interactions_0_interactions_0_next_next_next_next_hitentity_interactions_0

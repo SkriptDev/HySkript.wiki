@@ -1,5 +1,5 @@
-### Usage: Crafting Recipe
-```
+# Usage: Crafting Recipe
+```yaml
 alchemy_cauldron_big_recipe_generated_0
 alchemy_cauldron_recipe_generated_0
 armor_adamantite_chest_recipe_generated_0

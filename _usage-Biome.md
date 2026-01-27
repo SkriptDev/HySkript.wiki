@@ -1,5 +1,5 @@
-### Usage: Biome
-```
+# Usage: Biome
+```yaml
 arches
 basic
 basicforest

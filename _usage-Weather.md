@@ -1,5 +1,5 @@
-### Usage: Weather
-```
+# Usage: Weather
+```yaml
 blood_moon
 cave_deep
 cave_fog

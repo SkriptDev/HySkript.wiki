@@ -1,4 +1,4 @@
-### Event: Script Loading
+## Script Loading
 - **Description**:
   Triggered when a script is loaded.  
 - **Patterns**:
@@ -6,7 +6,7 @@
 - **Since**: INSERT VERSION
 - **ContextValues**:
    - `context-sender`
-### Event: Player Chat
+## Player Chat
 - **Description**:
   Event triggered when a player sends a message in chat.  
   This event can be cancelled.  
@@ -41,7 +41,7 @@ on player chat:
    - `context-uuid`
    - `context-reason`
    - `context-world`
-### Event: Player Join/Quit
+## Player Join/Quit
 - **Description**:
   Events triggered when a player joins or quits the server.  
 - **Patterns**:
@@ -51,7 +51,7 @@ on player chat:
 - **Since**: INSERT VERSION
 - **ContextValues**:
    - `context-player`
-### Event: Entity Remove
+## Entity Remove
 - **Description**:
   Called when an entity is removed from the world.  
 - **Patterns**:
@@ -80,7 +80,7 @@ on player chat:
    - `context-uuid`
    - `context-reason`
    - `context-world`
-### Event: Living Entity Inventory Change
+## Living Entity Inventory Change
 - **Description**:
   Called when an living entity's inventory changes.  
 - **Patterns**:
@@ -109,7 +109,7 @@ on player chat:
    - `context-uuid`
    - `context-reason`
    - `context-world`
-### Event: Add Player To World
+## Add Player To World
 - **Description**:
   Called when a player joins a world.  
 - **Patterns**:
@@ -137,7 +137,7 @@ on player chat:
    - `context-uuid`
    - `context-reason`
    - `context-world`
-### Event: Player Mouse Button
+## Player Mouse Button
 - **Description**:
   Called when a player clicks on the mouse.  
 - **Patterns**:
@@ -164,7 +164,7 @@ on player chat:
    - `context-uuid`
    - `context-reason`
    - `context-world`
-### Event: Player Mouse Motion
+## Player Mouse Motion
 - **Description**:
   Called when a player moves the mouse.  
 - **Patterns**:
@@ -191,7 +191,7 @@ on player chat:
    - `context-uuid`
    - `context-reason`
    - `context-world`
-### Event: Player Setup Connect
+## Player Setup Connect
 - **Description**:
   Called when a player is connecting to the server.  
 - **Patterns**:
@@ -218,7 +218,7 @@ on player chat:
    - `context-uuid`
    - `context-reason`
    - `context-world`
-### Event: Player Setup Disconnect
+## Player Setup Disconnect
 - **Description**:
   Called when a player is disconnecting to the server.  
 - **Patterns**:
@@ -245,7 +245,7 @@ on player chat:
    - `context-uuid`
    - `context-reason`
    - `context-world`
-### Event: Drain Player From World
+## Drain Player From World
 - **Description**:
   Really not sure...  
 - **Patterns**:
@@ -273,7 +273,7 @@ on player chat:
    - `context-uuid`
    - `context-reason`
    - `context-world`
-### Event: Boot
+## Boot
 - **Description**:
   Called when the server is starting up.  
 - **Patterns**:
@@ -300,7 +300,7 @@ on player chat:
    - `context-uuid`
    - `context-reason`
    - `context-world`
-### Event: Shutdown
+## Shutdown
 - **Description**:
   Called when the server is shutting down.  
 - **Patterns**:
@@ -332,12 +332,12 @@ on player chat:
    - `context-sender`
    - `context-world`
    - `context-command`
-### Event: EvtAtTime
+## EvtAtTime
 - **Patterns**:
    - `at %*time%`
-### Event: EvtPeriodical
+## EvtPeriodical
 - **Patterns**:
    - `every %*duration%`
-### Event: EvtWhen
+## EvtWhen
 - **Patterns**:
    - `when %=boolean%`

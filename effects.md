@@ -1,4 +1,4 @@
-### Effect: Ban Player
+## Ban Player
 - **Description**:
   Ban/unban the specified players with an optional reason, duration and by whom.  
   If the sender is not specified, the ban will be issued by the console.  
@@ -27,7 +27,7 @@ unban player
 unban {_uuid}
 ```
 - **Since**: INSERT VERSION
-### Effect: Broadcast
+## Broadcast
 - **Description**:
   Broadcasts a message to all players in the server or in a specific world.  
 - **Patterns**:
@@ -37,7 +37,7 @@ unban {_uuid}
 broadcast "HELLO EVERYONE!!!"
 broadcast "Free Cheese At Spawn" in world named "default"
 ```
-### Effect: Cancel Event
+## Cancel Event
 - **Description**:
   Cancels/uncancels the current event.  
 - **Patterns**:
@@ -49,7 +49,7 @@ on chat:
 	cancel event
 ```
 - **Since**: INSERT VERSION
-### Effect: Kick Player
+## Kick Player
 - **Description**:
   Kicks the specified players with an optional reason.  
 - **Patterns**:
@@ -62,7 +62,7 @@ kick player due to "Bad chat message!"
 kick all players
 ```
 - **Since**: INSERT VERSION
-### Effect: Kill Entity
+## Kill Entity
 - **Description**:
   Kills the specified entities with an optional damage cause.  
 - **Patterns**:
@@ -74,7 +74,7 @@ kill all players
 kill all players with damage cause slashing
 ```
 - **Since**: INSERT VERSION
-### Effect: Send Message
+## Send Message
 - **Description**:
   Sends a message to a command sender such as a player or the console.  
 - **Patterns**:
@@ -84,7 +84,7 @@ kill all players with damage cause slashing
 send "Welcome to the server" to player
 ```
 - **Since**: INSERT VERSION
-### Effect: Teleport
+## Teleport
 - **Description**:
   Teleport entities to a location.  
 - **Patterns**:
@@ -95,10 +95,10 @@ teleport all players to {_location}
 teleport player to bed location of player
 ```
 - **Since**: INSERT VERSION
-### Effect: EffAsync
+## EffAsync
 - **Patterns**:
    - `async[hronous[ly]] [(do|execute)] <.+>`
-### Effect: EffChange
+## EffChange
 - **Patterns**:
    - `set %~objects% to %objects%`
    - `%~objects% = %objects%`
@@ -109,41 +109,41 @@ teleport player to bed location of player
    - `remove (all|every) %objects% from %~objects%`
    - `(delete|clear) %~objects%`
    - `reset %~objects%`
-### Effect: EffContinue
+## EffContinue
 - **Patterns**:
    - `continue [%*integer% loop[s]]`
-### Effect: EffDoIf
+## EffDoIf
 - **Patterns**:
    - `[(do|execute)] <.+?>[,] [only] if %=boolean%`
-### Effect: EffEscape
+## EffEscape
 - **Patterns**:
    - `escape %integer% [(level|line)[s]]`
-### Effect: EffExit
+## EffExit
 - **Patterns**:
    - `(exit|stop) [[the] trigger]`
    - `(exit|stop) [(a|the [current]|this)] (0:section|1:loop|2:condition[al])`
    - `(exit|stop) %*integer% (0:section|1:loop|2:condition[al])[s]`
    - `(exit|stop) (every|all [[of] the]) (0:section|1:loop|2:condition[al])[s]`
-### Effect: EffInlineCondition
+## EffInlineCondition
 - **Patterns**:
    - `continue [only] if %=boolean%`
-### Effect: EffReturn
+## EffReturn
 - **Patterns**:
    - `return %objects%`
-### Effect: EffWait
+## EffWait
 - **Patterns**:
    - `(wait|halt) [for] %duration%`
    - `(wait|halt) (0:until|1:while) %=boolean% [for %*duration%]`
-### Effect: ExecExprListOperators
+## ExecExprListOperators
 - **Patterns**:
    - `extract [the] (0:last|1:first|2:%integer%(st|nd|rd|th)) element out [of] %objects%`
    - `pop %objects%`
    - `(shift|poll) %objects%`
    - `splice %objects% (0:from %integer% to %integer%|1:starting (at|from) %integer%|2:up to %integer%) [[with] step %integer%]`
-### Effect: ExecExprReplace
+## ExecExprReplace
 - **Patterns**:
    - `replace [(0:all|0:every|1:[the] first|2:[the] last)] [(regex:regex [pattern[s]])] %strings% in %strings% with %string%`
    - `replace [(0:all|0:every|1:[the] first|2:[the] last)] [(regex:regex [pattern[s]])] %strings% with %string% in %strings%`
-### Effect: EffFunctionCall
+## EffFunctionCall
 - **Patterns**:
    - `<(^[a-zA-Z0-9_]*)\((.*)\)>`

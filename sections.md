@@ -1,10 +1,10 @@
-### Section: Sub Command
+## Sub Command
 - **Description**:
   Creates a sub command for a top level command or another sub command.  
 - **Patterns**:
    - `sub command <.+>`
 - **Since**: INSERT VERSION
-### Section: Spawn NPC
+## Spawn NPC
 - **Description**:
   Spawn an npc at a location.  
 - **Patterns**:
@@ -18,17 +18,17 @@ player command /sheep:
 			send "ooOOoo a sheep has joined you" to {_p}
 ```
 - **Since**: INSERT VERSION
-### Section: SecAsync
+## SecAsync
 - **Patterns**:
    - `async[hronous[ly]]`
-### Section: SecCase
+## SecCase
 - **Patterns**:
    - `(case|when) %*objects%`
    - `([by] default|otherwise)`
-### Section: SecChance
+## SecChance
 - **Patterns**:
    - `chance of %number%[(1:%)]`
-### Section: Condition
+## Condition
 - **Description**:
   Executes code within its section if a condition is verified to be true.  
 - **Patterns**:
@@ -36,13 +36,13 @@ player command /sheep:
    - `else if %=boolean%`
    - `else`
 - **Since**: INSERT VERSION
-### Section: SecFilter
+## SecFilter
 - **Patterns**:
    - `filter %~objects%`
-### Section: SecFlatMap
+## SecFlatMap
 - **Patterns**:
    - `(flat map %~objects%|map %~objects% flat)`
-### Section: Loop
+## Loop
 - **Description**:
   Loops over all the values in a list or loop x number of times.  
 - **Patterns**:
@@ -56,13 +56,13 @@ loop all players:
 	add {_item} to inventory of loop-player
 ```
 - **Since**: INSERT VERSION
-### Section: SecMap
+## SecMap
 - **Patterns**:
    - `map %~objects%`
-### Section: SecSwitch
+## SecSwitch
 - **Patterns**:
    - `(switch|given|match) %object%`
-### Section: While Loop
+## While Loop
 - **Description**:
   This section will continue to execute/loop until the condition is no longer met.  
 - **Patterns**:

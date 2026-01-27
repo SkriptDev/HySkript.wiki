@@ -1,5 +1,5 @@
-### Usage: BlockType
-```
+# Usage: BlockType
+```yaml
 **bench_workbench_state_definitions_tier2_state_definitions_craftcompleted
 **bench_workbench_state_definitions_tier3_state_definitions_craftcompleted
 **furniture_dungeon_chest_legendary_large_state_definitions_openwindow_state_definitions_closewindow

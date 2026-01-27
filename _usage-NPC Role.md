@@ -1,5 +1,5 @@
-### Usage: NPC Role
-```
+# Usage: NPC Role
+```yaml
 antelope
 archaeopteryx
 armadillo

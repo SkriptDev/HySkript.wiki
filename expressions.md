@@ -1,5 +1,5 @@
 
-### Expression: All Players
+## All Players
 - **Description**:
   Returns all players in the server or in a specific world.  
 - **Patterns**:
@@ -13,7 +13,7 @@ kill all players
 ```
 - **Return Type**: players
 
-### Expression: Block Type
+## Block Type
 - **Description**:
   Returns the BlockType at a given location in a world.  
 - **Patterns**:
@@ -28,7 +28,7 @@ if blocktype at vector3i(1,1,1) = rock_stone_brick:
 - **Since**: INSERT VERSION
 - **Return Type**: blockType
 
-### Expression: Chat Message
+## Chat Message
 - **Description**:
   Returns the message sent in chat, can be changed.  
 - **Patterns**:
@@ -43,12 +43,12 @@ on chat:
 - **Since**: INSERT VERSION
 - **Return Type**: string
 
-### Expression: ExprClassInfoOf
+## ExprClassInfoOf
 - **Patterns**:
    - `class[ ]info of %objects%`
 - **Return Type**: string
 
-### Expression: Console
+## Console
 - **Description**:
   Returns the console (as a CommandSender).  
 - **Patterns**:
@@ -60,7 +60,7 @@ send "Hello Mr Console!" to console
 - **Since**: INSERT VERSION
 - **Return Type**: commandSenders
 
-### Expression: Inventory
+## Inventory
 - **Description**:
   Returns the inventory of a living entity.  
   An inventory can also be cleared.  
@@ -74,7 +74,7 @@ clear inventory of player
 - **Since**: INSERT VERSION
 - **Return Type**: inventories
 
-### Expression: ItemStack
+## ItemStack
 - **Description**:
   Create a new itemstack from an item.  
 - **Patterns**:
@@ -87,7 +87,7 @@ add itemstack of 3 of Food_Fish_Grilled to inventory of player
 - **Since**: INSERT VERSION
 - **Return Type**: itemstacks
 
-### Expression: Item Type
+## Item Type
 - **Description**:
   Returns the item type of an itemstack.  
 - **Patterns**:
@@ -100,7 +100,7 @@ set {_item} to itemtype of {_item}
 - **Since**: INSERT VERSION
 - **Return Type**: items
 
-### Expression: Location of Entity
+## Location of Entity
 - **Description**:
   Returns the location of an entity.  
 - **Patterns**:
@@ -113,7 +113,7 @@ set {_loc} to location of context-player
 - **Since**: INSERT VERSION
 - **Return Type**: locations
 
-### Expression: Message
+## Message
 - **Description**:
   Create a new message from a string.  
   The translated option will use a translation key from the game's lang file instead of a raw string.  
@@ -136,7 +136,7 @@ on player ready:
 - **Since**: INSERT VERSION
 - **Return Type**: message
 
-### Expression: Message Color
+## Message Color
 - **Description**:
   Get/set the color of a message.  
 - **Patterns**:
@@ -153,7 +153,7 @@ on player ready:
 - **Since**: INSERT VERSION
 - **Return Type**: strings
 
-### Expression: Message Link
+## Message Link
 - **Description**:
   Get/set the link of a message.  
 - **Patterns**:
@@ -169,7 +169,7 @@ on player ready:
 - **Since**: INSERT VERSION
 - **Return Type**: strings
 
-### Expression: Message Parameter
+## Message Parameter
 - **Description**:
   Get/set a parameters of a message.  
   These are used for filling in placeholders in translated message.  
@@ -191,7 +191,7 @@ on player ready:
 - **Since**: INSERT VERSION
 - **Return Type**: object
 
-### Expression: Message Properties
+## Message Properties
 - **Description**:
   Get/set different properties of a message.  
 - **Examples**:  
@@ -202,7 +202,7 @@ set monospace property of {_msg} to false
 - **Since**: INSERT VERSION
 - **Return Type**: boolean
 
-### Expression: NPC Type of Entity
+## NPC Type of Entity
 - **Description**:
   Returns the NPC type of an NPC entity.  
 - **Patterns**:
@@ -216,7 +216,7 @@ if npc type of {_entity} = sheep:
 - **Since**: INSERT VERSION
 - **Return Type**: npcroles
 
-### Expression: Name of Object
+## Name of Object
 - **Description**:
   Returns the name of an object.  
   Currently supports players, entities, and worlds.  
@@ -231,7 +231,7 @@ set {_w} to name of world of player
 - **Since**: INSERT VERSION
 - **Return Type**: strings
 
-### Expression: UUID of Object
+## UUID of Object
 - **Description**:
   Get the UUID of a player, player ref, entity, or world.  
 - **Patterns**:
@@ -244,7 +244,7 @@ set {_uuid} to uuid of {_player}
 - **Since**: INSERT VERSION
 - **Return Type**: uuids
 
-### Expression: UUID - Random
+## UUID - Random
 - **Description**:
   Generates a random UUID.  
 - **Patterns**:
@@ -256,7 +256,7 @@ set {_uuid} to random uuid
 - **Since**: INSERT VERSION
 - **Return Type**: uuids
 
-### Expression: Vector3d
+## Vector3d
 - **Description**:
   Represents a vector in 3D space using doubles.  
   Often used for the position of entities in a world.  
@@ -271,7 +271,7 @@ set {_pos} to Vector3d(1.1, 2.5, 3)
 - **Since**: INSERT VERSION
 - **Return Type**: vector3d
 
-### Expression: Vector3f
+## Vector3f
 - **Description**:
   Represents a vector in 3D space using floats.  
   Often used for the rotation of entities in a world.  
@@ -286,7 +286,7 @@ set {_pos} to vector3f(1.1, 2.5, 3)
 - **Since**: INSERT VERSION
 - **Return Type**: vector3f
 
-### Expression: Vector3i
+## Vector3i
 - **Description**:
   Represents a vector in 3D space using integers.  
   Often used for the position of blocks in a world.  
@@ -301,7 +301,7 @@ set {_pos} to vector3i(1, 2, 3)
 - **Since**: INSERT VERSION
 - **Return Type**: vector3i
 
-### Expression: World
+## World
 - **Description**:
   Get a world by name or UUID.  
 - **Patterns**:
@@ -313,7 +313,7 @@ set {_world} to world "default"
 - **Since**: INSERT VERSION
 - **Return Type**: worlds
 
-### Expression: World of Entity
+## World of Entity
 - **Description**:
   Returns the world of an entity.  
 - **Patterns**:
@@ -326,7 +326,7 @@ set {_world} to world of context-player
 - **Since**: INSERT VERSION
 - **Return Type**: worlds
 
-### Expression: World of Location
+## World of Location
 - **Description**:
   Returns the world of a location.  
   The world of a location can also be set.  
@@ -341,7 +341,7 @@ set world of {_loc} to world of player
 - **Since**: INSERT VERSION
 - **Return Type**: worlds
 
-### Expression: World Spawn Location
+## World Spawn Location
 - **Description**:
   Get/set the spawn location of a world.  
   When setting you can use a location, vector3i, vector3d, or a vector3f.  
@@ -365,7 +365,7 @@ set world spawn of world of player to location of player
 
 
 
-### Expression: ExecExprListOperators
+## ExecExprListOperators
 - **Patterns**:
    - `extract [the] (0:last|1:first|2:%integer%(st|nd|rd|th)) element out [of] %objects%`
    - `pop %objects%`
@@ -373,13 +373,13 @@ set world spawn of world of player to location of player
    - `splice %objects% (0:from %integer% to %integer%|1:starting (at|from) %integer%|2:up to %integer%) [[with] step %integer%]`
 - **Return Type**: objects
 
-### Expression: ExecExprReplace
+## ExecExprReplace
 - **Patterns**:
    - `replace [(0:all|0:every|1:[the] first|2:[the] last)] [(regex:regex [pattern[s]])] %strings% in %strings% with %string%`
    - `replace [(0:all|0:every|1:[the] first|2:[the] last)] [(regex:regex [pattern[s]])] %strings% with %string% in %strings%`
 - **Return Type**: strings
 
-### Expression: Amount
+## Amount
 - **Description**:
   Returns the amount of elements in a given list.  
 - **Patterns**:
@@ -393,7 +393,7 @@ if size of all players > 10:
 - **Since**: INSERT VERSION
 - **Return Type**: numbers
 
-### Expression: ExprArithmeticOperators
+## ExprArithmeticOperators
 - **Patterns**:
    - `%number%[ ]+[ ]%number%`
    - `%number%[ ]-[ ]%number%`
@@ -402,13 +402,13 @@ if size of all players > 10:
    - `%number%[ ]^[ ]%number%`
 - **Return Type**: number
 
-### Expression: ExprBinaryMathFunctions
+## ExprBinaryMathFunctions
 - **Patterns**:
    - `log[arithm] [base] %number% of %number%`
    - `root %number% of %number%`
 - **Return Type**: number
 
-### Expression: Boolean Operators
+## Boolean Operators
 - **Description**:
   Performs boolean operations on booleans.  
 - **Patterns**:
@@ -424,17 +424,17 @@ if not {_boolean}:
 - **Since**: INSERT VERSION
 - **Return Type**: boolean
 
-### Expression: ExprColorFromHex
+## ExprColorFromHex
 - **Patterns**:
    - `[the] color (from|of) [the] hex[adecimal] [value] %string%`
 - **Return Type**: color
 
-### Expression: ExprColorFromRGB
+## ExprColorFromRGB
 - **Patterns**:
    - `[the] color (from|of) [the] rgb[a] [value] %integers%`
 - **Return Type**: color
 
-### Expression: Color Value
+## Color Value
 - **Description**:
   The value of a certain color component.  
 - **Patterns**:
@@ -443,29 +443,29 @@ if not {_boolean}:
 - **Since**: INSERT VERSION
 - **Return Type**: objects
 
-### Expression: ExprDateAgoLater
+## ExprDateAgoLater
 - **Patterns**:
    - `%duration% (ago|in the past|before [the] [date] %date%)`
    - `%duration% (later|in the future|(from|after) [the] [date] %date%)`
 - **Return Type**: date
 
-### Expression: ExprDateFormatted
+## ExprDateFormatted
 - **Patterns**:
    - `[date] %date% formatted as %string%`
 - **Return Type**: string
 
-### Expression: ExprDateFromUnix
+## ExprDateFromUnix
 - **Patterns**:
    - `[the] date (from|of) [the] [(1:unix)] timestamp %integer%`
 - **Return Type**: date
 
-### Expression: ExprDateInformation
+## ExprDateInformation
 - **Patterns**:
    - `[the] (0:year[s]|1:month[s]|2:day[s] (of|in) year|3:day[s] (of|in) month|4:day[s] (of|in) week|5:hour[s]|6:minute[s]|7:second[s]|8:milli[second][s]) (of|in) %date/time%`
    - `[the] (0:era|1:month|2:(weekday|day [(of|in) week])) [name] (of|in) [date] %date%`
 - **Return Type**: object
 
-### Expression: Current Date
+## Current Date
 - **Description**:
   The current date, the one from yesterday or the one from tomorrow.  
 - **Patterns**:
@@ -473,7 +473,7 @@ if not {_boolean}:
 - **Since**: INSERT VERSION
 - **Return Type**: date
 
-### Expression: Unix Timestamp
+## Unix Timestamp
 - **Description**:
   The unix timestamp of a date.  
 - **Patterns**:
@@ -482,23 +482,23 @@ if not {_boolean}:
 - **Since**: INSERT VERSION
 - **Return Type**: numbers
 
-### Expression: ExprDateTodayAt
+## ExprDateTodayAt
 - **Patterns**:
    - `today [at %time%]`
 - **Return Type**: date
 
-### Expression: ExprDifference
+## ExprDifference
 - **Patterns**:
    - `[the] difference (between|of) %object% and %object%`
 - **Return Type**: object
 
-### Expression: ExprDurationSinceUntil
+## ExprDurationSinceUntil
 - **Patterns**:
    - `[the] (duration|time) [passed] since [date] %date%`
    - `[the] (duration|time) (until|till) [date] %date%`
 - **Return Type**: duration
 
-### Expression: ExprElement
+## ExprElement
 - **Patterns**:
    - `(0:[the] first|1:[the] last|2:[a] random|3:[the] %integer%(st|nd|rd|th)) element out [of] %objects%`
    - `[the] (0:first|1:last) %integer% elements out [of] %objects%`
@@ -506,12 +506,12 @@ if not {_boolean}:
    - `%objects%[%integer%]`
 - **Return Type**: object
 
-### Expression: ExprFunctionCall
+## ExprFunctionCall
 - **Patterns**:
    - `<(^[a-zA-Z0-9_]*)\((.*)\)>`
 - **Return Type**: object
 
-### Expression: Length
+## Length
 - **Description**:
   The length of a string.  
 - **Patterns**:
@@ -520,7 +520,7 @@ if not {_boolean}:
 - **Since**: INSERT VERSION
 - **Return Type**: numbers
 
-### Expression: Loop Value/Index
+## Loop Value/Index
 - **Description**:
   The currently looped value or index.  
   Index will always be represented as a string.  
@@ -538,30 +538,30 @@ loop {_var::*}
 - **Since**: INSERT VERSION
 - **Return Type**: object
 
-### Expression: ExprMutableList
+## ExprMutableList
 - **Patterns**:
    - `reverse[d] %objects%`
    - `shuffle[d] %objects%`
    - `sort[ed] %objects%`
 - **Return Type**: objects
 
-### Expression: ExprNumberConvertBase
+## ExprNumberConvertBase
 - **Patterns**:
    - `%integers% [converted] to (2:binary|8:octal|16:hex[adecimal]|64:base[ ]64|custom:base %integer%)`
    - `(2:binary|8:octal|10:decimal|16:hex[adecimal]|64:base[ ]64) %strings% [converted] to (2:binary|8:octal|10:decimal|16:hex[adecimal]|64:base[ ]64|custom:base %integer%)`
 - **Return Type**: strings
 
-### Expression: ExprParseAs
+## ExprParseAs
 - **Patterns**:
    - `%string% parsed as %*type% [(using format|formatted as) %string%]`
 - **Return Type**: object
 
-### Expression: ExprPrimeNumber
+## ExprPrimeNumber
 - **Patterns**:
    - `[the] %integer%(st|nd|rd|th) prime [number]`
 - **Return Type**: number
 
-### Expression: Random Number
+## Random Number
 - **Description**:
   Generates a random number between two numbers.  
 - **Patterns**:
@@ -575,17 +575,17 @@ set {_random} to random number between 10.5 and 20.5
 - **Since**: INSERT VERSION
 - **Return Type**: number
 
-### Expression: ExprRange
+## ExprRange
 - **Patterns**:
    - `[the] range from %object% to %object%`
 - **Return Type**: objects
 
-### Expression: ExprSingleParameter
+## ExprSingleParameter
 - **Patterns**:
    - `[the] (input|parameter)`
 - **Return Type**: object
 
-### Expression: ExprStringCase
+## ExprStringCase
 - **Patterns**:
    - `%strings% in (1:upper|2:lower)[ ]case`
    - `(1:upper|2:lower)[ ]case %strings%`
@@ -603,12 +603,12 @@ set {_random} to random number between 10.5 and 20.5
    - `(reverse[d]|mirror[ed]) %string%`
 - **Return Type**: strings
 
-### Expression: ExprStringCharAt
+## ExprStringCharAt
 - **Patterns**:
    - `[the] char[acter][s] at [(ind(ex[es]|ices)|pos[ition][s])] %integers% (of|in) %string%`
 - **Return Type**: strings
 
-### Expression: ExprStringChars
+## ExprStringChars
 - **Patterns**:
    - `[all [[of] the]] upper[ ]case char[acter]s in %strings%`
    - `[all [[of] the]] lower[ ]case char[acter]s in %strings%`
@@ -617,32 +617,32 @@ set {_random} to random number between 10.5 and 20.5
    - `[all [[of] the]] [white[ ]]space char[acter]s in %strings%`
 - **Return Type**: strings
 
-### Expression: ExprStringOccurrence
+## ExprStringOccurrence
 - **Patterns**:
    - `[the] (0:first|1:last) occurrence of %string% in %string%`
 - **Return Type**: number
 
-### Expression: ExprStringSplitJoin
+## ExprStringSplitJoin
 - **Patterns**:
    - `(concat[enate]|join) %strings% [(with|using|by) [[the] delimiter] %string%]`
    - `(split %string%|%string% split) (at|using|by) [[the] (delimiter|1:regex [pattern])] %string%`
    - `(split %string%|%string% split) (using|every) %integer% [char[acter][s]]`
 - **Return Type**: strings
 
-### Expression: ExprSubstring
+## ExprSubstring
 - **Patterns**:
    - `[the] (part|sub[ ](text|string)) of %string% (between|from) [(ind(ex[es]|ices)|char[acter][s])] %integer% (and|to) [(index|char[acter])] %integer%`
    - `[the] (0:first|1:last) [%integer%] char[acter][s] (of|in) %string%`
    - `[the] %integer% (0:first|1:last) char[acter]s (of|in) %string%`
 - **Return Type**: string
 
-### Expression: ExprTernary
+## ExprTernary
 - **Patterns**:
    - `%objects% if %=boolean%[,] (otherwise|else) %objects%`
    - `%=boolean% ? %objects% : %objects%`
 - **Return Type**: objects
 
-### Expression: ExprUnaryMathFunctions
+## ExprUnaryMathFunctions
 - **Patterns**:
    - `(abs %number%||%number%|)`
    - `%number%!`
@@ -663,27 +663,27 @@ set {_random} to random number between 10.5 and 20.5
    - `ln %number%`
 - **Return Type**: number
 
-### Expression: ExprVariableIndices
+## ExprVariableIndices
 - **Patterns**:
    - `[all [[of] the]] ind(exes|ices) of %^objects%`
 - **Return Type**: strings
 
-### Expression: ExprWhether
+## ExprWhether
 - **Patterns**:
    - `whether %~=boolean%`
 - **Return Type**: boolean
 
-### Expression: LitFunctionParameter
+## LitFunctionParameter
 - **Patterns**:
    - `<^[a-zA-Z0-9_]*>: <.+>`
 - **Return Type**: functionparameter
 
-### Expression: LitMathConstants
+## LitMathConstants
 - **Patterns**:
    - `(0:pi|1:e|2:phi)`
 - **Return Type**: number
 
-### Expression: Script Name
+## Script Name
 - **Description**:
   The name of the current executed script, without the extension.  
 - **Patterns**:
@@ -692,7 +692,7 @@ set {_random} to random number between 10.5 and 20.5
 - **Since**: INSERT VERSION
 - **Return Type**: string
 
-### Expression: LitTimeConstants
+## LitTimeConstants
 - **Patterns**:
    - `(0:noon|0:midday|1:midnight)`
    - `%*integer% o'[ ]clock`

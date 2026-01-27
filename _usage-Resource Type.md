@@ -1,5 +1,5 @@
-### Usage: Resource Type
-```
+# Usage: Resource Type
+```yaml
 bone
 books
 bricks

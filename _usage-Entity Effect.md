@@ -1,5 +1,5 @@
-### Usage: Entity Effect
-```
+# Usage: Entity Effect
+```yaml
 ******debug_forking_interactions_secondary_interactions_0_next_forkinteractions_interactions_1_effectid
 *****cae_test_combat_elite_goblin_combatactionevaluator_availableactions_swordsignature_ability_interactions_0_next_effectid
 *****cae_test_combat_elite_goblin_combatactionevaluator_availableactions_swordstrafesignature_ability_interactions_0_next_effectid

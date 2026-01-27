@@ -1,4 +1,4 @@
-### Type: Argument Type
+## Argument Type
 - **Description**:
   Represents the types of arguments that can be used in commands.  
 - **Usage**:  
@@ -6,7 +6,7 @@
 bool, boolean, double, float, int, integer, npc_role, npcrole, player_ref, playerref, role, rotation, string, text, uuid, vector3f, vector3i, world
 `
 - **Since**: INSERT VERSION
-### Type: Biome
+## Biome
 - **Description**:
   Represents the types of biomes in the game.  
   This type is auto-generated with values from Hytale.  
@@ -14,7 +14,7 @@ bool, boolean, double, float, int, integer, npc_role, npcrole, player_ref, playe
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Biome)
 - **Since**: INSERT VERSION
-### Type: Block Group
+## Block Group
 - **Description**:
   Represents the groups of blocks in the game.  
   This type is auto-generated with values from Hytale.  
@@ -22,7 +22,7 @@ bool, boolean, double, float, int, integer, npc_role, npcrole, player_ref, playe
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Block-Group)
 - **Since**: INSERT VERSION
-### Type: BlockType
+## BlockType
 - **Description**:
   Represents the types of blocks in the game.  
   This type is auto-generated with values from Hytale.  
@@ -34,15 +34,15 @@ bool, boolean, double, float, int, integer, npc_role, npcrole, player_ref, playe
 set {_block} to blocktype of block at player
 ```
 - **Since**: INSERT VERSION
-### Type: Chunk
+## Chunk
 - **Description**:
   Represents a chunk in a world. A chunk is a 32x32x(world height) set of blocks.  
 - **Since**: INSERT VERSION
-### Type: Command Sender
+## Command Sender
 - **Description**:
   Represents a command sender such as a player or the console.  
 - **Since**: INSERT VERSION
-### Type: Crafting Recipe
+## Crafting Recipe
 - **Description**:
   Represents the crafting recipes in the game.  
   This type is auto-generated with values from Hytale.  
@@ -50,7 +50,7 @@ set {_block} to blocktype of block at player
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Crafting-Recipe)
 - **Since**: INSERT VERSION
-### Type: Damage Cause
+## Damage Cause
 - **Description**:
   Represents the types of damage that can be caused to entities.  
   This type is auto-generated with values from Hytale.  
@@ -60,11 +60,11 @@ set {_block} to blocktype of block at player
 bludgeoning, command, drowning, elemental, environment, environmental, fall, fire, ice, outofworld, physical, poison, projectile, slashing, suffocation
 `
 - **Since**: INSERT VERSION
-### Type: Entity
+## Entity
 - **Description**:
   Represents any entity in the game, including players and mobs.  
 - **Since**: INSERT VERSION
-### Type: Entity Effect
+## Entity Effect
 - **Description**:
   Represents the types of effects that can be applied to entities.  
   This type is auto-generated with values from Hytale.  
@@ -72,7 +72,7 @@ bludgeoning, command, drowning, elemental, environment, environmental, fall, fir
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Entity-Effect)
 - **Since**: INSERT VERSION
-### Type: Environment
+## Environment
 - **Description**:
   Represents the types of environments in the game.  
   This type is auto-generated with values from Hytale.  
@@ -80,7 +80,7 @@ bludgeoning, command, drowning, elemental, environment, environmental, fall, fir
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Environment)
 - **Since**: INSERT VERSION
-### Type: Fluid
+## Fluid
 - **Description**:
   Represents the types of fluids in the game.  
   This type is auto-generated with values from Hytale.  
@@ -90,7 +90,7 @@ bludgeoning, command, drowning, elemental, environment, environmental, fall, fir
 empty, lava, lava_source, poison, poison_source, slime, slime_red, slime_red_source, slime_source, tar, tar_source, unknown, water, water_finite, water_source
 `
 - **Since**: INSERT VERSION
-### Type: Interaction
+## Interaction
 - **Description**:
   Represents the types of interactions that can be performed by entities.  
   This type is auto-generated with values from Hytale.  
@@ -98,11 +98,11 @@ empty, lava, lava_source, poison, poison_source, slime, slime_red, slime_red_sou
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Interaction)
 - **Since**: INSERT VERSION
-### Type: Inventory
+## Inventory
 - **Description**:
   Represents an inventory of an entity or block.  
 - **Since**: INSERT VERSION
-### Type: Inventory Action Type
+## Inventory Action Type
 - **Description**:
   Represents the types of actions that can be performed in an inventory.  
 - **Usage**:  
@@ -110,7 +110,7 @@ empty, lava, lava_source, poison, poison_source, slime, slime_red, slime_red_sou
 PutAll, QuickStack, Sort, TakeAll
 `
 - **Since**: INSERT VERSION
-### Type: Item
+## Item
 - **Description**:
   Represents the types of items in the game.  
   This type is auto-generated with values from Hytale.  
@@ -122,7 +122,7 @@ PutAll, QuickStack, Sort, TakeAll
 set {_i} to itemstack of Food_Fish_Grilled
 ```
 - **Since**: INSERT VERSION
-### Type: Item Stack
+## Item Stack
 - **Description**:
   Represents an item in an inventory slot.  
 - **Examples**:  
@@ -130,28 +130,28 @@ set {_i} to itemstack of Food_Fish_Grilled
 set {_i} to itemstack of Food_Fish_Grilled
 ```
 - **Since**: INSERT VERSION
-### Type: Living Entity
+## Living Entity
 - **Description**:
   Represents any living entity in the game, including players and mobs.  
 - **Since**: INSERT VERSION
-### Type: Location
+## Location
 - **Description**:
   Represents a location in a world.  
   A location contains a world, a position (vector3d) and a rotation (vector3f).  
 - **Since**: INSERT VERSION
-### Type: Message
+## Message
 - **Description**:
   Represents a stylized message sent to a message receiver.  
 - **Since**: INSERT VERSION
-### Type: Message Receiver
+## Message Receiver
 - **Description**:
   Represents a receiver of messages such as a player or the console.  
 - **Since**: INSERT VERSION
-### Type: NPC Entity
+## NPC Entity
 - **Description**:
   Represents an NPC entity in the game.  
 - **Since**: INSERT VERSION
-### Type: NPC Role
+## NPC Role
 - **Description**:
   Represents the type of NPCs in the game.  
 - **Usage**:  
@@ -161,15 +161,15 @@ set {_i} to itemstack of Food_Fish_Grilled
 coming soon
 ```
 - **Since**: INSERT VERSION
-### Type: Player
+## Player
 - **Description**:
   Represents a player in the game.  
 - **Since**: INSERT VERSION
-### Type: Player Ref
+## Player Ref
 - **Description**:
   Represents a reference to a player in the game.  
 - **Since**: INSERT VERSION
-### Type: Projectile
+## Projectile
 - **Description**:
   Represents the types of projectiles in the game.  
   This type is auto-generated with values from Hytale.  
@@ -177,7 +177,7 @@ coming soon
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Projectile)
 - **Since**: INSERT VERSION
-### Type: Resource Type
+## Resource Type
 - **Description**:
   Represents the types of resources in the game, such as woods and stones.  
   This type is auto-generated with values from Hytale.  
@@ -185,11 +185,11 @@ coming soon
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Resource-Type)
 - **Since**: INSERT VERSION
-### Type: Server
+## Server
 - **Description**:
   Represents the Hytale server.  
 - **Since**: INSERT VERSION
-### Type: Sound Event
+## Sound Event
 - **Description**:
   Represents the types of sounds in the game.  
   This type is auto-generated with values from Hytale.  
@@ -197,7 +197,7 @@ coming soon
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Sound-Event)
 - **Since**: INSERT VERSION
-### Type: UUID
+## UUID
 - **Description**:
   Represents a UUID.  
 - **Examples**:  
@@ -205,22 +205,22 @@ coming soon
 set {_uuid} to uuid of {_player}
 ```
 - **Since**: INSERT VERSION
-### Type: Vector3d
+## Vector3d
 - **Description**:
   Represents a vector in 3D space using doubles.  
   Often used for the position of entities in a world.  
 - **Since**: INSERT VERSION
-### Type: Vector3f
+## Vector3f
 - **Description**:
   Represents a vector in 3D space using floats.  
   Often used for the rotation of entities in a world.  
 - **Since**: INSERT VERSION
-### Type: Vector3i
+## Vector3i
 - **Description**:
   Represents a vector in 3D space using integers.  
   Often used for the position of blocks in a world.  
 - **Since**: INSERT VERSION
-### Type: Weather
+## Weather
 - **Description**:
   Represents the types of weather in the game.  
   This type is auto-generated with values from Hytale.  
@@ -228,27 +228,27 @@ set {_uuid} to uuid of {_player}
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Weather)
 - **Since**: INSERT VERSION
-### Type: World
+## World
 - **Description**:
   Represents a world in the game.  
 - **Since**: INSERT VERSION
-### Type: Boolean
+## Boolean
 - **Description**:
   A boolean value, represented as 'true' or 'false'.  
 - **Since**: INSERT VERSION
-### Type: Color
+## Color
 - **Description**:
   Represents a color.  
 - **Since**: INSERT VERSION
-### Type: Date
+## Date
 - **Description**:
   A date, represented as a string in the format 'yyyy-MM-dd HH:mm:ss'.  
 - **Since**: INSERT VERSION
-### Type: Double
+## Double
 - **Description**:
   A double floating-point number.  
 - **Since**: INSERT VERSION
-### Type: Duration
+## Duration
 - **Description**:
   Represents a time-based amount of time, such as '34.5 seconds'.  
 - **Usage**:  
@@ -256,24 +256,24 @@ set {_uuid} to uuid of {_player}
 year, week, day, hour, minute, second, millisecond
 `
 - **Since**: INSERT VERSION
-### Type: Float
+## Float
 - **Description**:
   A floating-point number.  
 - **Since**: INSERT VERSION
-### Type: Functionparameter
-### Type: Integer
+## Functionparameter
+## Integer
 - **Description**:
   A whole number.  
 - **Since**: INSERT VERSION
-### Type: Number
+## Number
 - **Description**:
   A number (can be an integer/float/double/etc).  
 - **Since**: INSERT VERSION
-### Type: Object
+## Object
 - **Description**:
   Any possible object.  
 - **Since**: INSERT VERSION
-### Type: String
+## String
 - **Description**:
   A string of characters.  
 - **Examples**:  
@@ -281,11 +281,11 @@ year, week, day, hour, minute, second, millisecond
 set {_string} to "Hello World!"
 ```
 - **Since**: INSERT VERSION
-### Type: Time
+## Time
 - **Description**:
   A time, represented as a string in the format 'HH:mm:ss'.  
 - **Since**: INSERT VERSION
-### Type: Type
+## Type
 - **Description**:
   Represents a type/class.  
 - **Since**: INSERT VERSION

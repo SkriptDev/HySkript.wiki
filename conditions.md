@@ -1,4 +1,4 @@
-### Condition: Permission
+## Permission
 - **Description**:
   Checks if the specified player(s) have the specified permission.  
 - **Patterns**:
@@ -9,7 +9,7 @@ if player has permission "hytale.admin":
 ```
 - **Since**: INSERT VERSION
 - **Return Type**: boolean
-### Condition: Compare
+## Compare
 - **Description**:
   Compares two expressions/objects.  
 - **Patterns**:
@@ -30,7 +30,7 @@ if 1 = 1:
 ```
 - **Since**: INSERT VERSION
 - **Return Type**: boolean
-### Condition: Contains
+## Contains
 - **Description**:
   Checks if a given list of objects contain a given element. You can also check if a string contains another string.  
 - **Patterns**:
@@ -43,17 +43,17 @@ if {_list::*} contains player:
 ```
 - **Since**: INSERT VERSION
 - **Return Type**: boolean
-### Condition: CondExprDateCompare
+## CondExprDateCompare
 - **Patterns**:
    - `%dates% (was|were)( more|(n't| not) less) than %duration% [ago]`
    - `%dates% (was|were)((n't| not) more| less) than %duration% [ago]`
 - **Return Type**: boolean
-### Condition: CondExprIsDivisible
+## CondExprIsDivisible
 - **Patterns**:
    - `%numbers% (is|are) divisible by %integer%`
    - `%numbers% (is|are)( not|n't) divisible by %integer%`
 - **Return Type**: boolean
-### Condition: Is Empty
+## Is Empty
 - **Description**:
   Checks if a given string or list is empty.  
 - **Patterns**:
@@ -66,12 +66,12 @@ if {_string} is not empty:
 ```
 - **Since**: INSERT VERSION
 - **Return Type**: boolean
-### Condition: CondExprIsPrime
+## CondExprIsPrime
 - **Patterns**:
    - `%numbers% (is|are) [a] prime [number[s]]`
    - `%numbers% (is|are)( not|n't) [a] prime [number[s]]`
 - **Return Type**: boolean
-### Condition: Is Set
+## Is Set
 - **Description**:
   Checks if an expression/object is set or not.  
 - **Patterns**:
@@ -83,11 +83,11 @@ if {_var} is set:
 ```
 - **Since**: INSERT VERSION
 - **Return Type**: boolean
-### Condition: CondExprMatch
+## CondExprMatch
 - **Patterns**:
    - `%strings% [(1:do[es](n't| not))] [(2:part[ial]ly)] match[es] %strings%`
 - **Return Type**: boolean
-### Condition: CondExprStartsEnds
+## CondExprStartsEnds
 - **Patterns**:
    - `%strings% (0:start|1:end)[s] with %strings%`
    - `%strings% do[es](n't| not) (0:start|1:end) with %strings%`

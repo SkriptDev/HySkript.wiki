@@ -1,5 +1,5 @@
-### Usage: Sound Event
-```
+# Usage: Sound Event
+```yaml
 empty
 sfx_alchemy_bench_close
 sfx_alchemy_bench_craft

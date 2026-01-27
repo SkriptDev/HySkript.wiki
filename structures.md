@@ -1,4 +1,4 @@
-### Structure: Command
+## Command
 - **Description**:
   Create a command.  
   **Command Format**:  
@@ -54,7 +54,7 @@ world command /spawn:
 		teleport all players to spawn location of context-world
 ```
 - **Since**: INSERT VERSION
-### Structure: Function
+## Function
 - **Description**:
   Creates a function that can be called from other scripts.  
 - **Patterns**:
