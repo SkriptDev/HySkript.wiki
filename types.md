@@ -6,6 +6,7 @@
 bool, boolean, double, float, int, integer, npc_role, npcrole, player_ref, playerref, role, rotation, string, text, uuid, vector3f, vector3i, world
 `
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Biome
 - **Description**:
   Represents the types of biomes in the game.  
@@ -14,6 +15,7 @@ bool, boolean, double, float, int, integer, npc_role, npcrole, player_ref, playe
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Biome)
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Block Group
 - **Description**:
   Represents the groups of blocks in the game.  
@@ -22,6 +24,7 @@ bool, boolean, double, float, int, integer, npc_role, npcrole, player_ref, playe
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Block-Group)
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## BlockType
 - **Description**:
   Represents the types of blocks in the game.  
@@ -34,14 +37,17 @@ bool, boolean, double, float, int, integer, npc_role, npcrole, player_ref, playe
 set {_block} to blocktype of block at player
 ```
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Chunk
 - **Description**:
   Represents a chunk in a world. A chunk is a 32x32x(world height) set of blocks.  
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Command Sender
 - **Description**:
   Represents a command sender such as a player or the console.  
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Crafting Recipe
 - **Description**:
   Represents the crafting recipes in the game.  
@@ -50,6 +56,7 @@ set {_block} to blocktype of block at player
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Crafting-Recipe)
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Damage Cause
 - **Description**:
   Represents the types of damage that can be caused to entities.  
@@ -60,10 +67,12 @@ set {_block} to blocktype of block at player
 bludgeoning, command, drowning, elemental, environment, environmental, fall, fire, ice, outofworld, physical, poison, projectile, slashing, suffocation
 `
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Entity
 - **Description**:
   Represents any entity in the game, including players and mobs.  
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Entity Effect
 - **Description**:
   Represents the types of effects that can be applied to entities.  
@@ -72,6 +81,7 @@ bludgeoning, command, drowning, elemental, environment, environmental, fall, fir
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Entity-Effect)
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Environment
 - **Description**:
   Represents the types of environments in the game.  
@@ -80,6 +90,7 @@ bludgeoning, command, drowning, elemental, environment, environmental, fall, fir
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Environment)
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Fluid
 - **Description**:
   Represents the types of fluids in the game.  
@@ -90,6 +101,7 @@ bludgeoning, command, drowning, elemental, environment, environmental, fall, fir
 empty, lava, lava_source, poison, poison_source, slime, slime_red, slime_red_source, slime_source, tar, tar_source, unknown, water, water_finite, water_source
 `
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Interaction
 - **Description**:
   Represents the types of interactions that can be performed by entities.  
@@ -98,10 +110,12 @@ empty, lava, lava_source, poison, poison_source, slime, slime_red, slime_red_sou
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Interaction)
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Inventory
 - **Description**:
   Represents an inventory of an entity or block.  
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Inventory Action Type
 - **Description**:
   Represents the types of actions that can be performed in an inventory.  
@@ -110,6 +124,7 @@ empty, lava, lava_source, poison, poison_source, slime, slime_red, slime_red_sou
 PutAll, QuickStack, Sort, TakeAll
 `
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Item
 - **Description**:
   Represents the types of items in the game.  
@@ -122,6 +137,7 @@ PutAll, QuickStack, Sort, TakeAll
 set {_i} to itemstack of Food_Fish_Grilled
 ```
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Item Stack
 - **Description**:
   Represents an item in an inventory slot.  
@@ -130,27 +146,33 @@ set {_i} to itemstack of Food_Fish_Grilled
 set {_i} to itemstack of Food_Fish_Grilled
 ```
 - **Since**: INSERT VERSION
+- **Can Serialize**: true
 ## Living Entity
 - **Description**:
   Represents any living entity in the game, including players and mobs.  
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Location
 - **Description**:
   Represents a location in a world.  
   A location contains a world, a position (vector3d) and a rotation (vector3f).  
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Message
 - **Description**:
   Represents a stylized message sent to a message receiver.  
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Message Receiver
 - **Description**:
   Represents a receiver of messages such as a player or the console.  
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## NPC Entity
 - **Description**:
   Represents an NPC entity in the game.  
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## NPC Role
 - **Description**:
   Represents the type of NPCs in the game.  
@@ -161,14 +183,17 @@ set {_i} to itemstack of Food_Fish_Grilled
 coming soon
 ```
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Player
 - **Description**:
   Represents a player in the game.  
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Player Ref
 - **Description**:
   Represents a reference to a player in the game.  
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Projectile
 - **Description**:
   Represents the types of projectiles in the game.  
@@ -177,6 +202,7 @@ coming soon
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Projectile)
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Resource Type
 - **Description**:
   Represents the types of resources in the game, such as woods and stones.  
@@ -185,10 +211,12 @@ coming soon
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Resource-Type)
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Server
 - **Description**:
   Represents the Hytale server.  
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Sound Event
 - **Description**:
   Represents the types of sounds in the game.  
@@ -197,6 +225,7 @@ coming soon
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Sound-Event)
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## UUID
 - **Description**:
   Represents a UUID.  
@@ -205,21 +234,25 @@ coming soon
 set {_uuid} to uuid of {_player}
 ```
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Vector3d
 - **Description**:
   Represents a vector in 3D space using doubles.  
   Often used for the position of entities in a world.  
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Vector3f
 - **Description**:
   Represents a vector in 3D space using floats.  
   Often used for the rotation of entities in a world.  
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Vector3i
 - **Description**:
   Represents a vector in 3D space using integers.  
   Often used for the position of blocks in a world.  
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Weather
 - **Description**:
   Represents the types of weather in the game.  
@@ -228,26 +261,32 @@ set {_uuid} to uuid of {_player}
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Weather)
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## World
 - **Description**:
   Represents a world in the game.  
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Boolean
 - **Description**:
   A boolean value, represented as 'true' or 'false'.  
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Color
 - **Description**:
   Represents a color.  
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Date
 - **Description**:
   A date, represented as a string in the format 'yyyy-MM-dd HH:mm:ss'.  
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Double
 - **Description**:
   A double floating-point number.  
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Duration
 - **Description**:
   Represents a time-based amount of time, such as '34.5 seconds'.  
@@ -256,23 +295,29 @@ set {_uuid} to uuid of {_player}
 year, week, day, hour, minute, second, millisecond
 `
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Float
 - **Description**:
   A floating-point number.  
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Functionparameter
+- **Can Serialize**: false
 ## Integer
 - **Description**:
   A whole number.  
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Number
 - **Description**:
   A number (can be an integer/float/double/etc).  
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Object
 - **Description**:
   Any possible object.  
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## String
 - **Description**:
   A string of characters.  
@@ -281,11 +326,14 @@ year, week, day, hour, minute, second, millisecond
 set {_string} to "Hello World!"
 ```
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Time
 - **Description**:
   A time, represented as a string in the format 'HH:mm:ss'.  
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Type
 - **Description**:
   Represents a type/class.  
 - **Since**: INSERT VERSION
+- **Can Serialize**: false
