@@ -48,6 +48,18 @@ on chat:
    - `class[ ]info of %objects%`
 - **Return Type**: string
 
+### Expression: Console
+- **Description**:
+  Returns the console (as a CommandSender).  
+- **Patterns**:
+   - `console`
+- **Examples**:  
+```applescript
+send "Hello Mr Console!" to console
+```
+- **Since**: INSERT VERSION
+- **Return Type**: commandSenders
+
 ### Expression: Inventory
 - **Description**:
   Returns the inventory of a living entity.  
