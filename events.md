@@ -19,9 +19,12 @@ on death of player:
 ```
 - **Since**: INSERT VERSION
 - **ContextValues**:
-   - `context-victim`
-   - `context-death-cause`
-   - `context-lost-items`
+   - `context-victim` returns a single entity
+   - `context-attacker` returns a single entity
+   - `context-damage-source` returns a single damageSource
+   - `context-death-cause` returns a single damageCause
+   - `context-death-info` returns a single damage
+   - `context-lost-items` returns multiple itemstacks
 ## Script Loading
 - **Description**:
   Triggered when a script is loaded.  
@@ -29,7 +32,7 @@ on death of player:
    - `[on] [script] load[ing]`
 - **Since**: INSERT VERSION
 - **ContextValues**:
-   - `context-sender`
+   - `context-sender` returns a single commandSender
 ## Player Chat
 - **Description**:
   Event triggered when a player sends a message in chat.  
@@ -45,26 +48,26 @@ on player chat:
 ```
 - **Since**: INSERT VERSION
 - **ContextValues**:
-   - `context-message`
-   - `context-sender`
-   - `context-playerref`
-   - `context-entity`
-   - `context-world`
-   - `context-player`
-   - `context-item`
-   - `context-target-entity`
-   - `context-target-block`
-   - `context-player`
-   - `context-item`
-   - `context-target-entity`
-   - `context-target-block`
-   - `context-name`
-   - `context-uuid`
-   - `context-reason`
-   - `context-name`
-   - `context-uuid`
-   - `context-reason`
-   - `context-world`
+   - `context-message` returns a single string
+   - `context-sender` returns a single playerRef
+   - `context-playerref` returns a single playerRef
+   - `context-entity` returns a single entity
+   - `context-world` returns a single world
+   - `context-player` returns a single player
+   - `context-item` returns a single item
+   - `context-target-entity` returns a single entity
+   - `context-target-block` returns a single vector3i
+   - `context-player` returns a single player
+   - `context-item` returns a single item
+   - `context-target-entity` returns a single entity
+   - `context-target-block` returns a single vector3i
+   - `context-name` returns a single string
+   - `context-uuid` returns a single uuid
+   - `context-reason` returns a single string
+   - `context-name` returns a single string
+   - `context-uuid` returns a single uuid
+   - `context-reason` returns a single string
+   - `context-world` returns a single world
 ## Player Join/Quit
 - **Description**:
   Events triggered when a player joins or quits the server.  
@@ -74,7 +77,7 @@ on player chat:
    - `[on] player quit`
 - **Since**: INSERT VERSION
 - **ContextValues**:
-   - `context-player`
+   - `context-player` returns a single player
 ## Entity Remove
 - **Description**:
   Called when an entity is removed from the world.  
@@ -84,26 +87,26 @@ on player chat:
    - `[on] entity removal`
 - **Since**: INSERT VERSION
 - **ContextValues**:
-   - `context-message`
-   - `context-sender`
-   - `context-playerref`
-   - `context-entity`
-   - `context-world`
-   - `context-player`
-   - `context-item`
-   - `context-target-entity`
-   - `context-target-block`
-   - `context-player`
-   - `context-item`
-   - `context-target-entity`
-   - `context-target-block`
-   - `context-name`
-   - `context-uuid`
-   - `context-reason`
-   - `context-name`
-   - `context-uuid`
-   - `context-reason`
-   - `context-world`
+   - `context-message` returns a single string
+   - `context-sender` returns a single playerRef
+   - `context-playerref` returns a single playerRef
+   - `context-entity` returns a single entity
+   - `context-world` returns a single world
+   - `context-player` returns a single player
+   - `context-item` returns a single item
+   - `context-target-entity` returns a single entity
+   - `context-target-block` returns a single vector3i
+   - `context-player` returns a single player
+   - `context-item` returns a single item
+   - `context-target-entity` returns a single entity
+   - `context-target-block` returns a single vector3i
+   - `context-name` returns a single string
+   - `context-uuid` returns a single uuid
+   - `context-reason` returns a single string
+   - `context-name` returns a single string
+   - `context-uuid` returns a single uuid
+   - `context-reason` returns a single string
+   - `context-world` returns a single world
 ## Living Entity Inventory Change
 - **Description**:
   Called when an living entity's inventory changes.  
@@ -113,26 +116,26 @@ on player chat:
    - `[on] living entity inventory changes`
 - **Since**: INSERT VERSION
 - **ContextValues**:
-   - `context-message`
-   - `context-sender`
-   - `context-playerref`
-   - `context-entity`
-   - `context-world`
-   - `context-player`
-   - `context-item`
-   - `context-target-entity`
-   - `context-target-block`
-   - `context-player`
-   - `context-item`
-   - `context-target-entity`
-   - `context-target-block`
-   - `context-name`
-   - `context-uuid`
-   - `context-reason`
-   - `context-name`
-   - `context-uuid`
-   - `context-reason`
-   - `context-world`
+   - `context-message` returns a single string
+   - `context-sender` returns a single playerRef
+   - `context-playerref` returns a single playerRef
+   - `context-entity` returns a single entity
+   - `context-world` returns a single world
+   - `context-player` returns a single player
+   - `context-item` returns a single item
+   - `context-target-entity` returns a single entity
+   - `context-target-block` returns a single vector3i
+   - `context-player` returns a single player
+   - `context-item` returns a single item
+   - `context-target-entity` returns a single entity
+   - `context-target-block` returns a single vector3i
+   - `context-name` returns a single string
+   - `context-uuid` returns a single uuid
+   - `context-reason` returns a single string
+   - `context-name` returns a single string
+   - `context-uuid` returns a single uuid
+   - `context-reason` returns a single string
+   - `context-world` returns a single world
 ## Add Player To World
 - **Description**:
   Called when a player joins a world.  
@@ -141,26 +144,26 @@ on player chat:
    - `[on] player added to world`
 - **Since**: INSERT VERSION
 - **ContextValues**:
-   - `context-message`
-   - `context-sender`
-   - `context-playerref`
-   - `context-entity`
-   - `context-world`
-   - `context-player`
-   - `context-item`
-   - `context-target-entity`
-   - `context-target-block`
-   - `context-player`
-   - `context-item`
-   - `context-target-entity`
-   - `context-target-block`
-   - `context-name`
-   - `context-uuid`
-   - `context-reason`
-   - `context-name`
-   - `context-uuid`
-   - `context-reason`
-   - `context-world`
+   - `context-message` returns a single string
+   - `context-sender` returns a single playerRef
+   - `context-playerref` returns a single playerRef
+   - `context-entity` returns a single entity
+   - `context-world` returns a single world
+   - `context-player` returns a single player
+   - `context-item` returns a single item
+   - `context-target-entity` returns a single entity
+   - `context-target-block` returns a single vector3i
+   - `context-player` returns a single player
+   - `context-item` returns a single item
+   - `context-target-entity` returns a single entity
+   - `context-target-block` returns a single vector3i
+   - `context-name` returns a single string
+   - `context-uuid` returns a single uuid
+   - `context-reason` returns a single string
+   - `context-name` returns a single string
+   - `context-uuid` returns a single uuid
+   - `context-reason` returns a single string
+   - `context-world` returns a single world
 ## Player Mouse Button
 - **Description**:
   Called when a player clicks on the mouse.  
@@ -168,26 +171,26 @@ on player chat:
    - `[on] player mouse button`
 - **Since**: INSERT VERSION
 - **ContextValues**:
-   - `context-message`
-   - `context-sender`
-   - `context-playerref`
-   - `context-entity`
-   - `context-world`
-   - `context-player`
-   - `context-item`
-   - `context-target-entity`
-   - `context-target-block`
-   - `context-player`
-   - `context-item`
-   - `context-target-entity`
-   - `context-target-block`
-   - `context-name`
-   - `context-uuid`
-   - `context-reason`
-   - `context-name`
-   - `context-uuid`
-   - `context-reason`
-   - `context-world`
+   - `context-message` returns a single string
+   - `context-sender` returns a single playerRef
+   - `context-playerref` returns a single playerRef
+   - `context-entity` returns a single entity
+   - `context-world` returns a single world
+   - `context-player` returns a single player
+   - `context-item` returns a single item
+   - `context-target-entity` returns a single entity
+   - `context-target-block` returns a single vector3i
+   - `context-player` returns a single player
+   - `context-item` returns a single item
+   - `context-target-entity` returns a single entity
+   - `context-target-block` returns a single vector3i
+   - `context-name` returns a single string
+   - `context-uuid` returns a single uuid
+   - `context-reason` returns a single string
+   - `context-name` returns a single string
+   - `context-uuid` returns a single uuid
+   - `context-reason` returns a single string
+   - `context-world` returns a single world
 ## Player Mouse Motion
 - **Description**:
   Called when a player moves the mouse.  
@@ -195,26 +198,26 @@ on player chat:
    - `[on] player mouse motion`
 - **Since**: INSERT VERSION
 - **ContextValues**:
-   - `context-message`
-   - `context-sender`
-   - `context-playerref`
-   - `context-entity`
-   - `context-world`
-   - `context-player`
-   - `context-item`
-   - `context-target-entity`
-   - `context-target-block`
-   - `context-player`
-   - `context-item`
-   - `context-target-entity`
-   - `context-target-block`
-   - `context-name`
-   - `context-uuid`
-   - `context-reason`
-   - `context-name`
-   - `context-uuid`
-   - `context-reason`
-   - `context-world`
+   - `context-message` returns a single string
+   - `context-sender` returns a single playerRef
+   - `context-playerref` returns a single playerRef
+   - `context-entity` returns a single entity
+   - `context-world` returns a single world
+   - `context-player` returns a single player
+   - `context-item` returns a single item
+   - `context-target-entity` returns a single entity
+   - `context-target-block` returns a single vector3i
+   - `context-player` returns a single player
+   - `context-item` returns a single item
+   - `context-target-entity` returns a single entity
+   - `context-target-block` returns a single vector3i
+   - `context-name` returns a single string
+   - `context-uuid` returns a single uuid
+   - `context-reason` returns a single string
+   - `context-name` returns a single string
+   - `context-uuid` returns a single uuid
+   - `context-reason` returns a single string
+   - `context-world` returns a single world
 ## Player Setup Connect
 - **Description**:
   Called when a player is connecting to the server.  
@@ -222,26 +225,26 @@ on player chat:
    - `[on] player setup connect`
 - **Since**: INSERT VERSION
 - **ContextValues**:
-   - `context-message`
-   - `context-sender`
-   - `context-playerref`
-   - `context-entity`
-   - `context-world`
-   - `context-player`
-   - `context-item`
-   - `context-target-entity`
-   - `context-target-block`
-   - `context-player`
-   - `context-item`
-   - `context-target-entity`
-   - `context-target-block`
-   - `context-name`
-   - `context-uuid`
-   - `context-reason`
-   - `context-name`
-   - `context-uuid`
-   - `context-reason`
-   - `context-world`
+   - `context-message` returns a single string
+   - `context-sender` returns a single playerRef
+   - `context-playerref` returns a single playerRef
+   - `context-entity` returns a single entity
+   - `context-world` returns a single world
+   - `context-player` returns a single player
+   - `context-item` returns a single item
+   - `context-target-entity` returns a single entity
+   - `context-target-block` returns a single vector3i
+   - `context-player` returns a single player
+   - `context-item` returns a single item
+   - `context-target-entity` returns a single entity
+   - `context-target-block` returns a single vector3i
+   - `context-name` returns a single string
+   - `context-uuid` returns a single uuid
+   - `context-reason` returns a single string
+   - `context-name` returns a single string
+   - `context-uuid` returns a single uuid
+   - `context-reason` returns a single string
+   - `context-world` returns a single world
 ## Player Setup Disconnect
 - **Description**:
   Called when a player is disconnecting to the server.  
@@ -249,26 +252,26 @@ on player chat:
    - `[on] player setup disconnect`
 - **Since**: INSERT VERSION
 - **ContextValues**:
-   - `context-message`
-   - `context-sender`
-   - `context-playerref`
-   - `context-entity`
-   - `context-world`
-   - `context-player`
-   - `context-item`
-   - `context-target-entity`
-   - `context-target-block`
-   - `context-player`
-   - `context-item`
-   - `context-target-entity`
-   - `context-target-block`
-   - `context-name`
-   - `context-uuid`
-   - `context-reason`
-   - `context-name`
-   - `context-uuid`
-   - `context-reason`
-   - `context-world`
+   - `context-message` returns a single string
+   - `context-sender` returns a single playerRef
+   - `context-playerref` returns a single playerRef
+   - `context-entity` returns a single entity
+   - `context-world` returns a single world
+   - `context-player` returns a single player
+   - `context-item` returns a single item
+   - `context-target-entity` returns a single entity
+   - `context-target-block` returns a single vector3i
+   - `context-player` returns a single player
+   - `context-item` returns a single item
+   - `context-target-entity` returns a single entity
+   - `context-target-block` returns a single vector3i
+   - `context-name` returns a single string
+   - `context-uuid` returns a single uuid
+   - `context-reason` returns a single string
+   - `context-name` returns a single string
+   - `context-uuid` returns a single uuid
+   - `context-reason` returns a single string
+   - `context-world` returns a single world
 ## Drain Player From World
 - **Description**:
   Really not sure...  
@@ -277,26 +280,26 @@ on player chat:
    - `[on] player drained from world`
 - **Since**: INSERT VERSION
 - **ContextValues**:
-   - `context-message`
-   - `context-sender`
-   - `context-playerref`
-   - `context-entity`
-   - `context-world`
-   - `context-player`
-   - `context-item`
-   - `context-target-entity`
-   - `context-target-block`
-   - `context-player`
-   - `context-item`
-   - `context-target-entity`
-   - `context-target-block`
-   - `context-name`
-   - `context-uuid`
-   - `context-reason`
-   - `context-name`
-   - `context-uuid`
-   - `context-reason`
-   - `context-world`
+   - `context-message` returns a single string
+   - `context-sender` returns a single playerRef
+   - `context-playerref` returns a single playerRef
+   - `context-entity` returns a single entity
+   - `context-world` returns a single world
+   - `context-player` returns a single player
+   - `context-item` returns a single item
+   - `context-target-entity` returns a single entity
+   - `context-target-block` returns a single vector3i
+   - `context-player` returns a single player
+   - `context-item` returns a single item
+   - `context-target-entity` returns a single entity
+   - `context-target-block` returns a single vector3i
+   - `context-name` returns a single string
+   - `context-uuid` returns a single uuid
+   - `context-reason` returns a single string
+   - `context-name` returns a single string
+   - `context-uuid` returns a single uuid
+   - `context-reason` returns a single string
+   - `context-world` returns a single world
 ## Boot
 - **Description**:
   Called when the server is starting up.  
@@ -304,26 +307,26 @@ on player chat:
    - `[on] boot`
 - **Since**: INSERT VERSION
 - **ContextValues**:
-   - `context-message`
-   - `context-sender`
-   - `context-playerref`
-   - `context-entity`
-   - `context-world`
-   - `context-player`
-   - `context-item`
-   - `context-target-entity`
-   - `context-target-block`
-   - `context-player`
-   - `context-item`
-   - `context-target-entity`
-   - `context-target-block`
-   - `context-name`
-   - `context-uuid`
-   - `context-reason`
-   - `context-name`
-   - `context-uuid`
-   - `context-reason`
-   - `context-world`
+   - `context-message` returns a single string
+   - `context-sender` returns a single playerRef
+   - `context-playerref` returns a single playerRef
+   - `context-entity` returns a single entity
+   - `context-world` returns a single world
+   - `context-player` returns a single player
+   - `context-item` returns a single item
+   - `context-target-entity` returns a single entity
+   - `context-target-block` returns a single vector3i
+   - `context-player` returns a single player
+   - `context-item` returns a single item
+   - `context-target-entity` returns a single entity
+   - `context-target-block` returns a single vector3i
+   - `context-name` returns a single string
+   - `context-uuid` returns a single uuid
+   - `context-reason` returns a single string
+   - `context-name` returns a single string
+   - `context-uuid` returns a single uuid
+   - `context-reason` returns a single string
+   - `context-world` returns a single world
 ## Shutdown
 - **Description**:
   Called when the server is shutting down.  
@@ -331,31 +334,31 @@ on player chat:
    - `[on] shutdown`
 - **Since**: INSERT VERSION
 - **ContextValues**:
-   - `context-message`
-   - `context-sender`
-   - `context-playerref`
-   - `context-entity`
-   - `context-world`
-   - `context-player`
-   - `context-item`
-   - `context-target-entity`
-   - `context-target-block`
-   - `context-player`
-   - `context-item`
-   - `context-target-entity`
-   - `context-target-block`
-   - `context-name`
-   - `context-uuid`
-   - `context-reason`
-   - `context-name`
-   - `context-uuid`
-   - `context-reason`
-   - `context-world`
+   - `context-message` returns a single string
+   - `context-sender` returns a single playerRef
+   - `context-playerref` returns a single playerRef
+   - `context-entity` returns a single entity
+   - `context-world` returns a single world
+   - `context-player` returns a single player
+   - `context-item` returns a single item
+   - `context-target-entity` returns a single entity
+   - `context-target-block` returns a single vector3i
+   - `context-player` returns a single player
+   - `context-item` returns a single item
+   - `context-target-entity` returns a single entity
+   - `context-target-block` returns a single vector3i
+   - `context-name` returns a single string
+   - `context-uuid` returns a single uuid
+   - `context-reason` returns a single string
+   - `context-name` returns a single string
+   - `context-uuid` returns a single uuid
+   - `context-reason` returns a single string
+   - `context-world` returns a single world
 - **ContextValues**:
-   - `context-player`
-   - `context-sender`
-   - `context-world`
-   - `context-command`
+   - `context-player` returns a single player
+   - `context-sender` returns a single commandSender
+   - `context-world` returns a single world
+   - `context-command` returns a single string
 ## EvtAtTime
 - **Patterns**:
    - `at %*time%`

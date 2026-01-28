@@ -57,6 +57,11 @@ set {_block} to blocktype of block at player
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Crafting-Recipe)
 - **Since**: INSERT VERSION
 - **Can Serialize**: false
+## Damage
+- **Description**:
+  Represents information about damage dealt to an entity.  
+- **Since**: INSERT VERSION
+- **Can Serialize**: false
 ## Damage Cause
 - **Description**:
   Represents the types of damage that can be caused to entities.  
@@ -66,6 +71,11 @@ set {_block} to blocktype of block at player
 `
 bludgeoning, command, drowning, elemental, environment, environmental, fall, fire, ice, outofworld, physical, poison, projectile, slashing, suffocation
 `
+- **Since**: INSERT VERSION
+- **Can Serialize**: false
+## Damage Source
+- **Description**:
+  Represents the source of damage when an entity is damaged/killed.  
 - **Since**: INSERT VERSION
 - **Can Serialize**: false
 ## Entity
