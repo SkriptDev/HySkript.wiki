@@ -60,6 +60,39 @@ send "Hello Mr Console!" to console
 - **Since**: INSERT VERSION
 - **Return Type**: commandSenders
 
+## Entity Health
+- **Description**:
+  Get/set the health of an entity.  
+  Also supports getting the min/max health, these cannot be changed.  
+- **Patterns**:
+   - `%livingEntities%'[s] [(min:min|max:max)] health`
+   - `[the] [(min:min|max:max)] health of %livingEntities%`
+- **Examples**:  
+```applescript
+set {_health} to health of player
+set health of player to 20
+if health of player is greater than 0:
+```
+- **Since**: INSERT VERSION
+- **Return Type**: numbers
+
+## Entity Stat
+- **Description**:
+  Get/set the stats of an entity.  
+- **Patterns**:
+   - `%entityStatType% stat of %livingEntities%`
+   - `%livingEntities%'[s] %entityStatType% stat`
+- **Examples**:  
+```applescript
+set {_o} to oxygen stat of player
+set health stat of all entities to 10
+set ammo stat of player to 5
+remove 3 from SignatureEnergy stat of player
+reset immunity stat of all players
+```
+- **Since**: INSERT VERSION
+- **Return Type**: number
+
 ## Inventory
 - **Description**:
   Returns the inventory of a living entity.  
@@ -555,11 +588,6 @@ loop {_var::*}
 - **Patterns**:
    - `%string% parsed as %*type% [(using format|formatted as) %string%]`
 - **Return Type**: object
-
-## ExprPrimeNumber
-- **Patterns**:
-   - `[the] %integer%(st|nd|rd|th) prime [number]`
-- **Return Type**: number
 
 ## Random Number
 - **Description**:

@@ -4,6 +4,17 @@
 - **Patterns**:
    - `sub command <.+>`
 - **Since**: INSERT VERSION
+## Execute In World
+- **Description**:
+  Executes the code inside the section in the specified world.  
+- **Patterns**:
+   - `execute in [world] %world%`
+- **Examples**:  
+```applescript
+execute in world of player:
+	kill player
+```
+- **Since**: INSERT VERSION
 ## Spawn NPC
 - **Description**:
   Spawn an npc at a location.  

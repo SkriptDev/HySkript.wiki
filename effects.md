@@ -49,6 +49,13 @@ on chat:
 	cancel event
 ```
 - **Since**: INSERT VERSION
+## Delay
+- **Description**:
+  Delays the execution of the next statements for a specified duration.  
+- **Patterns**:
+   - `(wait|halt) [for] %duration%`
+   - `(wait|halt) (0:until|1:while) %=boolean% [for %*duration%]`
+- **Since**: INSERT VERSION
 ## Kick Player
 - **Description**:
   Kicks the specified players with an optional reason.  
@@ -130,10 +137,6 @@ teleport player to bed location of player
 ## EffReturn
 - **Patterns**:
    - `return %objects%`
-## EffWait
-- **Patterns**:
-   - `(wait|halt) [for] %duration%`
-   - `(wait|halt) (0:until|1:while) %=boolean% [for %*duration%]`
 ## ExecExprListOperators
 - **Patterns**:
    - `extract [the] (0:last|1:first|2:%integer%(st|nd|rd|th)) element out [of] %objects%`
