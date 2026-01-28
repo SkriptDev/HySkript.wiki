@@ -1,3 +1,27 @@
+## Death Event
+- **Description**:
+  Called when an entity dies.  
+  **Patterns**:  
+  - `on death` = Death of all entities (players and NPCs).  
+  - `on death of player` = Death of players only.  
+  - `on death of npc` = Death of NPCs only.  
+- **Patterns**:
+   - `[on] death`
+   - `[on] death of player`
+   - `[on] death of npc`
+- **Examples**:  
+```applescript
+on death of player:
+	broadcast "Poor %context-victim%" has died!
+
+on death of player:
+	set {lost::%uuid of context-victim%} to context-lost-items
+```
+- **Since**: INSERT VERSION
+- **ContextValues**:
+   - `context-victim`
+   - `context-death-cause`
+   - `context-lost-items`
 ## Script Loading
 - **Description**:
   Triggered when a script is loaded.  

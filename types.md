@@ -126,7 +126,7 @@ empty, lava, lava_source, poison, poison_source, slime, slime_red, slime_red_sou
 - **Description**:
   Represents an inventory of an entity or block.  
 - **Since**: INSERT VERSION
-- **Can Serialize**: false
+- **Can Serialize**: true
 ## Inventory Action Type
 - **Description**:
   Represents the types of actions that can be performed in an inventory.  
