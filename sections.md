@@ -38,7 +38,7 @@ player command /sheep:
    - `([by] default|otherwise)`
 ## SecChance
 - **Patterns**:
-   - `chance of %number%[(1:%)]`
+   - `chance of %number%[(%)]`
 ## Condition
 - **Description**:
   Executes code within its section if a condition is verified to be true.  

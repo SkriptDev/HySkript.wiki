@@ -13,14 +13,14 @@ if player has permission "hytale.admin":
 - **Description**:
   Compares two expressions/objects.  
 - **Patterns**:
-   - `[(1:neither)] %objects% [(8:each)] ((is|are)(2:(n't [(8:each)]|[(8: each)] not|4:[(8: each)] neither)| [(8:each)]) (greater|more|higher|bigger|larger|above) [than] or (equal to|the same as)|>=) %objects% [(0x10:(each|0x18:respectively))]`
-   - `[(1:neither)] %objects% [(8:each)] ((is|are)(2:(n't [(8:each)]|[(8: each)] not|4:[(8: each)] neither)| [(8:each)]) (less|smaller|below) [than] or (equal to|the same as)|<=) %objects% [(0x10:(each|0x18:respectively))]`
-   - `[(1:neither)] %objects% [(8:each)] ((is|are)(2:(n't [(8:each)]|[(8: each)] not|4:[(8: each)] neither)| [(8:each)]) ((greater|more|higher|bigger|larger) than|above)|>) %objects% [(0x10:(each|0x18:respectively))]`
-   - `[(1:neither)] %objects% [(8:each)] ((is|are)(2:(n't [(8:each)]|[(8: each)] not|4:[(8: each)] neither)| [(8:each)]) ((less|smaller) than|below)|<) %objects% [(0x10:(each|0x18:respectively))]`
-   - `[(1:neither)] %objects% [(8:each)] (is|are)(2:n't [(8:each)]|2:[(8: each)] not) between %objects% and %objects% [(0x10:(each|0x18:respectively))]`
-   - `[(1:neither)] %objects% [(8:each)] (is|are) [(8:each)] between %objects% and %objects% [(0x10:(each|0x18:respectively))]`
-   - `[(1:neither)] %objects% [(8:each)] ((is|are)(2:(n't [(8:each)]|[(8: each)] not|4:[(8: each)] neither)) [equal to]|2:!=) %objects% [(0x10:(each|0x18:respectively))]`
-   - `[(1:neither)] %objects% [(8:each)] ((is|are) [(8:each)] [(equal to|the same as)]|=[=]) %objects% [(0x10:(each|0x18:respectively))]`
+   - `[(neither)] %objects% [(each)] ((is|are)((n't [(each)]|[( each)] not|[( each)] neither)| [(each)]) (greater|more|higher|bigger|larger|above) [than] or (equal to|the same as)|>=) %objects% [((each|respectively))]`
+   - `[(neither)] %objects% [(each)] ((is|are)((n't [(each)]|[( each)] not|[( each)] neither)| [(each)]) (less|smaller|below) [than] or (equal to|the same as)|<=) %objects% [((each|respectively))]`
+   - `[(neither)] %objects% [(each)] ((is|are)((n't [(each)]|[( each)] not|[( each)] neither)| [(each)]) ((greater|more|higher|bigger|larger) than|above)|>) %objects% [((each|respectively))]`
+   - `[(neither)] %objects% [(each)] ((is|are)((n't [(each)]|[( each)] not|[( each)] neither)| [(each)]) ((less|smaller) than|below)|<) %objects% [((each|respectively))]`
+   - `[(neither)] %objects% [(each)] (is|are)(n't [(each)]|[( each)] not) between %objects% and %objects% [((each|respectively))]`
+   - `[(neither)] %objects% [(each)] (is|are) [(each)] between %objects% and %objects% [((each|respectively))]`
+   - `[(neither)] %objects% [(each)] ((is|are)((n't [(each)]|[( each)] not|[( each)] neither)) [equal to]|!=) %objects% [((each|respectively))]`
+   - `[(neither)] %objects% [(each)] ((is|are) [(each)] [(equal to|the same as)]|=[=]) %objects% [((each|respectively))]`
 - **Examples**:  
 ```applescript
 if {_number} is greater than {_number2}:
@@ -34,8 +34,8 @@ if 1 = 1:
 - **Description**:
   Checks if a given list of objects contain a given element. You can also check if a string contains another string.  
 - **Patterns**:
-   - `%string% [(1:does(n't| not))] contain[s] %string%`
-   - `%objects% [(1:do[es](n't| not))] contain[s] %objects%`
+   - `%string% [(does(n't| not))] contain[s] %string%`
+   - `%objects% [(do[es](n't| not))] contain[s] %objects%`
 - **Examples**:  
 ```applescript
 if {_string} contains "hello":
@@ -57,8 +57,8 @@ if {_list::*} contains player:
 - **Description**:
   Checks if a given string or list is empty.  
 - **Patterns**:
-   - `%objects% (is|are)[(1:( not|n't))] empty`
-   - `%strings% (is|are)[(1:( not|n't))] [an] empty string[s]`
+   - `%objects% (is|are)[(( not|n't))] empty`
+   - `%strings% (is|are)[(( not|n't))] [an] empty string[s]`
 - **Examples**:  
 ```applescript
 if {_list::*} is empty:
@@ -85,10 +85,10 @@ if {_var} is set:
 - **Return Type**: boolean
 ## CondExprMatch
 - **Patterns**:
-   - `%strings% [(1:do[es](n't| not))] [(2:part[ial]ly)] match[es] %strings%`
+   - `%strings% [(do[es](n't| not))] [(part[ial]ly)] match[es] %strings%`
 - **Return Type**: boolean
 ## CondExprStartsEnds
 - **Patterns**:
-   - `%strings% (0:start|1:end)[s] with %strings%`
-   - `%strings% do[es](n't| not) (0:start|1:end) with %strings%`
+   - `%strings% (start|end)[s] with %strings%`
+   - `%strings% do[es](n't| not) (start|end) with %strings%`
 - **Return Type**: boolean

@@ -54,7 +54,7 @@ on chat:
   Delays the execution of the next statements for a specified duration.  
 - **Patterns**:
    - `(wait|halt) [for] %duration%`
-   - `(wait|halt) (0:until|1:while) %=boolean% [for %*duration%]`
+   - `(wait|halt) (until|while) %=boolean% [for %*duration%]`
 - **Since**: INSERT VERSION
 ## Kick Player
 - **Description**:
@@ -128,9 +128,9 @@ teleport player to bed location of player
 ## EffExit
 - **Patterns**:
    - `(exit|stop) [[the] trigger]`
-   - `(exit|stop) [(a|the [current]|this)] (0:section|1:loop|2:condition[al])`
-   - `(exit|stop) %*integer% (0:section|1:loop|2:condition[al])[s]`
-   - `(exit|stop) (every|all [[of] the]) (0:section|1:loop|2:condition[al])[s]`
+   - `(exit|stop) [(a|the [current]|this)] (section|loop|condition[al])`
+   - `(exit|stop) %*integer% (section|loop|condition[al])[s]`
+   - `(exit|stop) (every|all [[of] the]) (section|loop|condition[al])[s]`
 ## EffInlineCondition
 - **Patterns**:
    - `continue [only] if %=boolean%`
@@ -139,14 +139,14 @@ teleport player to bed location of player
    - `return %objects%`
 ## ExecExprListOperators
 - **Patterns**:
-   - `extract [the] (0:last|1:first|2:%integer%(st|nd|rd|th)) element out [of] %objects%`
+   - `extract [the] (last|first|%integer%(st|nd|rd|th)) element out [of] %objects%`
    - `pop %objects%`
    - `(shift|poll) %objects%`
-   - `splice %objects% (0:from %integer% to %integer%|1:starting (at|from) %integer%|2:up to %integer%) [[with] step %integer%]`
+   - `splice %objects% (from %integer% to %integer%|starting (at|from) %integer%|up to %integer%) [[with] step %integer%]`
 ## ExecExprReplace
 - **Patterns**:
-   - `replace [(0:all|0:every|1:[the] first|2:[the] last)] [(regex:regex [pattern[s]])] %strings% in %strings% with %string%`
-   - `replace [(0:all|0:every|1:[the] first|2:[the] last)] [(regex:regex [pattern[s]])] %strings% with %string% in %strings%`
+   - `replace [(all|every|[the] first|[the] last)] [(regex [pattern[s]])] %strings% in %strings% with %string%`
+   - `replace [(all|every|[the] first|[the] last)] [(regex [pattern[s]])] %strings% with %string% in %strings%`
 ## EffFunctionCall
 - **Patterns**:
    - `<(^[a-zA-Z0-9_]*)\((.*)\)>`

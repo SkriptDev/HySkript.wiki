@@ -65,8 +65,8 @@ send "Hello Mr Console!" to console
   Get/set the health of an entity.  
   Also supports getting the min/max health, these cannot be changed.  
 - **Patterns**:
-   - `%livingEntities%'[s] [(min:min|max:max)] health`
-   - `[the] [(min:min|max:max)] health of %livingEntities%`
+   - `%livingEntities%'[s] [(min|max)] health`
+   - `[the] [(min|max)] health of %livingEntities%`
 - **Examples**:  
 ```applescript
 set {_health} to health of player
@@ -400,24 +400,24 @@ set world spawn of world of player to location of player
 
 ## ExecExprListOperators
 - **Patterns**:
-   - `extract [the] (0:last|1:first|2:%integer%(st|nd|rd|th)) element out [of] %objects%`
+   - `extract [the] (last|first|%integer%(st|nd|rd|th)) element out [of] %objects%`
    - `pop %objects%`
    - `(shift|poll) %objects%`
-   - `splice %objects% (0:from %integer% to %integer%|1:starting (at|from) %integer%|2:up to %integer%) [[with] step %integer%]`
+   - `splice %objects% (from %integer% to %integer%|starting (at|from) %integer%|up to %integer%) [[with] step %integer%]`
 - **Return Type**: objects
 
 ## ExecExprReplace
 - **Patterns**:
-   - `replace [(0:all|0:every|1:[the] first|2:[the] last)] [(regex:regex [pattern[s]])] %strings% in %strings% with %string%`
-   - `replace [(0:all|0:every|1:[the] first|2:[the] last)] [(regex:regex [pattern[s]])] %strings% with %string% in %strings%`
+   - `replace [(all|every|[the] first|[the] last)] [(regex [pattern[s]])] %strings% in %strings% with %string%`
+   - `replace [(all|every|[the] first|[the] last)] [(regex [pattern[s]])] %strings% with %string% in %strings%`
 - **Return Type**: strings
 
 ## Amount
 - **Description**:
   Returns the amount of elements in a given list.  
 - **Patterns**:
-   - `%~objects%'[s] [(1:recursive)] (amount|number|size)`
-   - `[the] [(1:recursive)] (amount|number|size) of %~objects%`
+   - `%~objects%'[s] [(recursive)] (amount|number|size)`
+   - `[the] [(recursive)] (amount|number|size) of %~objects%`
 - **Examples**:  
 ```applescript
 set {_size} to size of {_var::*}
@@ -471,8 +471,8 @@ if not {_boolean}:
 - **Description**:
   The value of a certain color component.  
 - **Patterns**:
-   - `%colors%'[s] (0:hex[adecimal]|1:red|2:green|3:blue|4:alpha) value`
-   - `[the] (0:hex[adecimal]|1:red|2:green|3:blue|4:alpha) value of %colors%`
+   - `%colors%'[s] (hex[adecimal]|red|green|blue|alpha) value`
+   - `[the] (hex[adecimal]|red|green|blue|alpha) value of %colors%`
 - **Since**: INSERT VERSION
 - **Return Type**: objects
 
@@ -489,20 +489,20 @@ if not {_boolean}:
 
 ## ExprDateFromUnix
 - **Patterns**:
-   - `[the] date (from|of) [the] [(1:unix)] timestamp %integer%`
+   - `[the] date (from|of) [the] [(unix)] timestamp %integer%`
 - **Return Type**: date
 
 ## ExprDateInformation
 - **Patterns**:
-   - `[the] (0:year[s]|1:month[s]|2:day[s] (of|in) year|3:day[s] (of|in) month|4:day[s] (of|in) week|5:hour[s]|6:minute[s]|7:second[s]|8:milli[second][s]) (of|in) %date/time%`
-   - `[the] (0:era|1:month|2:(weekday|day [(of|in) week])) [name] (of|in) [date] %date%`
+   - `[the] (year[s]|month[s]|day[s] (of|in) year|day[s] (of|in) month|day[s] (of|in) week|hour[s]|minute[s]|second[s]|milli[second][s]) (of|in) %date/time%`
+   - `[the] (era|month|(weekday|day [(of|in) week])) [name] (of|in) [date] %date%`
 - **Return Type**: object
 
 ## Current Date
 - **Description**:
   The current date, the one from yesterday or the one from tomorrow.  
 - **Patterns**:
-   - `(0:yesterday|1:now|2:tomorrow)`
+   - `(yesterday|now|tomorrow)`
 - **Since**: INSERT VERSION
 - **Return Type**: date
 
@@ -510,8 +510,8 @@ if not {_boolean}:
 - **Description**:
   The unix timestamp of a date.  
 - **Patterns**:
-   - `[date] %date%'[s] [(1:unix)] timestamp`
-   - `[the] [(1:unix)] timestamp of [date] %date%`
+   - `[date] %date%'[s] [(unix)] timestamp`
+   - `[the] [(unix)] timestamp of [date] %date%`
 - **Since**: INSERT VERSION
 - **Return Type**: numbers
 
@@ -533,8 +533,8 @@ if not {_boolean}:
 
 ## ExprElement
 - **Patterns**:
-   - `(0:[the] first|1:[the] last|2:[a] random|3:[the] %integer%(st|nd|rd|th)) element out [of] %objects%`
-   - `[the] (0:first|1:last) %integer% elements out [of] %objects%`
+   - `([the] first|[the] last|[a] random|[the] %integer%(st|nd|rd|th)) element out [of] %objects%`
+   - `[the] (first|last) %integer% elements out [of] %objects%`
    - `%integer% random elements out [of] %objects%`
    - `%objects%[%integer%]`
 - **Return Type**: object
@@ -580,8 +580,8 @@ loop {_var::*}
 
 ## ExprNumberConvertBase
 - **Patterns**:
-   - `%integers% [converted] to (2:binary|8:octal|16:hex[adecimal]|64:base[ ]64|custom:base %integer%)`
-   - `(2:binary|8:octal|10:decimal|16:hex[adecimal]|64:base[ ]64) %strings% [converted] to (2:binary|8:octal|10:decimal|16:hex[adecimal]|64:base[ ]64|custom:base %integer%)`
+   - `%integers% [converted] to (binary|octal|hex[adecimal]|base[ ]64|base %integer%)`
+   - `(binary|octal|decimal|hex[adecimal]|base[ ]64) %strings% [converted] to (binary|octal|decimal|hex[adecimal]|base[ ]64|base %integer%)`
 - **Return Type**: strings
 
 ## ExprParseAs
@@ -593,8 +593,8 @@ loop {_var::*}
 - **Description**:
   Generates a random number between two numbers.  
 - **Patterns**:
-   - `[a] random integer [(1:strictly)] (from|between) %integer% (to|and) %integer%`
-   - `[a] random number [(1:strictly)] (from|between) %number% (to|and) %number%`
+   - `[a] random integer [(strictly)] (from|between) %integer% (to|and) %integer%`
+   - `[a] random number [(strictly)] (from|between) %number% (to|and) %number%`
 - **Examples**:  
 ```applescript
 set {_random} to random integer between 10 and 20
@@ -615,19 +615,19 @@ set {_random} to random number between 10.5 and 20.5
 
 ## ExprStringCase
 - **Patterns**:
-   - `%strings% in (1:upper|2:lower)[ ]case`
-   - `(1:upper|2:lower)[ ]case %strings%`
+   - `%strings% in (upper|lower)[ ]case`
+   - `(upper|lower)[ ]case %strings%`
    - `capitali(s|z)e[d] %strings%`
-   - `%strings% in [(0:lenient|3:strict) ](proper|title)[ ]case`
-   - `[(0:lenient|3:strict) ](proper|title)[ ]case %strings%`
-   - `%strings% in [(0:lenient|3:strict) ]camel[ ]case`
-   - `[(0:lenient|3:strict) ]camel[ ]case %strings%`
-   - `%strings% in [(0:lenient|3:strict) ]pascal[ ]case`
-   - `[(0:lenient|3:strict) ]pascal[ ]case %strings%`
-   - `%strings% in [(1:upper|2:lower|1:capital|1:screaming)[ ]]snake[ ]case`
-   - `[(1:upper|2:lower|1:capital|1:screaming)[ ]]snake[ ]case %strings%`
-   - `%strings% in [(1:upper|2:lower|1:capital)[ ]]kebab[ ]case`
-   - `[(1:upper|2:lower|1:capital)[ ]]kebab[ ]case %strings%`
+   - `%strings% in [(lenient|strict) ](proper|title)[ ]case`
+   - `[(lenient|strict) ](proper|title)[ ]case %strings%`
+   - `%strings% in [(lenient|strict) ]camel[ ]case`
+   - `[(lenient|strict) ]camel[ ]case %strings%`
+   - `%strings% in [(lenient|strict) ]pascal[ ]case`
+   - `[(lenient|strict) ]pascal[ ]case %strings%`
+   - `%strings% in [(upper|lower|capital|screaming)[ ]]snake[ ]case`
+   - `[(upper|lower|capital|screaming)[ ]]snake[ ]case %strings%`
+   - `%strings% in [(upper|lower|capital)[ ]]kebab[ ]case`
+   - `[(upper|lower|capital)[ ]]kebab[ ]case %strings%`
    - `(reverse[d]|mirror[ed]) %string%`
 - **Return Type**: strings
 
@@ -647,21 +647,21 @@ set {_random} to random number between 10.5 and 20.5
 
 ## ExprStringOccurrence
 - **Patterns**:
-   - `[the] (0:first|1:last) occurrence of %string% in %string%`
+   - `[the] (first|last) occurrence of %string% in %string%`
 - **Return Type**: number
 
 ## ExprStringSplitJoin
 - **Patterns**:
    - `(concat[enate]|join) %strings% [(with|using|by) [[the] delimiter] %string%]`
-   - `(split %string%|%string% split) (at|using|by) [[the] (delimiter|1:regex [pattern])] %string%`
+   - `(split %string%|%string% split) (at|using|by) [[the] (delimiter|regex [pattern])] %string%`
    - `(split %string%|%string% split) (using|every) %integer% [char[acter][s]]`
 - **Return Type**: strings
 
 ## ExprSubstring
 - **Patterns**:
    - `[the] (part|sub[ ](text|string)) of %string% (between|from) [(ind(ex[es]|ices)|char[acter][s])] %integer% (and|to) [(index|char[acter])] %integer%`
-   - `[the] (0:first|1:last) [%integer%] char[acter][s] (of|in) %string%`
-   - `[the] %integer% (0:first|1:last) char[acter]s (of|in) %string%`
+   - `[the] (first|last) [%integer%] char[acter][s] (of|in) %string%`
+   - `[the] %integer% (first|last) char[acter]s (of|in) %string%`
 - **Return Type**: string
 
 ## ExprTernary
@@ -708,7 +708,7 @@ set {_random} to random number between 10.5 and 20.5
 
 ## LitMathConstants
 - **Patterns**:
-   - `(0:pi|1:e|2:phi)`
+   - `(pi|e|phi)`
 - **Return Type**: number
 
 ## Script Name
@@ -722,7 +722,7 @@ set {_random} to random number between 10.5 and 20.5
 
 ## LitTimeConstants
 - **Patterns**:
-   - `(0:noon|0:midday|1:midnight)`
+   - `(noon|midday|midnight)`
    - `%*integer% o'[ ]clock`
 - **Return Type**: time
 
