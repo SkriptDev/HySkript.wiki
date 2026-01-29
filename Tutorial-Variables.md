@@ -87,3 +87,35 @@ Example: `{-myVariable}` will never save to file.
 These variables are still global, and will work across all your scripts.  
 They only live while the server is running.  
 As soon as the server stops, bye bye variable.  
+
+## Types:
+Depending on how you structure your variable, it can be a single variable or a list variable.
+### Single Variable:
+Single variables are just as they sound, they hold a single object.  
+Example:
+`set {myVariable} to name of player`
+
+In this example, this variable is named/indexed "myVariable" and will hold just one player object.
+
+### List Variable:
+List variables allow you to hold a list of objects.  
+The list is defined by using a double colon `::`.  
+Variables have three parts, their name, index and value. 
+Example:
+`set {variableName::variableIndex} to player`
+`set {variableName::*} to all players`
+
+This may look like a single variable, but it's able to hold more than one object.  
+The `::*` signifies that this is a list and can hold multiple objects.  
+When setting a list this way with multiple objects, they indexes will be created in numerical order starting at 1.  
+Example:
+`set {var::*} to all players`  
+Internally this would look like this:
+```vb
+{var::1} -> Bob
+{var::2} -> Simon
+{var::3} -> Sarah
+{var::4} -> Tim
+```
+
+
