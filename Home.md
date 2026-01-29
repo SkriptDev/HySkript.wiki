@@ -4,7 +4,7 @@ Welcome to the HySkript wiki!
 > These docs have very little details due to the base skript-parser being undocumented.  
 > More docs will be added soon™️ 
 
-Temp Docs:
+## Syntax Docs:
 - [Types](https://github.com/SkriptDev/HySkript/wiki/types)
 - [Structures](https://github.com/SkriptDev/HySkript/wiki/structures)
 - [Events](https://github.com/SkriptDev/HySkript/wiki/events)
