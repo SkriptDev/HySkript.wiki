@@ -89,6 +89,10 @@ These variables are still global, and will work across all your scripts.
 They only live while the server is running.  
 As soon as the server stops, bye bye variable.  
 
+### Global:
+All variables that do not start with an underscore will be considered global.  
+This means you can access them across any script file.  
+
 ## Types:
 Depending on how you structure your variable, it can be a single variable or a list variable.
 ### Single Variable:
@@ -118,5 +122,8 @@ Internally this would look like this:
 {var::3} -> Sarah
 {var::4} -> Tim
 ```
+
+> [!IMPORTANT]
+> Even though the index looks like a number, they're **ALWAYS** in string format.
 
 
