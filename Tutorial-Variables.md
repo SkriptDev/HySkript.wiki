@@ -1,4 +1,5 @@
-Variables Tutorial
+> [!IMPORTANT]
+> This file is still a work in progress.
 
 # Table of Contents:
 - [Databases Config](https://github.com/SkriptDev/HySkript/wiki/Tutorial-Variables#databases-config)
