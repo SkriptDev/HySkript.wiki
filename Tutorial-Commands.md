@@ -82,3 +82,25 @@ Execution:
 How it will look in game:    
 <img width="340" height="255" alt="Screenshot 2026-01-29 at 8 33 53 AM" src="https://github.com/user-attachments/assets/276a6bc7-c7dd-4267-bef0-a88b4426b4dd" />
 
+# Examples:
+A simple home command:  
+```AppleScript
+player command /home <name:string:"Name of home to teleport to">:
+    sub command set <name:string:"Name of home to teleport to">:
+        description: "Set a home to your current location"
+        permission: homes.command.home.set
+        trigger:
+            set {homes::%uuid of player%::%{_name}%} to location of player
+            send "Your home '%{_name}%'" has been set
+    description: "Teleport to a set home"
+    permission: homes.command.home
+    trigger:
+        if {homes::%uuid of player%::%{_name}%} is set:
+            teleport player to {homes::%uuid of player%::%{_name}%} 
+        else:
+            send "You don't have a home set for %{_name}%"
+```
+
+In game visual:  
+<img width="570" height="428" alt="Screenshot 2026-01-29 at 8 45 13 AM" src="https://github.com/user-attachments/assets/a0949e73-354f-41f8-9921-074ecc5c9a7f" />
+<img width="570" height="428" alt="Screenshot 2026-01-29 at 8 45 21 AM" src="https://github.com/user-attachments/assets/7997a99a-5f09-46fc-86c9-174b62094cd9" />
