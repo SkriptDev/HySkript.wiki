@@ -69,3 +69,20 @@ The default pattern is `(?!-).*`, which will save all variables EXCEPT variables
 Examples: `{-someVariable}` will not be saved to file.  
 We often refer to this as Ram/Memory variables.  
 You could also use the `.*` which is from the original version of Skript, which will save ALL variables (except local variables) to file.
+
+## Types:
+HySkript handles a few different types of variables.  
+### Prefix:
+#### Local:
+Any variable starting with an underscore `_` will never save to file.  
+These are called local variables.  
+They are local to the event/structure they're created in.  
+They are never passed out of that event.  
+They are local to each calling of said event/structure as well, meaning each time your code is run, the variables will be deleted as soon as the execution stops.
+
+#### Non Persistent:
+By default (editable in the config) variables that start with a hyphen will not be saved to file.  
+Example: `{-myVariable}` will never save to file.  
+These variables are still global, and will work across all your scripts.  
+They only live while the server is running.  
+As soon as the server stops, bye bye variable.  
