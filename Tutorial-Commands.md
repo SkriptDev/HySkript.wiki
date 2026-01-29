@@ -1,7 +1,7 @@
 HySkript allows you to create custom commands for your Hytale Server.  
 If you have ever used Skript before, this will be mostly familiar to you.
 
-## Structure:
+# Structure:
 You can define commands along with a description, permission, trigger and sub commands.
 ```AppleScript
 [type] command /name (arguments):
@@ -18,9 +18,9 @@ Let's break that down:
 - **Permission**: This is the permission a player is required to have to use this command.
 - **Trigger**: This is the section of code that will run when your command is executed.
 
-## Arguments:
+# Arguments:
 You can add arguments to your commands to gather more input from the command executor.  
-Argument setup:
+## Argument setup:
 `[<name:type:"description">]`
 - **Name**: This is the name of your argument that will show up in the Hytale command GUI [optional].
   - This is optional, if excluded the name will match the type.
@@ -32,7 +32,7 @@ Argument setup:
 - `[<>]` = Optional argument
 - `<>` = Required argument
 
-### Examples:
+## Examples:
 ```AppleScript
 player command /nickname <name:string:"New nickname to use">:
     trigger:
@@ -51,3 +51,30 @@ player command /nickname [<name:string:"New nickname to use">]:
 Now having an optional arg, we have two options:  
 `/nickname` = Will reset/remove the player's nickname   
 `/nickname --name MrBean` = Will set the player's nickname to "MrBean"  
+
+# Sub Commands:
+HySkript allows you to create sub commands.  
+This acts like a command within a command, executing different triggers depending on what is typed in the command.  
+
+## Structure:
+`sub command /name (arguments)`  
+This is basically the same as creating a command, except we replace the type with `sub`.   
+The type will default to patching the parent command.  
+For `(arguments)` see [**arguments**](https://github.com/SkriptDev/HySkript/wiki/Tutorial-Commands#arguments) above.
+
+## Examples:
+```AppleScript
+player command /kill:
+    sub command /allplayers:
+        trigger:
+            kill all players
+    trigger:
+        kill player
+```
+Execution:  
+`/kill` = Will kill the executing player.  
+`/kill allplayers` = Will kill all players.  
+
+How it will look in game:    
+<img width="340" height="255" alt="Screenshot 2026-01-29 at 8 33 53 AM" src="https://github.com/user-attachments/assets/276a6bc7-c7dd-4267-bef0-a88b4426b4dd" />
+
