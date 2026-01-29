@@ -38,7 +38,7 @@ if mod({_var}, 2) = 0:
 set {_v} to vector3d(1.234, 5.3, 1.999)
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: [object](https://github.com/SkriptDev/HySkript/wiki/types#object)
+- **Return Type**: [vector3d](https://github.com/SkriptDev/HySkript/wiki/types#vector3d)
 ## Vector3f
 - **Description**:
   Creates a vector3f with float coordinates.  
