@@ -52,6 +52,10 @@ Now having an optional arg, we have two options:
 `/nickname` = Will reset/remove the player's nickname   
 `/nickname --name MrBean` = Will set the player's nickname to "MrBean"  
 
+How it will look in game:    
+<img width="425" height="323" alt="Screenshot 2026-01-29 at 8 36 07 AM" src="https://github.com/user-attachments/assets/50c38b4b-857c-4293-8bea-1ba717abe37f" />
+
+
 # Sub Commands:
 HySkript allows you to create sub commands.  
 This acts like a command within a command, executing different triggers depending on what is typed in the command.  
