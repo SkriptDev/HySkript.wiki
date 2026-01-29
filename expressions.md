@@ -264,6 +264,22 @@ set {_w} to name of world of player
 - **Since**: INSERT VERSION
 - **Return Type**: strings
 
+## Player Respawn Locations
+- **Description**:
+  Get the respawn locations of a player.  
+  If world is not specified, locations in all worlds are returned.  
+- **Patterns**:
+   - `[player] respawn locations of %player%`
+   - `[player] respawn locations of %player% in %worlds%`
+- **Examples**:  
+```applescript
+set {_locs::*} to respawn locations of player
+set {_locs::*} to respawn locations of player in world of player
+teleport player to random element out of respawn locations of player in world of player
+```
+- **Since**: INSERT VERSION
+- **Return Type**: locations
+
 ## UUID of Object
 - **Description**:
   Get the UUID of a player, player ref, entity, or world.  
@@ -346,33 +362,19 @@ set {_world} to world "default"
 - **Since**: INSERT VERSION
 - **Return Type**: worlds
 
-## World of Entity
+## World of
 - **Description**:
-  Returns the world of an entity.  
-- **Patterns**:
-   - `%entities%'[s] world`
-   - `[the] world of %entities%`
-- **Examples**:  
-```applescript
-set {_world} to world of context-player
-```
-- **Since**: INSERT VERSION
-- **Return Type**: worlds
-
-## World of Location
-- **Description**:
-  Returns the world of a location.  
+  Get the world of a location/entity.  
   The world of a location can also be set.  
 - **Patterns**:
-   - `%locations%'[s] world`
-   - `[the] world of %locations%`
+   - `world of %location/entity%`
 - **Examples**:  
 ```applescript
 set {_world} to world of {_location}
 set world of {_loc} to world of player
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: worlds
+- **Return Type**: world
 
 ## World Spawn Location
 - **Description**:
