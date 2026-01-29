@@ -1,6 +1,9 @@
 > [!IMPORTANT]
 > This file is still a work in progress.
 
+Variables in HySkript work the same way as Skript (for Minecraft).  
+Incase you haven't used Skript before, this tutorial should outline the basic understanding of how variables are handled.
+
 # Table of Contents:
 - [Databases Config](https://github.com/SkriptDev/HySkript/wiki/Tutorial-Variables#databases-config)
 - [Variable Types](https://github.com/SkriptDev/HySkript/wiki/Tutorial-Variables#types)
