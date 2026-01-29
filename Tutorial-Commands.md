@@ -69,7 +69,7 @@ For `(arguments)` see [**arguments**](https://github.com/SkriptDev/HySkript/wiki
 ## Examples:
 ```AppleScript
 player command /kill:
-    sub command /allplayers:
+    sub command allplayers:
         trigger:
             kill all players
     trigger:
