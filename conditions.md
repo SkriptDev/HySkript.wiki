@@ -8,7 +8,7 @@
 if player has permission "hytale.admin":
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: boolean
+- **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
 ## Compare
 - **Description**:
   Compares two expressions/objects.  
@@ -29,7 +29,7 @@ if {_string} is not equal to {_string2}:
 if 1 = 1:
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: boolean
+- **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
 ## Contains
 - **Description**:
   Checks if a given list of objects contain a given element. You can also check if a string contains another string.  
@@ -42,17 +42,17 @@ if {_string} contains "hello":
 if {_list::*} contains player:
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: boolean
+- **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
 ## CondExprDateCompare
 - **Patterns**:
    - `%dates% (was|were)( more|(n't| not) less) than %duration% [ago]`
    - `%dates% (was|were)((n't| not) more| less) than %duration% [ago]`
-- **Return Type**: boolean
+- **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
 ## CondExprIsDivisible
 - **Patterns**:
    - `%numbers% (is|are) divisible by %integer%`
    - `%numbers% (is|are)( not|n't) divisible by %integer%`
-- **Return Type**: boolean
+- **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
 ## Is Empty
 - **Description**:
   Checks if a given string or list is empty.  
@@ -65,12 +65,12 @@ if {_list::*} is empty:
 if {_string} is not empty:
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: boolean
+- **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
 ## CondExprIsPrime
 - **Patterns**:
    - `%numbers% (is|are) [a] prime [number[s]]`
    - `%numbers% (is|are)( not|n't) [a] prime [number[s]]`
-- **Return Type**: boolean
+- **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
 ## Is Set
 - **Description**:
   Checks if an expression/object is set or not.  
@@ -82,13 +82,13 @@ if {_string} is not empty:
 if {_var} is set:
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: boolean
+- **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
 ## CondExprMatch
 - **Patterns**:
    - `%strings% [(do[es](n't| not))] [(part[ial]ly)] match[es] %strings%`
-- **Return Type**: boolean
+- **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
 ## CondExprStartsEnds
 - **Patterns**:
    - `%strings% (start|end)[s] with %strings%`
    - `%strings% do[es](n't| not) (start|end) with %strings%`
-- **Return Type**: boolean
+- **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)

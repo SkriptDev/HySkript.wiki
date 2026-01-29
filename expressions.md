@@ -11,7 +11,7 @@ loop all players in world of player:
 loop all players:
 kill all players
 ```
-- **Return Type**: players
+- **Return Type**: [players](https://github.com/SkriptDev/HySkript/wiki/types#player)
 
 ## Block Type
 - **Description**:
@@ -26,7 +26,7 @@ set {_block} to blocktype at vector3i(1, 2, 3) in world of player
 if blocktype at vector3i(1,1,1) = rock_stone_brick:
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: blockType
+- **Return Type**: [blockType](https://github.com/SkriptDev/HySkript/wiki/types#blocktype)
 
 ## Chat Message
 - **Description**:
@@ -41,12 +41,12 @@ on chat:
 			replace loop-value with "****" in chat message
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: string
+- **Return Type**: [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
 ## ExprClassInfoOf
 - **Patterns**:
    - `class[ ]info of %objects%`
-- **Return Type**: string
+- **Return Type**: [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
 ## Console
 - **Description**:
@@ -58,7 +58,7 @@ on chat:
 send "Hello Mr Console!" to console
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: commandSenders
+- **Return Type**: [commandSenders](https://github.com/SkriptDev/HySkript/wiki/types#command-sender)
 
 ## Entity Health
 - **Description**:
@@ -74,7 +74,7 @@ set health of player to 20
 if health of player is greater than 0:
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: numbers
+- **Return Type**: [numbers](https://github.com/SkriptDev/HySkript/wiki/types#number)
 
 ## Entity Stat
 - **Description**:
@@ -91,7 +91,7 @@ remove 3 from SignatureEnergy stat of player
 reset immunity stat of all players
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: number
+- **Return Type**: [number](https://github.com/SkriptDev/HySkript/wiki/types#number)
 
 ## Inventory
 - **Description**:
@@ -105,7 +105,7 @@ set {_inv} to inventory of player
 clear inventory of player
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: inventories
+- **Return Type**: [inventories](https://github.com/SkriptDev/HySkript/wiki/types#inventory)
 
 ## ItemStack
 - **Description**:
@@ -118,7 +118,7 @@ set {_stack} to itemstack of Food_Fish_Grilled
 add itemstack of 3 of Food_Fish_Grilled to inventory of player
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: itemstacks
+- **Return Type**: [itemstacks](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
 
 ## Item Type
 - **Description**:
@@ -131,7 +131,7 @@ add itemstack of 3 of Food_Fish_Grilled to inventory of player
 set {_item} to itemtype of {_item}
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: items
+- **Return Type**: [items](https://github.com/SkriptDev/HySkript/wiki/types#item)
 
 ## Location of Entity
 - **Description**:
@@ -144,7 +144,7 @@ set {_item} to itemtype of {_item}
 set {_loc} to location of context-player
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: locations
+- **Return Type**: [locations](https://github.com/SkriptDev/HySkript/wiki/types#location)
 
 ## Message
 - **Description**:
@@ -167,7 +167,7 @@ on player ready:
 	send formatted message from "<gradient:F5330C:27F5D6>WELCOME TO THE SERVER!!!" to player
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: message
+- **Return Type**: [message](https://github.com/SkriptDev/HySkript/wiki/types#message)
 
 ## Message Color
 - **Description**:
@@ -184,7 +184,7 @@ on player ready:
 	send {_message} to player
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: strings
+- **Return Type**: [strings](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
 ## Message Link
 - **Description**:
@@ -200,7 +200,7 @@ on player ready:
 	send {_message} to player
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: strings
+- **Return Type**: [strings](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
 ## Message Parameter
 - **Description**:
@@ -222,7 +222,7 @@ on player ready:
 	send {_m} to player
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: object
+- **Return Type**: [object](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
 ## Message Properties
 - **Description**:
@@ -233,7 +233,7 @@ set bold property of {_msg} to true
 set monospace property of {_msg} to false
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: boolean
+- **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
 
 ## NPC Type of Entity
 - **Description**:
@@ -247,7 +247,7 @@ set {_type} to npc type of target entity
 if npc type of {_entity} = sheep:
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: npcroles
+- **Return Type**: [npcroles](https://github.com/SkriptDev/HySkript/wiki/types#npc-role)
 
 ## Name of Object
 - **Description**:
@@ -262,7 +262,7 @@ set {_name} to name of player
 set {_w} to name of world of player
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: strings
+- **Return Type**: [strings](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
 ## Player Respawn Locations
 - **Description**:
@@ -278,7 +278,7 @@ set {_locs::*} to respawn locations of player in world of player
 teleport player to random element out of respawn locations of player in world of player
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: locations
+- **Return Type**: [locations](https://github.com/SkriptDev/HySkript/wiki/types#location)
 
 ## UUID of Object
 - **Description**:
@@ -291,7 +291,7 @@ teleport player to random element out of respawn locations of player in world of
 set {_uuid} to uuid of {_player}
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: uuids
+- **Return Type**: [uuids](https://github.com/SkriptDev/HySkript/wiki/types#uuid)
 
 ## UUID - Random
 - **Description**:
@@ -303,7 +303,7 @@ set {_uuid} to uuid of {_player}
 set {_uuid} to random uuid
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: uuids
+- **Return Type**: [uuids](https://github.com/SkriptDev/HySkript/wiki/types#uuid)
 
 ## Vector3d
 - **Description**:
@@ -318,7 +318,7 @@ set {_pos} to Vector3d from 1.1, 2, 3.3
 set {_pos} to Vector3d(1.1, 2.5, 3)
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: vector3d
+- **Return Type**: [vector3d](https://github.com/SkriptDev/HySkript/wiki/types#vector3d)
 
 ## Vector3f
 - **Description**:
@@ -333,7 +333,7 @@ set {_pos} to vector3f from 1.1, 2, 3.3
 set {_pos} to vector3f(1.1, 2.5, 3)
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: vector3f
+- **Return Type**: [vector3f](https://github.com/SkriptDev/HySkript/wiki/types#vector3f)
 
 ## Vector3i
 - **Description**:
@@ -348,7 +348,7 @@ set {_pos} to vector3i from 1, 2, 3
 set {_pos} to vector3i(1, 2, 3)
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: vector3i
+- **Return Type**: [vector3i](https://github.com/SkriptDev/HySkript/wiki/types#vector3i)
 
 ## World
 - **Description**:
@@ -360,7 +360,7 @@ set {_pos} to vector3i(1, 2, 3)
 set {_world} to world "default"
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: worlds
+- **Return Type**: [worlds](https://github.com/SkriptDev/HySkript/wiki/types#world)
 
 ## World of
 - **Description**:
@@ -374,7 +374,7 @@ set {_world} to world of {_location}
 set world of {_loc} to world of player
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: world
+- **Return Type**: [world](https://github.com/SkriptDev/HySkript/wiki/types#world)
 
 ## World Spawn Location
 - **Description**:
@@ -389,7 +389,7 @@ teleport all players to world spawn of world of player
 set world spawn of world of player to location of player
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: locations
+- **Return Type**: [locations](https://github.com/SkriptDev/HySkript/wiki/types#location)
 
 
 
@@ -406,13 +406,13 @@ set world spawn of world of player to location of player
    - `pop %objects%`
    - `(shift|poll) %objects%`
    - `splice %objects% (from %integer% to %integer%|starting (at|from) %integer%|up to %integer%) [[with] step %integer%]`
-- **Return Type**: objects
+- **Return Type**: [objects](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
 ## ExecExprReplace
 - **Patterns**:
    - `replace [(all|every|[the] first|[the] last)] [(regex [pattern[s]])] %strings% in %strings% with %string%`
    - `replace [(all|every|[the] first|[the] last)] [(regex [pattern[s]])] %strings% with %string% in %strings%`
-- **Return Type**: strings
+- **Return Type**: [strings](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
 ## Amount
 - **Description**:
@@ -426,7 +426,7 @@ set {_size} to size of {_var::*}
 if size of all players > 10:
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: numbers
+- **Return Type**: [numbers](https://github.com/SkriptDev/HySkript/wiki/types#number)
 
 ## ExprArithmeticOperators
 - **Patterns**:
@@ -435,13 +435,13 @@ if size of all players > 10:
    - `%number%[ ]*[ ]%number%`
    - `%number%[ ]/[ ]%number%`
    - `%number%[ ]^[ ]%number%`
-- **Return Type**: number
+- **Return Type**: [number](https://github.com/SkriptDev/HySkript/wiki/types#number)
 
 ## ExprBinaryMathFunctions
 - **Patterns**:
    - `log[arithm] [base] %number% of %number%`
    - `root %number% of %number%`
-- **Return Type**: number
+- **Return Type**: [number](https://github.com/SkriptDev/HySkript/wiki/types#number)
 
 ## Boolean Operators
 - **Description**:
@@ -457,17 +457,17 @@ if {_boolean} or {_boolean2}:
 if not {_boolean}:
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: boolean
+- **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
 
 ## ExprColorFromHex
 - **Patterns**:
    - `[the] color (from|of) [the] hex[adecimal] [value] %string%`
-- **Return Type**: color
+- **Return Type**: [color](https://github.com/SkriptDev/HySkript/wiki/types#color)
 
 ## ExprColorFromRGB
 - **Patterns**:
    - `[the] color (from|of) [the] rgb[a] [value] %integers%`
-- **Return Type**: color
+- **Return Type**: [color](https://github.com/SkriptDev/HySkript/wiki/types#color)
 
 ## Color Value
 - **Description**:
@@ -476,29 +476,29 @@ if not {_boolean}:
    - `%colors%'[s] (hex[adecimal]|red|green|blue|alpha) value`
    - `[the] (hex[adecimal]|red|green|blue|alpha) value of %colors%`
 - **Since**: INSERT VERSION
-- **Return Type**: objects
+- **Return Type**: [objects](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
 ## ExprDateAgoLater
 - **Patterns**:
    - `%duration% (ago|in the past|before [the] [date] %date%)`
    - `%duration% (later|in the future|(from|after) [the] [date] %date%)`
-- **Return Type**: date
+- **Return Type**: [date](https://github.com/SkriptDev/HySkript/wiki/types#date)
 
 ## ExprDateFormatted
 - **Patterns**:
    - `[date] %date% formatted as %string%`
-- **Return Type**: string
+- **Return Type**: [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
 ## ExprDateFromUnix
 - **Patterns**:
    - `[the] date (from|of) [the] [(unix)] timestamp %integer%`
-- **Return Type**: date
+- **Return Type**: [date](https://github.com/SkriptDev/HySkript/wiki/types#date)
 
 ## ExprDateInformation
 - **Patterns**:
    - `[the] (year[s]|month[s]|day[s] (of|in) year|day[s] (of|in) month|day[s] (of|in) week|hour[s]|minute[s]|second[s]|milli[second][s]) (of|in) %date/time%`
    - `[the] (era|month|(weekday|day [(of|in) week])) [name] (of|in) [date] %date%`
-- **Return Type**: object
+- **Return Type**: [object](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
 ## Current Date
 - **Description**:
@@ -506,7 +506,7 @@ if not {_boolean}:
 - **Patterns**:
    - `(yesterday|now|tomorrow)`
 - **Since**: INSERT VERSION
-- **Return Type**: date
+- **Return Type**: [date](https://github.com/SkriptDev/HySkript/wiki/types#date)
 
 ## Unix Timestamp
 - **Description**:
@@ -515,23 +515,23 @@ if not {_boolean}:
    - `[date] %date%'[s] [(unix)] timestamp`
    - `[the] [(unix)] timestamp of [date] %date%`
 - **Since**: INSERT VERSION
-- **Return Type**: numbers
+- **Return Type**: [numbers](https://github.com/SkriptDev/HySkript/wiki/types#number)
 
 ## ExprDateTodayAt
 - **Patterns**:
    - `today [at %time%]`
-- **Return Type**: date
+- **Return Type**: [date](https://github.com/SkriptDev/HySkript/wiki/types#date)
 
 ## ExprDifference
 - **Patterns**:
    - `[the] difference (between|of) %object% and %object%`
-- **Return Type**: object
+- **Return Type**: [object](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
 ## ExprDurationSinceUntil
 - **Patterns**:
    - `[the] (duration|time) [passed] since [date] %date%`
    - `[the] (duration|time) (until|till) [date] %date%`
-- **Return Type**: duration
+- **Return Type**: [duration](https://github.com/SkriptDev/HySkript/wiki/types#duration)
 
 ## ExprElement
 - **Patterns**:
@@ -539,12 +539,12 @@ if not {_boolean}:
    - `[the] (first|last) %integer% elements out [of] %objects%`
    - `%integer% random elements out [of] %objects%`
    - `%objects%[%integer%]`
-- **Return Type**: object
+- **Return Type**: [object](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
 ## ExprFunctionCall
 - **Patterns**:
    - `<(^[a-zA-Z0-9_]*)\((.*)\)>`
-- **Return Type**: object
+- **Return Type**: [object](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
 ## Length
 - **Description**:
@@ -553,7 +553,7 @@ if not {_boolean}:
    - `%string%'[s] length`
    - `[the] length of %string%`
 - **Since**: INSERT VERSION
-- **Return Type**: numbers
+- **Return Type**: [numbers](https://github.com/SkriptDev/HySkript/wiki/types#number)
 
 ## Loop Value/Index
 - **Description**:
@@ -571,25 +571,25 @@ loop {_var::*}
 		add loop-value to inventory of player
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: object
+- **Return Type**: [object](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
 ## ExprMutableList
 - **Patterns**:
    - `reverse[d] %objects%`
    - `shuffle[d] %objects%`
    - `sort[ed] %objects%`
-- **Return Type**: objects
+- **Return Type**: [objects](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
 ## ExprNumberConvertBase
 - **Patterns**:
    - `%integers% [converted] to (binary|octal|hex[adecimal]|base[ ]64|base %integer%)`
    - `(binary|octal|decimal|hex[adecimal]|base[ ]64) %strings% [converted] to (binary|octal|decimal|hex[adecimal]|base[ ]64|base %integer%)`
-- **Return Type**: strings
+- **Return Type**: [strings](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
 ## ExprParseAs
 - **Patterns**:
    - `%string% parsed as %*type% [(using format|formatted as) %string%]`
-- **Return Type**: object
+- **Return Type**: [object](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
 ## Random Number
 - **Description**:
@@ -603,17 +603,17 @@ set {_random} to random integer between 10 and 20
 set {_random} to random number between 10.5 and 20.5
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: number
+- **Return Type**: [number](https://github.com/SkriptDev/HySkript/wiki/types#number)
 
 ## ExprRange
 - **Patterns**:
    - `[the] range from %object% to %object%`
-- **Return Type**: objects
+- **Return Type**: [objects](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
 ## ExprSingleParameter
 - **Patterns**:
    - `[the] (input|parameter)`
-- **Return Type**: object
+- **Return Type**: [object](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
 ## ExprStringCase
 - **Patterns**:
@@ -631,12 +631,12 @@ set {_random} to random number between 10.5 and 20.5
    - `%strings% in [(upper|lower|capital)[ ]]kebab[ ]case`
    - `[(upper|lower|capital)[ ]]kebab[ ]case %strings%`
    - `(reverse[d]|mirror[ed]) %string%`
-- **Return Type**: strings
+- **Return Type**: [strings](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
 ## ExprStringCharAt
 - **Patterns**:
    - `[the] char[acter][s] at [(ind(ex[es]|ices)|pos[ition][s])] %integers% (of|in) %string%`
-- **Return Type**: strings
+- **Return Type**: [strings](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
 ## ExprStringChars
 - **Patterns**:
@@ -645,32 +645,32 @@ set {_random} to random number between 10.5 and 20.5
    - `[all [[of] the]] digit char[acter]s in %strings%`
    - `[all [[of] the]] special char[acter]s in %strings%`
    - `[all [[of] the]] [white[ ]]space char[acter]s in %strings%`
-- **Return Type**: strings
+- **Return Type**: [strings](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
 ## ExprStringOccurrence
 - **Patterns**:
    - `[the] (first|last) occurrence of %string% in %string%`
-- **Return Type**: number
+- **Return Type**: [number](https://github.com/SkriptDev/HySkript/wiki/types#number)
 
 ## ExprStringSplitJoin
 - **Patterns**:
    - `(concat[enate]|join) %strings% [(with|using|by) [[the] delimiter] %string%]`
    - `(split %string%|%string% split) (at|using|by) [[the] (delimiter|regex [pattern])] %string%`
    - `(split %string%|%string% split) (using|every) %integer% [char[acter][s]]`
-- **Return Type**: strings
+- **Return Type**: [strings](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
 ## ExprSubstring
 - **Patterns**:
    - `[the] (part|sub[ ](text|string)) of %string% (between|from) [(ind(ex[es]|ices)|char[acter][s])] %integer% (and|to) [(index|char[acter])] %integer%`
    - `[the] (first|last) [%integer%] char[acter][s] (of|in) %string%`
    - `[the] %integer% (first|last) char[acter]s (of|in) %string%`
-- **Return Type**: string
+- **Return Type**: [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
 ## ExprTernary
 - **Patterns**:
    - `%objects% if %=boolean%[,] (otherwise|else) %objects%`
    - `%=boolean% ? %objects% : %objects%`
-- **Return Type**: objects
+- **Return Type**: [objects](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
 ## ExprUnaryMathFunctions
 - **Patterns**:
@@ -691,27 +691,27 @@ set {_random} to random number between 10.5 and 20.5
    - `cosh %number%`
    - `tanh %number%`
    - `ln %number%`
-- **Return Type**: number
+- **Return Type**: [number](https://github.com/SkriptDev/HySkript/wiki/types#number)
 
 ## ExprVariableIndices
 - **Patterns**:
    - `[all [[of] the]] ind(exes|ices) of %^objects%`
-- **Return Type**: strings
+- **Return Type**: [strings](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
 ## ExprWhether
 - **Patterns**:
    - `whether %~=boolean%`
-- **Return Type**: boolean
+- **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
 
 ## LitFunctionParameter
 - **Patterns**:
    - `<^[a-zA-Z0-9_]*>: <.+>`
-- **Return Type**: functionparameter
+- **Return Type**: [functionparameter](https://github.com/SkriptDev/HySkript/wiki/types#functionparameter)
 
 ## LitMathConstants
 - **Patterns**:
    - `(pi|e|phi)`
-- **Return Type**: number
+- **Return Type**: [number](https://github.com/SkriptDev/HySkript/wiki/types#number)
 
 ## Script Name
 - **Description**:
@@ -720,11 +720,11 @@ set {_random} to random number between 10.5 and 20.5
    - `[the] script[['s] name]`
    - `name of [the] script`
 - **Since**: INSERT VERSION
-- **Return Type**: string
+- **Return Type**: [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
 ## LitTimeConstants
 - **Patterns**:
    - `(noon|midday|midnight)`
    - `%*integer% o'[ ]clock`
-- **Return Type**: time
+- **Return Type**: [time](https://github.com/SkriptDev/HySkript/wiki/types#time)
 
