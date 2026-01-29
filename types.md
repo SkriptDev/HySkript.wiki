@@ -16,6 +16,11 @@ bool, boolean, double, float, int, integer, npc_role, npcrole, player_ref, playe
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Biome)
 - **Since**: INSERT VERSION
 - **Can Be Serialized**: false
+## Block
+- **Description**:
+  Represents a block in a world.  
+- **Since**: INSERT VERSION
+- **Can Be Serialized**: false
 ## Block Group
 - **Description**:
   Represents the groups of blocks in the game.  
@@ -76,6 +81,15 @@ bludgeoning, command, drowning, elemental, environment, environmental, fall, fir
 ## Damage Source
 - **Description**:
   Represents the source of damage when an entity is damaged/killed.  
+- **Since**: INSERT VERSION
+- **Can Be Serialized**: false
+## Direction
+- **Description**:
+  Represents a direction in the world.  
+- **Usage**:  
+`
+above, below, down, down from, east, north, south, up, up from, west
+`
 - **Since**: INSERT VERSION
 - **Can Be Serialized**: false
 ## Entity

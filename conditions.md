@@ -65,10 +65,16 @@ if {_string} is not empty:
 ```
 - **Since**: INSERT VERSION
 - **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
-## CondExprIsPrime
+## Is Prime
+- **Description**:
+  Checks if a number is a prime number.  
 - **Patterns**:
    - `%numbers% (is|are) [a] prime [number[s]]`
    - `%numbers% (is|are)( not|n't) [a] prime [number[s]]`
+- **Examples**:  
+```applescript
+if 99 is prime:
+```
 - **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
 ## Is Set
 - **Description**:

@@ -12,6 +12,17 @@ kill all players
 ```
 - **Return Type**: [players](https://github.com/SkriptDev/HySkript/wiki/types#player)
 
+## Block At
+- **Description**:
+  Returns the block at a location.  
+- **Pattern**: `block[s] at %locations%`
+- **Examples**:  
+```applescript
+set {_block} to block at player's location
+```
+- **Since**: INSERT VERSION
+- **Return Type**: [block](https://github.com/SkriptDev/HySkript/wiki/types#block)
+
 ## Block Type
 - **Description**:
   Returns the BlockType at a given location in a world.  
@@ -126,6 +137,21 @@ set {_item} to itemtype of {_item}
 ```
 - **Since**: INSERT VERSION
 - **Return Type**: [items](https://github.com/SkriptDev/HySkript/wiki/types#item)
+
+## Location Direction
+- **Description**:
+  Returns a location at the specified direction and location with an optional offset.  
+- **Patterns**:
+   - `location %direction% [of] %location%`
+   - `location %number% [block[s]] %direction% [of] %location%`
+- **Examples**:  
+```applescript
+set {_loc} to location above {_loc}
+set {_loc} to location 3 north of location of player
+set {_loc} to location 3 blocks below location of player
+```
+- **Since**: INSERT VERSION
+- **Return Type**: [location](https://github.com/SkriptDev/HySkript/wiki/types#location)
 
 ## Location of Entity
 - **Description**:
@@ -461,8 +487,16 @@ if not {_boolean}:
    - `%duration% (later|in the future|(from|after) [the] [date] %date%)`
 - **Return Type**: [date](https://github.com/SkriptDev/HySkript/wiki/types#date)
 
-## ExprDateFormatted
+## Formatted Date
+- **Description**:
+  Formats a date as a string using the given format.  
+  See [SimpleDateFormat](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/text/SimpleDateFormat.html) for available patterns.  
 - **Pattern**: `[date] %date% formatted as %string%`
+- **Examples**:  
+```applescript
+set {_time} to now formatted as "hh:mm:ss"
+```
+- **Since**: INSERT VERSION
 - **Return Type**: [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
 ## ExprDateFromUnix
@@ -482,9 +516,10 @@ if not {_boolean}:
 - **Since**: INSERT VERSION
 - **Return Type**: [date](https://github.com/SkriptDev/HySkript/wiki/types#date)
 
-## Unix Timestamp
+## Timestamp of Date
 - **Description**:
-  The unix timestamp of a date.  
+  The timestamp of a date in milliseconds.  
+  The unix timestamp of a date in seconds.  
 - **Patterns**:
    - `[date] %date%'[s] [(unix)] timestamp`
    - `[the] [(unix)] timestamp of [date] %date%`
@@ -507,9 +542,9 @@ if not {_boolean}:
 
 ## ExprElement
 - **Patterns**:
-   - `([the] first|[the] last|[a] random|[the] %integer%(st|nd|rd|th)) element out [of] %objects%`
-   - `[the] (first|last) %integer% elements out [of] %objects%`
-   - `%integer% random elements out [of] %objects%`
+   - `([the] first|[the] last|[a] random|[the] %integer%(st|nd|rd|th)) element [out] of %objects%`
+   - `[the] (first|last) %integer% elements [out] of %objects%`
+   - `%integer% random elements [out] of %objects%`
    - `%objects%[%integer%]`
 - **Return Type**: [object](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
@@ -547,12 +582,6 @@ loop {_var::*}
    - `sort[ed] %objects%`
 - **Return Type**: [objects](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
-## ExprNumberConvertBase
-- **Patterns**:
-   - `%integers% [converted] to (binary|octal|hex[adecimal]|base[ ]64|base %integer%)`
-   - `(binary|octal|decimal|hex[adecimal]|base[ ]64) %strings% [converted] to (binary|octal|decimal|hex[adecimal]|base[ ]64|base %integer%)`
-- **Return Type**: [strings](https://github.com/SkriptDev/HySkript/wiki/types#string)
-
 ## ExprParseAs
 - **Pattern**: `%string% parsed as %*type% [(using format|formatted as) %string%]`
 - **Return Type**: [object](https://github.com/SkriptDev/HySkript/wiki/types#object)
@@ -561,8 +590,8 @@ loop {_var::*}
 - **Description**:
   Generates a random number between two numbers.  
 - **Patterns**:
-   - `[a] random integer [(strictly)] (from|between) %integer% (to|and) %integer%`
-   - `[a] random number [(strictly)] (from|between) %number% (to|and) %number%`
+   - `[a] random integer (from|between) %integer% (to|and) %integer%`
+   - `[a] random number (from|between) %number% (to|and) %number%`
 - **Examples**:  
 ```applescript
 set {_random} to random integer between 10 and 20
@@ -666,10 +695,6 @@ set {_random} to random number between 10.5 and 20.5
 ## LitFunctionParameter
 - **Pattern**: `<^[a-zA-Z0-9_]*>: <.+>`
 - **Return Type**: [functionparameter](https://github.com/SkriptDev/HySkript/wiki/types#functionparameter)
-
-## LitMathConstants
-- **Pattern**: `(0:pi|1:e|2:phi)`
-- **Return Type**: [number](https://github.com/SkriptDev/HySkript/wiki/types#number)
 
 ## Script Name
 - **Description**:
