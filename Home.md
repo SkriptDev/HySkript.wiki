@@ -14,3 +14,6 @@ Temp Docs:
 - [Conditions](https://github.com/SkriptDev/HySkript/wiki/conditions)
 - [Sections](https://github.com/SkriptDev/HySkript/wiki/sections)
 - [Functions](https://github.com/SkriptDev/HySkript/wiki/functions)
+
+## Tutorials:
+- [Commands](https://github.com/SkriptDev/HySkript/wiki/Tutorial%E2%80%90Commands)
