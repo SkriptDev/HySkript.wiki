@@ -31,3 +31,22 @@ Argument setup:
 - **Description**: This is the description used in the Hytale command GUI [optional].
 - `[<>]` = Optional argument
 - `<>` = Required argument
+- **Examples**:
+```AppleScript
+player command /nickname <name:string:"New nickname to use">:
+    trigger:
+        set {nicknames::%uuid of context-player%} to {_name}
+```
+This would be typed in game as `/nickname MrBean`
+
+```AppleScript
+player command /nickname [<name:string:"New nickname to use">]:
+    trigger:
+        if {_name} is set:
+            set {nicknames::%uuid of context-player%} to {_name}
+        else:
+            delete {nicknames::%uuid of context-player%}
+```
+Now having an optional arg, we have two options:
+`/nickname` = Will reset/remove the player's nickname
+`/nickname --name MrBean` = Will set the player's nickname to "MrBean"
