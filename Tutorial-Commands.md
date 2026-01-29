@@ -27,7 +27,7 @@ You can add arguments to your commands to gather more input from the command exe
   - This is also used to create a local variable from this argument to be used within your trigger.
   - If excluded the variable will be created from the name of the type. If you have more than 1 type you will get extra numbers:
     - `{_string}` and `{_string2}`
-- **Type**: This is the type of argument (required). (TODO wiki link for arg types)
+- **Type**: This is the type of argument, see [**Argument Types**](https://github.com/SkriptDev/HySkript/wiki/types#argument-type) (required).
 - **Description**: This is the description used in the Hytale command GUI [optional].
 - `[<>]` = Optional argument
 - `<>` = Required argument
