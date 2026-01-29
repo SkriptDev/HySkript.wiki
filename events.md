@@ -8,8 +8,8 @@
 - **Since**: INSERT VERSION
 - **Cancellable**: false
 - **ContextValues**:
-   - `context-entity` returns a single entity
-   - `context-world` returns a single world
+   - `context-entity` returns a single [entity](https://github.com/SkriptDev/HySkript/wiki/types#entity)
+   - `context-world` returns a single [world](https://github.com/SkriptDev/HySkript/wiki/types#world)
 ## Death Event
 - **Description**:
   Called when an entity dies.  
@@ -32,12 +32,12 @@ on death of player:
 - **Since**: INSERT VERSION
 - **Cancellable**: false
 - **ContextValues**:
-   - `context-victim` returns a single entity
-   - `context-attacker` returns a single entity
-   - `context-damage-source` returns a single damageSource
-   - `context-death-cause` returns a single damageCause
-   - `context-death-info` returns a single damage
-   - `context-lost-items` returns multiple itemstacks
+   - `context-victim` returns a single [entity](https://github.com/SkriptDev/HySkript/wiki/types#entity)
+   - `context-attacker` returns a single [entity](https://github.com/SkriptDev/HySkript/wiki/types#entity)
+   - `context-damage-source` returns a single [damageSource](https://github.com/SkriptDev/HySkript/wiki/types#damage-source)
+   - `context-death-cause` returns a single [damageCause](https://github.com/SkriptDev/HySkript/wiki/types#damage-cause)
+   - `context-death-info` returns a single [damage](https://github.com/SkriptDev/HySkript/wiki/types#damage)
+   - `context-lost-items` returns multiple [itemstacks](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
 ## Living Entity Inventory Change
 - **Description**:
   Called when a living entity's inventory changes.  
@@ -48,7 +48,7 @@ on death of player:
 - **Since**: INSERT VERSION
 - **Cancellable**: false
 - **ContextValues**:
-   - `context-entity` returns a single entity
+   - `context-entity` returns a single [entity](https://github.com/SkriptDev/HySkript/wiki/types#entity)
 ## Player Add To World
 - **Description**:
   Called when a player joins a world.  
@@ -77,9 +77,9 @@ on player chat:
 - **Since**: INSERT VERSION
 - **Cancellable**: true
 - **ContextValues**:
-   - `context-message` returns a single string
-   - `context-sender` returns a single playerRef
-   - `context-playerref` returns a single playerRef
+   - `context-message` returns a single [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
+   - `context-sender` returns a single [playerRef](https://github.com/SkriptDev/HySkript/wiki/types#player-ref)
+   - `context-playerref` returns a single [playerRef](https://github.com/SkriptDev/HySkript/wiki/types#player-ref)
 ## Player Drain From World
 - **Description**:
   Really not sure...  
@@ -99,7 +99,7 @@ on player chat:
 - **Since**: INSERT VERSION
 - **Cancellable**: false
 - **ContextValues**:
-   - `context-player` returns a single player
+   - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
 ## Player Mouse Button
 - **Description**:
   Called when a player clicks on their mouse.  
@@ -109,10 +109,10 @@ on player chat:
 - **Since**: INSERT VERSION
 - **Cancellable**: true
 - **ContextValues**:
-   - `context-player` returns a single player
-   - `context-item` returns a single item
-   - `context-target-entity` returns a single entity
-   - `context-target-block` returns a single vector3i
+   - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
+   - `context-item` returns a single [item](https://github.com/SkriptDev/HySkript/wiki/types#item)
+   - `context-target-entity` returns a single [entity](https://github.com/SkriptDev/HySkript/wiki/types#entity)
+   - `context-target-block` returns a single [vector3i](https://github.com/SkriptDev/HySkript/wiki/types#vector3i)
 ## Player Mouse Motion
 - **Description**:
   Called when a player moves their mouse.  
@@ -122,10 +122,10 @@ on player chat:
 - **Since**: INSERT VERSION
 - **Cancellable**: true
 - **ContextValues**:
-   - `context-player` returns a single player
-   - `context-item` returns a single item
-   - `context-target-entity` returns a single entity
-   - `context-target-block` returns a single vector3i
+   - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
+   - `context-item` returns a single [item](https://github.com/SkriptDev/HySkript/wiki/types#item)
+   - `context-target-entity` returns a single [entity](https://github.com/SkriptDev/HySkript/wiki/types#entity)
+   - `context-target-block` returns a single [vector3i](https://github.com/SkriptDev/HySkript/wiki/types#vector3i)
 ## Player Setup Connect
 - **Description**:
   Called when a player is connecting to the server.  
@@ -134,9 +134,9 @@ on player chat:
 - **Since**: INSERT VERSION
 - **Cancellable**: true
 - **ContextValues**:
-   - `context-name` returns a single string
-   - `context-uuid` returns a single uuid
-   - `context-reason` returns a single string
+   - `context-name` returns a single [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
+   - `context-uuid` returns a single [uuid](https://github.com/SkriptDev/HySkript/wiki/types#uuid)
+   - `context-reason` returns a single [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
 ## Player Setup Disconnect
 - **Description**:
   Called when a player is disconnecting from the server.  
@@ -145,9 +145,9 @@ on player chat:
 - **Since**: INSERT VERSION
 - **Cancellable**: false
 - **ContextValues**:
-   - `context-name` returns a single string
-   - `context-uuid` returns a single uuid
-   - `context-reason` returns a single string
+   - `context-name` returns a single [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
+   - `context-uuid` returns a single [uuid](https://github.com/SkriptDev/HySkript/wiki/types#uuid)
+   - `context-reason` returns a single [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
 ## Server Boot
 - **Description**:
   Called when the server is starting up.  
@@ -173,10 +173,10 @@ on player chat:
 - **Cancellable**: false
 - **Cancellable**: false
 - **ContextValues**:
-   - `context-player` returns a single player
-   - `context-sender` returns a single commandSender
-   - `context-world` returns a single world
-   - `context-command` returns a single string
+   - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
+   - `context-sender` returns a single [commandSender](https://github.com/SkriptDev/HySkript/wiki/types#command-sender)
+   - `context-world` returns a single [world](https://github.com/SkriptDev/HySkript/wiki/types#world)
+   - `context-command` returns a single [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
 ## EvtAtTime
 - **Patterns**:
    - `at %*time%`
