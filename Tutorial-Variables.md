@@ -33,3 +33,36 @@ databases:
         pattern: .*
 
 ```
+
+### Name:
+The name of your database is used internally, and doesn't really matter.   
+Choose whatever you'd like.
+
+### Type:
+This represents the type of database you can use.  
+Addons can create their own databases as well.  
+Currently `json-database` is the only database type we offer.
+
+### Enabled:
+Set whether this database is enabled.  
+When disabled, variables will not be loaded from this database nor will they be saved to this database.
+
+### File Type:
+This is used in the `json-database` to determine which type of saving will occur.  
+- `json` = Will save in Json format in string form in a file (easy to read and modify). 
+- `bson` = Will save in Json format but in a binary file (saves space).
+  - This is the format Hytale uses for saving data.
+
+### File:
+This is where your variables will save.  
+In the `json-database` format, you should use:
+- `json` = "file-name.json"
+- `bson` = "file-name.bin"
+You can choose whatever name you want, but should stick with the appropriate file extensions.
+
+### Pattern:
+This decides which variables can be saved to this file.  
+The default pattern is `(?!-).*`, which will save all variables EXCEPT variables that start with a hyphen.  
+Examples: `{-someVariable}` will not be saved to file.  
+We often refer to this as Ram/Memory variables.  
+You could also use the `.*` which is from the original version of Skript, which will save ALL variables (except local variables) to file.
