@@ -1,5 +1,8 @@
 Variables Tutorial
 
+## Table of Contents:
+- [Databases Config](https://github.com/SkriptDev/HySkript/wiki/Tutorial-Variables#databases-config)
+
 ## Databases Config:
 You can modify/add databases in the `config.sk` file.  
 This is what the default `databases` section will look like in the config.
