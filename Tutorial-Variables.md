@@ -6,6 +6,7 @@ Incase you haven't used Skript before, this tutorial should outline the basic un
 
 # Table of Contents:
 - [Databases Config](https://github.com/SkriptDev/HySkript/wiki/Tutorial-Variables#databases-config)
+- [Serialization](https://github.com/SkriptDev/HySkript/wiki/Tutorial-Variables#serialization)
 - [Variable Types](https://github.com/SkriptDev/HySkript/wiki/Tutorial-Variables#types)
 
 # Databases Config:
@@ -129,4 +130,15 @@ Internally this would look like this:
 > [!IMPORTANT]
 > Even though the index looks like a number, they're **ALWAYS** in string format.
 
+# Serialization:
+Variables can be set to any object on the server, but only certain types of variables can be saved to file.  
+If you check out the [**Types**](https://github.com/SkriptDev/HySkript/wiki/types) you will see whether the type can be serialized:
+`Can Be Serialized: true/false`  
+If `true`, the variable will be saved to file and loaded next time your server starts.  
+If `false`, the variable will be lost when the server stops.  
 
+Why are some types not serializable you may ask?  
+This may be either due to complexity when attempting to serialize/deserialize an object or it may be due to issues that may arise.  
+For example, let's say you were to save an Entity to file.  
+Next time the server loads, that Entity wont exist yet until that entity is loaded again when their chunk loads.  
+Because of this, some variables just don't appropriately work for serialization.
