@@ -49,5 +49,5 @@ player command /nickname [<name:string:"New nickname to use">]:
             delete {nicknames::%uuid of context-player%}
 ```
 Now having an optional arg, we have two options:  
-`/nickname` = Will reset/remove the player's nickname. 
+`/nickname` = Will reset/remove the player's nickname   
 `/nickname --name MrBean` = Will set the player's nickname to "MrBean"  
