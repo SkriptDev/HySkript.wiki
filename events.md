@@ -65,8 +65,7 @@ on player added to world:
 ## Player Chat
 - **Description**:
   Event triggered when a player sends a message in chat.  
-- **Patterns**:
-   - `[on] [player] chat`
+- **Pattern**: `[on] [player] chat`
 - **Examples**:  
 ```applescript
 on player chat:
@@ -129,8 +128,7 @@ on player chat:
 ## Player Setup Connect
 - **Description**:
   Called when a player is connecting to the server.  
-- **Patterns**:
-   - `[on] player setup connect`
+- **Pattern**: `[on] player setup connect`
 - **Since**: INSERT VERSION
 - **Cancellable**: true
 - **ContextValues**:
@@ -140,8 +138,7 @@ on player chat:
 ## Player Setup Disconnect
 - **Description**:
   Called when a player is disconnecting from the server.  
-- **Patterns**:
-   - `[on] player setup disconnect`
+- **Pattern**: `[on] player setup disconnect`
 - **Since**: INSERT VERSION
 - **Cancellable**: false
 - **ContextValues**:
@@ -167,8 +164,7 @@ on player chat:
 ## Script Loading
 - **Description**:
   Triggered when a script is loaded.  
-- **Patterns**:
-   - `[on] [script] load[ing]`
+- **Pattern**: `[on] [script] load[ing]`
 - **Since**: INSERT VERSION
 - **Cancellable**: false
 - **Cancellable**: false
@@ -178,15 +174,12 @@ on player chat:
    - `context-world` returns a single [world](https://github.com/SkriptDev/HySkript/wiki/types#world)
    - `context-command` returns a single [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
 ## EvtAtTime
-- **Patterns**:
-   - `at %*time%`
+- **Pattern**: `at %*time%`
 - **Cancellable**: false
 ## EvtPeriodical
-- **Patterns**:
-   - `every %*duration%`
+- **Pattern**: `every %*duration%`
 - **Cancellable**: false
 ## EvtWhen
-- **Patterns**:
-   - `when %=boolean%`
+- **Pattern**: `when %=boolean%`
 - **Cancellable**: false
 - **Cancellable**: false

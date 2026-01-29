@@ -1,8 +1,7 @@
 ## Permission
 - **Description**:
   Checks if the specified player(s) have the specified permission.  
-- **Patterns**:
-   - `%players/playerRefs% (has|have) permission %strings%`
+- **Pattern**: `%players/playerRefs% (has|have) permission %strings%`
 - **Examples**:  
 ```applescript
 if player has permission "hytale.admin":
@@ -84,8 +83,7 @@ if {_var} is set:
 - **Since**: INSERT VERSION
 - **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
 ## CondExprMatch
-- **Patterns**:
-   - `%strings% [(do[es](n't| not))] [(part[ial]ly)] match[es] %strings%`
+- **Pattern**: `%strings% [(1:do[es](n't| not))] [(2:part[ial]ly)] match[es] %strings%`
 - **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
 ## CondExprStartsEnds
 - **Patterns**:

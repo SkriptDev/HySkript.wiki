@@ -2,8 +2,7 @@
 ## All Players
 - **Description**:
   Returns all players in the server or in a specific world.  
-- **Patterns**:
-   - `all players [in %world%]`
+- **Pattern**: `all players [in %world%]`
 - **Examples**:  
 ```applescript
 broadcast "There are %size of all players% players online!"
@@ -31,8 +30,7 @@ if blocktype at vector3i(1,1,1) = rock_stone_brick:
 ## Chat Message
 - **Description**:
   Returns the message sent in chat, can be changed.  
-- **Patterns**:
-   - `chat message`
+- **Pattern**: `chat message`
 - **Examples**:  
 ```applescript
 on chat:
@@ -44,15 +42,13 @@ on chat:
 - **Return Type**: [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
 ## ExprClassInfoOf
-- **Patterns**:
-   - `class[ ]info of %objects%`
+- **Pattern**: `class[ ]info of %objects%`
 - **Return Type**: [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
 ## Console
 - **Description**:
   Returns the console (as a CommandSender).  
-- **Patterns**:
-   - `console`
+- **Pattern**: `console`
 - **Examples**:  
 ```applescript
 send "Hello Mr Console!" to console
@@ -97,8 +93,7 @@ reset immunity stat of all players
 - **Description**:
   Returns the inventory of a living entity.  
   An inventory can also be cleared.  
-- **Patterns**:
-   - `inventory of %livingEntity%`
+- **Pattern**: `inventory of %livingEntity%`
 - **Examples**:  
 ```applescript
 set {_inv} to inventory of player
@@ -110,8 +105,7 @@ clear inventory of player
 ## ItemStack
 - **Description**:
   Create a new itemstack from an item.  
-- **Patterns**:
-   - `[new] item[ ]stack of [%-number% of] %item%`
+- **Pattern**: `[new] item[ ]stack of [%-number% of] %item%`
 - **Examples**:  
 ```applescript
 set {_stack} to itemstack of Food_Fish_Grilled
@@ -296,8 +290,7 @@ set {_uuid} to uuid of {_player}
 ## UUID - Random
 - **Description**:
   Generates a random UUID.  
-- **Patterns**:
-   - `random uuid`
+- **Pattern**: `random uuid`
 - **Examples**:  
 ```applescript
 set {_uuid} to random uuid
@@ -353,8 +346,7 @@ set {_pos} to vector3i(1, 2, 3)
 ## World
 - **Description**:
   Get a world by name or UUID.  
-- **Patterns**:
-   - `world [(named|with uuid|from)] %string/uuid%`
+- **Pattern**: `world [(named|with uuid|from)] %string/uuid%`
 - **Examples**:  
 ```applescript
 set {_world} to world "default"
@@ -366,8 +358,7 @@ set {_world} to world "default"
 - **Description**:
   Get the world of a location/entity.  
   The world of a location can also be set.  
-- **Patterns**:
-   - `world of %location/entity%`
+- **Pattern**: `world of %location/entity%`
 - **Examples**:  
 ```applescript
 set {_world} to world of {_location}
@@ -460,13 +451,11 @@ if not {_boolean}:
 - **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
 
 ## ExprColorFromHex
-- **Patterns**:
-   - `[the] color (from|of) [the] hex[adecimal] [value] %string%`
+- **Pattern**: `[the] color (from|of) [the] hex[adecimal] [value] %string%`
 - **Return Type**: [color](https://github.com/SkriptDev/HySkript/wiki/types#color)
 
 ## ExprColorFromRGB
-- **Patterns**:
-   - `[the] color (from|of) [the] rgb[a] [value] %integers%`
+- **Pattern**: `[the] color (from|of) [the] rgb[a] [value] %integers%`
 - **Return Type**: [color](https://github.com/SkriptDev/HySkript/wiki/types#color)
 
 ## Color Value
@@ -485,13 +474,11 @@ if not {_boolean}:
 - **Return Type**: [date](https://github.com/SkriptDev/HySkript/wiki/types#date)
 
 ## ExprDateFormatted
-- **Patterns**:
-   - `[date] %date% formatted as %string%`
+- **Pattern**: `[date] %date% formatted as %string%`
 - **Return Type**: [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
 ## ExprDateFromUnix
-- **Patterns**:
-   - `[the] date (from|of) [the] [(unix)] timestamp %integer%`
+- **Pattern**: `[the] date (from|of) [the] [(1:unix)] timestamp %integer%`
 - **Return Type**: [date](https://github.com/SkriptDev/HySkript/wiki/types#date)
 
 ## ExprDateInformation
@@ -503,8 +490,7 @@ if not {_boolean}:
 ## Current Date
 - **Description**:
   The current date, the one from yesterday or the one from tomorrow.  
-- **Patterns**:
-   - `(yesterday|now|tomorrow)`
+- **Pattern**: `(0:yesterday|1:now|2:tomorrow)`
 - **Since**: INSERT VERSION
 - **Return Type**: [date](https://github.com/SkriptDev/HySkript/wiki/types#date)
 
@@ -518,13 +504,11 @@ if not {_boolean}:
 - **Return Type**: [numbers](https://github.com/SkriptDev/HySkript/wiki/types#number)
 
 ## ExprDateTodayAt
-- **Patterns**:
-   - `today [at %time%]`
+- **Pattern**: `today [at %time%]`
 - **Return Type**: [date](https://github.com/SkriptDev/HySkript/wiki/types#date)
 
 ## ExprDifference
-- **Patterns**:
-   - `[the] difference (between|of) %object% and %object%`
+- **Pattern**: `[the] difference (between|of) %object% and %object%`
 - **Return Type**: [object](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
 ## ExprDurationSinceUntil
@@ -542,8 +526,7 @@ if not {_boolean}:
 - **Return Type**: [object](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
 ## ExprFunctionCall
-- **Patterns**:
-   - `<(^[a-zA-Z0-9_]*)\((.*)\)>`
+- **Pattern**: `<(^[a-zA-Z0-9_]*)\((.*)\)>`
 - **Return Type**: [object](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
 ## Length
@@ -559,8 +542,7 @@ if not {_boolean}:
 - **Description**:
   The currently looped value or index.  
   Index will always be represented as a string.  
-- **Patterns**:
-   - `[the] loop-<.+>`
+- **Pattern**: `[the] loop-<.+>`
 - **Examples**:  
 ```applescript
 loop all players:
@@ -587,8 +569,7 @@ loop {_var::*}
 - **Return Type**: [strings](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
 ## ExprParseAs
-- **Patterns**:
-   - `%string% parsed as %*type% [(using format|formatted as) %string%]`
+- **Pattern**: `%string% parsed as %*type% [(using format|formatted as) %string%]`
 - **Return Type**: [object](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
 ## Random Number
@@ -606,13 +587,11 @@ set {_random} to random number between 10.5 and 20.5
 - **Return Type**: [number](https://github.com/SkriptDev/HySkript/wiki/types#number)
 
 ## ExprRange
-- **Patterns**:
-   - `[the] range from %object% to %object%`
+- **Pattern**: `[the] range from %object% to %object%`
 - **Return Type**: [objects](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
 ## ExprSingleParameter
-- **Patterns**:
-   - `[the] (input|parameter)`
+- **Pattern**: `[the] (input|parameter)`
 - **Return Type**: [object](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
 ## ExprStringCase
@@ -634,8 +613,7 @@ set {_random} to random number between 10.5 and 20.5
 - **Return Type**: [strings](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
 ## ExprStringCharAt
-- **Patterns**:
-   - `[the] char[acter][s] at [(ind(ex[es]|ices)|pos[ition][s])] %integers% (of|in) %string%`
+- **Pattern**: `[the] char[acter][s] at [(ind(ex[es]|ices)|pos[ition][s])] %integers% (of|in) %string%`
 - **Return Type**: [strings](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
 ## ExprStringChars
@@ -648,8 +626,7 @@ set {_random} to random number between 10.5 and 20.5
 - **Return Type**: [strings](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
 ## ExprStringOccurrence
-- **Patterns**:
-   - `[the] (first|last) occurrence of %string% in %string%`
+- **Pattern**: `[the] (0:first|1:last) occurrence of %string% in %string%`
 - **Return Type**: [number](https://github.com/SkriptDev/HySkript/wiki/types#number)
 
 ## ExprStringSplitJoin
@@ -694,23 +671,19 @@ set {_random} to random number between 10.5 and 20.5
 - **Return Type**: [number](https://github.com/SkriptDev/HySkript/wiki/types#number)
 
 ## ExprVariableIndices
-- **Patterns**:
-   - `[all [[of] the]] ind(exes|ices) of %^objects%`
+- **Pattern**: `[all [[of] the]] ind(exes|ices) of %^objects%`
 - **Return Type**: [strings](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
 ## ExprWhether
-- **Patterns**:
-   - `whether %~=boolean%`
+- **Pattern**: `whether %~=boolean%`
 - **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
 
 ## LitFunctionParameter
-- **Patterns**:
-   - `<^[a-zA-Z0-9_]*>: <.+>`
+- **Pattern**: `<^[a-zA-Z0-9_]*>: <.+>`
 - **Return Type**: [functionparameter](https://github.com/SkriptDev/HySkript/wiki/types#functionparameter)
 
 ## LitMathConstants
-- **Patterns**:
-   - `(pi|e|phi)`
+- **Pattern**: `(0:pi|1:e|2:phi)`
 - **Return Type**: [number](https://github.com/SkriptDev/HySkript/wiki/types#number)
 
 ## Script Name

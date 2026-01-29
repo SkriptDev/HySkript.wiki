@@ -57,6 +57,5 @@ world command /spawn:
 ## Function
 - **Description**:
   Creates a function that can be called from other scripts.  
-- **Patterns**:
-   - `[(local[ ])] func[tion] <^[a-zA-Z0-9_]*>([(%*functionparameters%)])[( :: <.+>)]`
+- **Pattern**: `[(local:local[ ])] func[tion] <^[a-zA-Z0-9_]*>([(params:%*functionparameters%)])[(return: :: <.+>)]`
 - **Since**: INSERT VERSION

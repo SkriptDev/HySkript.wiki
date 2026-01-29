@@ -1,14 +1,12 @@
 ## Sub Command
 - **Description**:
   Creates a sub command for a top level command or another sub command.  
-- **Patterns**:
-   - `sub command <.+>`
+- **Pattern**: `sub command <.+>`
 - **Since**: INSERT VERSION
 ## Execute In World
 - **Description**:
   Executes the code inside the section in the specified world.  
-- **Patterns**:
-   - `execute in [world] %world%`
+- **Pattern**: `execute in [world] %world%`
 - **Examples**:  
 ```applescript
 execute in world of player:
@@ -18,8 +16,7 @@ execute in world of player:
 ## Spawn NPC
 - **Description**:
   Spawn an npc at a location.  
-- **Patterns**:
-   - `spawn [(a|an)] %npcrole% at %location%`
+- **Pattern**: `spawn [(a|an)] %npcrole% at %location%`
 - **Examples**:  
 ```applescript
 player command /sheep:
@@ -30,15 +27,13 @@ player command /sheep:
 ```
 - **Since**: INSERT VERSION
 ## SecAsync
-- **Patterns**:
-   - `async[hronous[ly]]`
+- **Pattern**: `async[hronous[ly]]`
 ## SecCase
 - **Patterns**:
    - `(case|when) %*objects%`
    - `([by] default|otherwise)`
 ## SecChance
-- **Patterns**:
-   - `chance of %number%[(%)]`
+- **Pattern**: `chance of %number%[(1:%)]`
 ## Condition
 - **Description**:
   Executes code within its section if a condition is verified to be true.  
@@ -48,11 +43,9 @@ player command /sheep:
    - `else`
 - **Since**: INSERT VERSION
 ## SecFilter
-- **Patterns**:
-   - `filter %~objects%`
+- **Pattern**: `filter %~objects%`
 ## SecFlatMap
-- **Patterns**:
-   - `(flat map %~objects%|map %~objects% flat)`
+- **Pattern**: `(flat map %~objects%|map %~objects% flat)`
 ## Loop
 - **Description**:
   Loops over all the values in a list or loop x number of times.  
@@ -68,16 +61,13 @@ loop all players:
 ```
 - **Since**: INSERT VERSION
 ## SecMap
-- **Patterns**:
-   - `map %~objects%`
+- **Pattern**: `map %~objects%`
 ## SecSwitch
-- **Patterns**:
-   - `(switch|given|match) %object%`
+- **Pattern**: `(switch|given|match) %object%`
 ## While Loop
 - **Description**:
   This section will continue to execute/loop until the condition is no longer met.  
-- **Patterns**:
-   - `while %=boolean%`
+- **Pattern**: `while %=boolean%`
 - **Examples**:  
 ```applescript
 while {_var} > 10:

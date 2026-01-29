@@ -12,3 +12,4 @@ Temp Docs:
 - [Expressions](https://github.com/SkriptDev/HySkript/wiki/expressions)
 - [Conditions](https://github.com/SkriptDev/HySkript/wiki/conditions)
 - [Sections](https://github.com/SkriptDev/HySkript/wiki/sections)
+- [Functions](https://github.com/SkriptDev/HySkript/wiki/functions)

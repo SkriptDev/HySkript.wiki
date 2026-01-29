@@ -30,8 +30,7 @@ unban {_uuid}
 ## Broadcast
 - **Description**:
   Broadcasts a message to all players in the server or in a specific world.  
-- **Patterns**:
-   - `broadcast %strings% [(to|in) %worlds%]`
+- **Pattern**: `broadcast %strings% [(to|in) %worlds%]`
 - **Examples**:  
 ```applescript
 broadcast "HELLO EVERYONE!!!"
@@ -84,8 +83,7 @@ kill all players with damage cause slashing
 ## Send Message
 - **Description**:
   Sends a message to a command sender such as a player or the console.  
-- **Patterns**:
-   - `send [message[s]] %strings/messages% [to %-messageReceivers%]`
+- **Pattern**: `send [message[s]] %strings/messages% [to %-messageReceivers%]`
 - **Examples**:  
 ```applescript
 send "Welcome to the server" to player
@@ -94,8 +92,7 @@ send "Welcome to the server" to player
 ## Teleport
 - **Description**:
   Teleport entities to a location.  
-- **Patterns**:
-   - `teleport %entities% to %location%`
+- **Pattern**: `teleport %entities% to %location%`
 - **Examples**:  
 ```applescript
 teleport all players to {_location}
@@ -103,8 +100,7 @@ teleport player to bed location of player
 ```
 - **Since**: INSERT VERSION
 ## EffAsync
-- **Patterns**:
-   - `async[hronous[ly]] [(do|execute)] <.+>`
+- **Pattern**: `async[hronous[ly]] [(do|execute)] <.+>`
 ## EffChange
 - **Patterns**:
    - `set %~objects% to %objects%`
@@ -117,14 +113,11 @@ teleport player to bed location of player
    - `(delete|clear) %~objects%`
    - `reset %~objects%`
 ## EffContinue
-- **Patterns**:
-   - `continue [%*integer% loop[s]]`
+- **Pattern**: `continue [%*integer% loop[s]]`
 ## EffDoIf
-- **Patterns**:
-   - `[(do|execute)] <.+?>[,] [only] if %=boolean%`
+- **Pattern**: `[(do|execute)] <.+?>[,] [only] if %=boolean%`
 ## EffEscape
-- **Patterns**:
-   - `escape %integer% [(level|line)[s]]`
+- **Pattern**: `escape %integer% [(level|line)[s]]`
 ## EffExit
 - **Patterns**:
    - `(exit|stop) [[the] trigger]`
@@ -132,11 +125,9 @@ teleport player to bed location of player
    - `(exit|stop) %*integer% (section|loop|condition[al])[s]`
    - `(exit|stop) (every|all [[of] the]) (section|loop|condition[al])[s]`
 ## EffInlineCondition
-- **Patterns**:
-   - `continue [only] if %=boolean%`
+- **Pattern**: `continue [only] if %=boolean%`
 ## EffReturn
-- **Patterns**:
-   - `return %objects%`
+- **Pattern**: `return %objects%`
 ## ExecExprListOperators
 - **Patterns**:
    - `extract [the] (last|first|%integer%(st|nd|rd|th)) element out [of] %objects%`
@@ -148,5 +139,4 @@ teleport player to bed location of player
    - `replace [(all|every|[the] first|[the] last)] [(regex [pattern[s]])] %strings% in %strings% with %string%`
    - `replace [(all|every|[the] first|[the] last)] [(regex [pattern[s]])] %strings% with %string% in %strings%`
 ## EffFunctionCall
-- **Patterns**:
-   - `<(^[a-zA-Z0-9_]*)\((.*)\)>`
+- **Pattern**: `<(^[a-zA-Z0-9_]*)\((.*)\)>`
