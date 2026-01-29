@@ -31,7 +31,8 @@ Argument setup:
 - **Description**: This is the description used in the Hytale command GUI [optional].
 - `[<>]` = Optional argument
 - `<>` = Required argument
-- **Examples**:
+
+### Examples:
 ```AppleScript
 player command /nickname <name:string:"New nickname to use">:
     trigger:
