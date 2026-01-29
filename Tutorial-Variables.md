@@ -1,9 +1,9 @@
 Variables Tutorial
 
 ## Databases:
+You can modify/add databases in the `config.sk` file.  
+This is what the default `databases` section will look like in the config.
 ```yaml
-# Represents the database[s] used by HySkript to save variables to.
-# You can add as many databases as you want.
 databases:
 #   dummy: (This is the name of your database)
 #       type: json-database
