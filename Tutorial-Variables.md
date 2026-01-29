@@ -1,10 +1,10 @@
 Variables Tutorial
 
-## Table of Contents:
+# Table of Contents:
 - [Databases Config](https://github.com/SkriptDev/HySkript/wiki/Tutorial-Variables#databases-config)
 - [Variable Types](https://github.com/SkriptDev/HySkript/wiki/Tutorial-Variables#types)
 
-## Databases Config:
+# Databases Config:
 You can modify/add databases in the `config.sk` file.  
 This is what the default `databases` section will look like in the config.
 ```yaml
@@ -38,50 +38,50 @@ databases:
 
 ```
 
-### Name:
+## Name:
 The name of your database is used internally, and doesn't really matter.   
 Choose whatever you'd like.
 
-### Type:
+## Type:
 This represents the type of database you can use.  
 Addons can create their own databases as well.  
 Currently `json-database` is the only database type we offer.
 
-### Enabled:
+## Enabled:
 Set whether this database is enabled.  
 When disabled, variables will not be loaded from this database nor will they be saved to this database.
 
-### File Type:
+## File Type:
 This is used in the `json-database` to determine which type of saving will occur.  
 - `json` = Will save in Json format in string form in a file (easy to read and modify). 
 - `bson` = Will save in Json format but in a binary file (saves space).
   - This is the format Hytale uses for saving data.
 
-### File:
+## File:
 This is where your variables will save.  
 In the `json-database` format, you should use:
 - `json` = "file-name.json"
 - `bson` = "file-name.bin"
 You can choose whatever name you want, but should stick with the appropriate file extensions.
 
-### Pattern:
+## Pattern:
 This decides which variables can be saved to this file.  
 The default pattern is `(?!-).*`, which will save all variables EXCEPT variables that start with a hyphen.  
 Examples: `{-someVariable}` will not be saved to file.  
 We often refer to this as Ram/Memory variables.  
 You could also use the `.*` which is from the original version of Skript, which will save ALL variables (except local variables) to file.
 
-## Types:
+# Types:
 HySkript handles a few different types of variables.  
-### Prefix:
-#### Local:
+## Prefix:
+### Local:
 Any variable starting with an underscore `_` will never save to file.  
 These are called local variables.  
 They are local to the event/structure they're created in.  
 They are never passed out of that event.  
 They are local to each calling of said event/structure as well, meaning each time your code is run, the variables will be deleted as soon as the execution stops.
 
-#### Non Persistent:
+### Non Persistent:
 By default (editable in the config) variables that start with a hyphen will not be saved to file.  
 Example: `{-myVariable}` will never save to file.  
 These variables are still global, and will work across all your scripts.  
