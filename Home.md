@@ -16,4 +16,6 @@ Temp Docs:
 - [Functions](https://github.com/SkriptDev/HySkript/wiki/functions)
 
 ## Tutorials:
-- [Commands](https://github.com/SkriptDev/HySkript/wiki/Tutorial%E2%80%90Commands)
+- [Commands](https://github.com/SkriptDev/HySkript/wiki/Tutorial-Commands)
+- [Functions](https://github.com/SkriptDev/HySkript/wiki/Tutorial-Functions)
+- [Variables](https://github.com/SkriptDev/HySkript/wiki/Tutorial-Variables)
