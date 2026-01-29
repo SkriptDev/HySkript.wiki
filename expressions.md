@@ -525,9 +525,6 @@ if not {_boolean}:
    - `%objects%[%integer%]`
 - **Return Type**: [object](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
-## ExprFunctionCall
-- **Pattern**: `<(^[a-zA-Z0-9_]*)\((.*)\)>`
-- **Return Type**: [object](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
 ## Length
 - **Description**:
