@@ -86,12 +86,12 @@ How it will look in game:
 A simple home command:  
 ```AppleScript
 player command /home <name:string:"Name of home to teleport to">:
-    sub command set <name:string:"Name of home to teleport to">:
+    sub command /set <name:string:"Name of home to teleport to">:
         description: "Set a home to your current location"
         permission: homes.command.home.set
         trigger:
             set {homes::%uuid of player%::%{_name}%} to location of player
-            send "Your home '%{_name}%'" has been set
+            send "Your home '%{_name}%' has been set"
     description: "Teleport to a set home"
     permission: homes.command.home
     trigger:
