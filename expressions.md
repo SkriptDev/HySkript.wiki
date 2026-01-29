@@ -391,19 +391,7 @@ set world spawn of world of player to location of player
 
 
 
-## ExecExprListOperators
-- **Patterns**:
-   - `extract [the] (last|first|%integer%(st|nd|rd|th)) element out [of] %objects%`
-   - `pop %objects%`
-   - `(shift|poll) %objects%`
-   - `splice %objects% (from %integer% to %integer%|starting (at|from) %integer%|up to %integer%) [[with] step %integer%]`
-- **Return Type**: [objects](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
-## ExecExprReplace
-- **Patterns**:
-   - `replace [(all|every|[the] first|[the] last)] [(regex [pattern[s]])] %strings% in %strings% with %string%`
-   - `replace [(all|every|[the] first|[the] last)] [(regex [pattern[s]])] %strings% with %string% in %strings%`
-- **Return Type**: [strings](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
 ## Amount
 - **Description**:

@@ -90,3 +90,5 @@ if {_var} is set:
    - `%strings% (start|end)[s] with %strings%`
    - `%strings% do[es](n't| not) (start|end) with %strings%`
 - **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
+- **Return Type**: [objects](https://github.com/SkriptDev/HySkript/wiki/types#object)
+- **Return Type**: [strings](https://github.com/SkriptDev/HySkript/wiki/types#string)
