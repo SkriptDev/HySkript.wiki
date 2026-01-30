@@ -57,7 +57,7 @@ on death of player:
    - `context-damage-source` returns a single [damageSource](https://github.com/SkriptDev/HySkript/wiki/types#damage-source)
    - `context-death-cause` returns a single [damageCause](https://github.com/SkriptDev/HySkript/wiki/types#damage-cause)
    - `context-death-info` returns a single [damage](https://github.com/SkriptDev/HySkript/wiki/types#damage)
-   - `context-lost-items` returns multiple [itemstacks](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
+   - `context-lost-items` returns multiple [itemStacks](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
 ## Living Entity Inventory Change
 - **Description**:
   Called when a living entity's inventory changes.  
@@ -102,7 +102,7 @@ on player break block:
    - `context-block` returns a single [block](https://github.com/SkriptDev/HySkript/wiki/types#block)
    - `context-world` returns a single [world](https://github.com/SkriptDev/HySkript/wiki/types#world)
    - `context-blocktype` returns a single [blockType](https://github.com/SkriptDev/HySkript/wiki/types#blocktype)
-   - `context-item-in-hand` returns a single [itemstack](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
+   - `context-item-in-hand` returns a single [itemStack](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
 ## Player Chat
 - **Description**:
   Event triggered when a player sends a message in chat.  
@@ -142,7 +142,7 @@ on player chat:
 - **ContextValues**:
    - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
    - `context-throw-speed` returns a single [float](https://github.com/SkriptDev/HySkript/wiki/types#float)
-   - `context-dropped-itemstack` returns a single [itemstack](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
+   - `context-dropped-itemstack` returns a single [itemStack](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
 ## Player Drop Item Request
 - **Description**:
   Called when a player tries to drops an item.  
@@ -157,7 +157,7 @@ on player chat:
    - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
    - `context-slot-id` returns a single [integer](https://github.com/SkriptDev/HySkript/wiki/types#integer)
    - `context-inventory-section-id` returns a single [integer](https://github.com/SkriptDev/HySkript/wiki/types#integer)
-   - `context-itemstack` returns a single [itemstack](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
+   - `context-itemstack` returns a single [itemStack](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
 ## Player Join/Quit
 - **Description**:
   Events triggered when a player joins or quits the server.  

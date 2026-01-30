@@ -7,7 +7,7 @@
 set {_stack} to itemstack(Food_Fish_Grilled, 1, 50, 100)
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: [itemstack](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
+- **Return Type**: [itemStack](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
 ## Location
 - **Description**:
   Creates a location in a world.  

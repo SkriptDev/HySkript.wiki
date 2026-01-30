@@ -113,6 +113,20 @@ clear inventory of player
 - **Since**: INSERT VERSION
 - **Return Type**: [inventories](https://github.com/SkriptDev/HySkript/wiki/types#inventory)
 
+## Item Container of Inventory
+- **Description**:
+  Returns different item containers of an inventory.  
+- **Patterns**:
+   - `storage item container of %inventory%`
+   - `armor item container of %inventory%`
+   - `hot[ ]bar item container of %inventory%`
+   - `utility item container of %inventory%`
+   - `tools item container of %inventory%`
+   - `backpack item container of %inventory%`
+   - `combined everything item container of %inventory%`
+- **Since**: INSERT VERSION
+- **Return Type**: [itemContainer](https://github.com/SkriptDev/HySkript/wiki/types#item-container)
+
 ## ItemStack
 - **Description**:
   Create a new itemstack from an item.  
@@ -123,14 +137,14 @@ set {_stack} to itemstack of Food_Fish_Grilled
 add itemstack of 3 of Food_Fish_Grilled to inventory of player
 ```
 - **Since**: INSERT VERSION
-- **Return Type**: [itemstacks](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
+- **Return Type**: [itemStacks](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
 
 ## Item Type
 - **Description**:
   Returns the item type of an itemstack.  
 - **Patterns**:
-   - `%itemstack%'[s] item[[ ]type]`
-   - `[the] item[[ ]type] of %itemstack%`
+   - `%itemStack%'[s] item[[ ]type]`
+   - `[the] item[[ ]type] of %itemStack%`
 - **Examples**:  
 ```applescript
 set {_item} to itemtype of {_item}
