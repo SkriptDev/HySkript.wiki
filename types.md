@@ -5,7 +5,7 @@
 `
 bool, boolean, double, float, int, integer, npc_role, npcrole, player_ref, playerref, role, rotation, string, text, uuid, vector3f, vector3i, world
 `
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Biome
 - **Description**:
@@ -14,12 +14,12 @@ bool, boolean, double, float, int, integer, npc_role, npcrole, player_ref, playe
   Currently generated with Hytale Server version `2026.01.29-301e13929`.  
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Biome)
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Block
 - **Description**:
   Represents a block in a world.  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Block Group
 - **Description**:
@@ -28,7 +28,7 @@ bool, boolean, double, float, int, integer, npc_role, npcrole, player_ref, playe
   Currently generated with Hytale Server version `2026.01.29-301e13929`.  
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Block-Group)
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## BlockType
 - **Description**:
@@ -41,17 +41,17 @@ bool, boolean, double, float, int, integer, npc_role, npcrole, player_ref, playe
 ```applescript
 set {_block} to blocktype of block at player
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Chunk
 - **Description**:
   Represents a chunk in a world. A chunk is a 32x32x(world height) set of blocks.  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Command Sender
 - **Description**:
   Represents a command sender such as a player or the console.  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Crafting Recipe
 - **Description**:
@@ -60,12 +60,12 @@ set {_block} to blocktype of block at player
   Currently generated with Hytale Server version `2026.01.29-301e13929`.  
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Crafting-Recipe)
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Damage
 - **Description**:
   Represents information about damage dealt to an entity.  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Damage Cause
 - **Description**:
@@ -76,12 +76,12 @@ set {_block} to blocktype of block at player
 `
 bludgeoning, command, drowning, elemental, environment, environmental, fall, fire, ice, outofworld, physical, poison, projectile, slashing, suffocation
 `
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Damage Source
 - **Description**:
   Represents the source of damage when an entity is damaged/killed.  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Direction
 - **Description**:
@@ -90,12 +90,12 @@ bludgeoning, command, drowning, elemental, environment, environmental, fall, fir
 `
 above, below, down, down from, east, north, south, up, up from, west
 `
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Entity
 - **Description**:
   Represents any entity in the game, including players and mobs.  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Entity Effect
 - **Description**:
@@ -104,7 +104,7 @@ above, below, down, down from, east, north, south, up, up from, west
   Currently generated with Hytale Server version `2026.01.29-301e13929`.  
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Entity-Effect)
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Entity Stat Type
 - **Description**:
@@ -115,7 +115,7 @@ above, below, down, down from, east, north, south, up, up from, west
 `
 ammo, deployablepreview, glidingactive, health, immunity, magiccharges, mana, oxygen, signaturecharges, signatureenergy, stamina, staminaregendelay, unknown
 `
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Environment
 - **Description**:
@@ -124,7 +124,7 @@ ammo, deployablepreview, glidingactive, health, immunity, magiccharges, mana, ox
   Currently generated with Hytale Server version `2026.01.29-301e13929`.  
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Environment)
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Fluid
 - **Description**:
@@ -135,7 +135,7 @@ ammo, deployablepreview, glidingactive, health, immunity, magiccharges, mana, ox
 `
 empty, lava, lava_source, poison, poison_source, slime, slime_red, slime_red_source, slime_source, tar, tar_source, unknown, water, water_finite, water_source
 `
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Interaction
 - **Description**:
@@ -144,12 +144,12 @@ empty, lava, lava_source, poison, poison_source, slime, slime_red, slime_red_sou
   Currently generated with Hytale Server version `2026.01.29-301e13929`.  
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Interaction)
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Inventory
 - **Description**:
   Represents an inventory of an entity or block.  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: true
 ## Inventory Action Type
 - **Description**:
@@ -158,7 +158,7 @@ empty, lava, lava_source, poison, poison_source, slime, slime_red, slime_red_sou
 `
 PutAll, QuickStack, Sort, TakeAll
 `
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Item
 - **Description**:
@@ -171,7 +171,7 @@ PutAll, QuickStack, Sort, TakeAll
 ```applescript
 set {_i} to itemstack of Food_Fish_Grilled
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: true
 ## Item Container
 > [!WARNING]
@@ -179,7 +179,7 @@ set {_i} to itemstack of Food_Fish_Grilled
 > Things may not work as expected and may change without notice.  
 - **Description**:
   Represents an item container within an inventory (such as the armor container).  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: true
 ## Item Stack
 - **Description**:
@@ -188,33 +188,33 @@ set {_i} to itemstack of Food_Fish_Grilled
 ```applescript
 set {_i} to itemstack of Food_Fish_Grilled
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: true
 ## Living Entity
 - **Description**:
   Represents any living entity in the game, including players and mobs.  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Location
 - **Description**:
   Represents a location in a world.  
   A location contains a world, a position (vector3d) and a rotation (vector3f).  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Message
 - **Description**:
   Represents a stylized message sent to a message receiver.  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: true
 ## Message Receiver
 - **Description**:
   Represents a receiver of messages such as a player or the console.  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## NPC Entity
 - **Description**:
   Represents an NPC entity in the game.  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## NPC Role
 - **Description**:
@@ -225,17 +225,17 @@ set {_i} to itemstack of Food_Fish_Grilled
 ```applescript
 coming soon
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Player
 - **Description**:
   Represents a player in the game.  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Player Ref
 - **Description**:
   Represents a reference to a player in the game.  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Projectile
 - **Description**:
@@ -244,7 +244,7 @@ coming soon
   Currently generated with Hytale Server version `2026.01.29-301e13929`.  
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Projectile)
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Resource Type
 - **Description**:
@@ -253,12 +253,12 @@ coming soon
   Currently generated with Hytale Server version `2026.01.29-301e13929`.  
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Resource-Type)
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Server
 - **Description**:
   Represents the Hytale server.  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Sound Event
 - **Description**:
@@ -267,7 +267,7 @@ coming soon
   Currently generated with Hytale Server version `2026.01.29-301e13929`.  
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Sound-Event)
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## UUID
 - **Description**:
@@ -276,25 +276,25 @@ coming soon
 ```applescript
 set {_uuid} to uuid of {_player}
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: true
 ## Vector3d
 - **Description**:
   Represents a vector in 3D space using doubles.  
   Often used for the position of entities in a world.  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: true
 ## Vector3f
 - **Description**:
   Represents a vector in 3D space using floats.  
   Often used for the rotation of entities in a world.  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: true
 ## Vector3i
 - **Description**:
   Represents a vector in 3D space using integers.  
   Often used for the position of blocks in a world.  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: true
 ## Weather
 - **Description**:
@@ -303,32 +303,32 @@ set {_uuid} to uuid of {_player}
   Currently generated with Hytale Server version `2026.01.29-301e13929`.  
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Weather)
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## World
 - **Description**:
   Represents a world in the game.  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Boolean
 - **Description**:
   A boolean value, represented as 'true' or 'false'.  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: true
 ## Color
 - **Description**:
   Represents a color.  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Date
 - **Description**:
   A date, represented as a string in the format 'yyyy-MM-dd HH:mm:ss'.  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Double
 - **Description**:
   A double floating-point number.  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: true
 ## Duration
 - **Description**:
@@ -337,29 +337,29 @@ set {_uuid} to uuid of {_player}
 `
 year, week, day, hour, minute, second, tick, millisecond
 `
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Float
 - **Description**:
   A floating-point number.  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: true
 ## Functionparameter
 - **Can Be Serialized**: false
 ## Integer
 - **Description**:
   A whole number.  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: true
 ## Number
 - **Description**:
   A number (can be an integer/float/double/etc).  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: true
 ## Object
 - **Description**:
   Any possible object.  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## String
 - **Description**:
@@ -368,15 +368,15 @@ year, week, day, hour, minute, second, tick, millisecond
 ```applescript
 set {_string} to "Hello World!"
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: true
 ## Time
 - **Description**:
   A time, represented as a string in the format 'HH:mm:ss'.  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: true
 ## Type
 - **Description**:
   Represents a type/class.  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false

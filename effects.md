@@ -26,7 +26,7 @@ ban {_p} for 10 minutes due to "Be nicer in chat" by player
 unban player
 unban {_uuid}
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 ## Broadcast
 - **Description**:
   Broadcasts a message to all players in the server or in a specific world.  
@@ -47,14 +47,14 @@ broadcast "Free Cheese At Spawn" in world named "default"
 on chat:
 	cancel event
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 ## Delay
 - **Description**:
   Delays the execution of the next statements for a specified duration.  
 - **Patterns**:
    - `(wait|halt) [for] %duration%`
    - `(wait|halt) (until|while) %=boolean% [for %*duration%]`
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 ## Kick Player
 - **Description**:
   Kicks the specified players with an optional reason.  
@@ -67,7 +67,7 @@ kick all players due to "Cheating!"
 kick player due to "Bad chat message!"
 kick all players
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 ## Kill Entity
 - **Description**:
   Kills the specified entities with an optional damage cause.  
@@ -79,7 +79,7 @@ kick all players
 kill all players
 kill all players with damage cause slashing
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 ## Send Message
 - **Description**:
   Sends a message to a command sender such as a player or the console.  
@@ -88,7 +88,7 @@ kill all players with damage cause slashing
 ```applescript
 send "Welcome to the server" to player
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 ## Teleport
 - **Description**:
   Teleport entities to a location.  
@@ -98,7 +98,7 @@ send "Welcome to the server" to player
 teleport all players to {_location}
 teleport player to bed location of player
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 ## EffAsync
 - **Pattern**: `async[hronous[ly]] [(do|execute)] <.+>`
 ## EffChange

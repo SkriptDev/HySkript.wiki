@@ -6,7 +6,7 @@
 ```applescript
 set {_stack} to itemstack(Food_Fish_Grilled, 1, 50, 100)
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Return Type**: [itemStack](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
 ## Location
 - **Description**:
@@ -16,7 +16,7 @@ set {_stack} to itemstack(Food_Fish_Grilled, 1, 50, 100)
 ```applescript
 set {_loc} to location(1, 100, 1, world of player)
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Return Type**: [location](https://github.com/SkriptDev/HySkript/wiki/types#location)
 ## Mod
 - **Description**:
@@ -27,7 +27,7 @@ set {_loc} to location(1, 100, 1, world of player)
 set {_remainder} to mod(10, 3)
 if mod({_var}, 2) = 0:
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Return Type**: [number](https://github.com/SkriptDev/HySkript/wiki/types#number)
 ## Vector3d
 - **Description**:
@@ -37,7 +37,7 @@ if mod({_var}, 2) = 0:
 ```applescript
 set {_v} to vector3d(1.234, 5.3, 1.999)
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Return Type**: [vector3d](https://github.com/SkriptDev/HySkript/wiki/types#vector3d)
 ## Vector3f
 - **Description**:
@@ -47,7 +47,7 @@ set {_v} to vector3d(1.234, 5.3, 1.999)
 ```applescript
 set {_v} to vector3f(1.234, 5.3, 1.999)
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Return Type**: [vector3f](https://github.com/SkriptDev/HySkript/wiki/types#vector3f)
 ## Vector3i
 - **Description**:
@@ -57,7 +57,7 @@ set {_v} to vector3f(1.234, 5.3, 1.999)
 ```applescript
 set {_v} to vector3i(1, 100, 1)
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Return Type**: [vector3i](https://github.com/SkriptDev/HySkript/wiki/types#vector3i)
 ## World
 - **Description**:
@@ -67,5 +67,5 @@ set {_v} to vector3i(1, 100, 1)
 ```applescript
 set {_world} to world("default")
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Return Type**: [world](https://github.com/SkriptDev/HySkript/wiki/types#world)

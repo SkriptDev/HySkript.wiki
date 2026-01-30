@@ -6,7 +6,7 @@
 ```applescript
 if player has permission "hytale.admin":
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
 ## Compare
 - **Description**:
@@ -27,7 +27,7 @@ if {_list::*} is equal to {_list::*}:
 if {_string} is not equal to {_string2}:
 if 1 = 1:
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
 ## Contains
 - **Description**:
@@ -40,7 +40,7 @@ if 1 = 1:
 if {_string} contains "hello":
 if {_list::*} contains player:
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
 ## CondExprDateCompare
 - **Patterns**:
@@ -63,7 +63,7 @@ if {_list::*} contains player:
 if {_list::*} is empty:
 if {_string} is not empty:
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
 ## Is Prime
 - **Description**:
@@ -86,7 +86,7 @@ if 99 is prime:
 ```applescript
 if {_var} is set:
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
 ## CondExprMatch
 - **Pattern**: `%strings% [(1:do[es](n't| not))] [(2:part[ial]ly)] match[es] %strings%`

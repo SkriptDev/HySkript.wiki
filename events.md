@@ -10,7 +10,7 @@
 on entity damage:
 	broadcast "Poor %context-victim%" was damaged by %context-damage-amount%
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Cancellable**: true
 - **ContextValues**:
    - `context-victim` returns a single [entity](https://github.com/SkriptDev/HySkript/wiki/types#entity)
@@ -25,7 +25,7 @@ on entity damage:
    - `[on] entity remove`
    - `[on] entity removed`
    - `[on] entity removal`
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Cancellable**: false
 - **ContextValues**:
    - `context-entity` returns a single [entity](https://github.com/SkriptDev/HySkript/wiki/types#entity)
@@ -49,7 +49,7 @@ on death of player:
 on death of player:
 	set {lost::%uuid of context-victim%} to context-lost-items
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Cancellable**: false
 - **ContextValues**:
    - `context-victim` returns a single [entity](https://github.com/SkriptDev/HySkript/wiki/types#entity)
@@ -65,7 +65,7 @@ on death of player:
    - `[on] living entity inventory change`
    - `[on] living entity inventory changed`
    - `[on] living entity inventory change event`
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Cancellable**: false
 - **ContextValues**:
    - `context-entity` returns a single [entity](https://github.com/SkriptDev/HySkript/wiki/types#entity)
@@ -80,7 +80,7 @@ on death of player:
 on player added to world:
 	send "Welcome to the world!" to context-player
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Cancellable**: false
 ## Player Block Break
 - **Description**:
@@ -95,7 +95,7 @@ on player break block:
 	if player doesn't have permission "le.breaky.break":
 		cancel event
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Cancellable**: true
 - **ContextValues**:
    - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
@@ -114,7 +114,7 @@ on player chat:
 		cancel event
 		send "You said: %message% and we cancelled that!!!" to context-sender
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Cancellable**: true
 - **ContextValues**:
    - `context-message` returns a single [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
@@ -127,7 +127,7 @@ on player chat:
    - `[on] drain player from world`
    - `[on] player drained from world`
    - `[on] player drain from world`
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Cancellable**: false
 ## Player Drop Item
 - **Description**:
@@ -137,7 +137,7 @@ on player chat:
 - **Patterns**:
    - `[on] player drop item`
    - `[on] player dropped item`
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Cancellable**: true
 - **ContextValues**:
    - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
@@ -151,7 +151,7 @@ on player chat:
 - **Patterns**:
    - `[on] player drop item request`
    - `[on] player request to drop item`
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Cancellable**: true
 - **ContextValues**:
    - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
@@ -165,7 +165,7 @@ on player chat:
    - `[on] player connect`
    - `[on] player ready`
    - `[on] player quit`
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Cancellable**: false
 - **ContextValues**:
    - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
@@ -175,7 +175,7 @@ on player chat:
 - **Patterns**:
    - `[on] player mouse button`
    - `[on] player mouse click`
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Cancellable**: true
 - **ContextValues**:
    - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
@@ -188,7 +188,7 @@ on player chat:
 - **Patterns**:
    - `[on] player mouse motion`
    - `[on] player mouse move`
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Cancellable**: true
 - **ContextValues**:
    - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
@@ -199,7 +199,7 @@ on player chat:
 - **Description**:
   Called when a player is connecting to the server.  
 - **Pattern**: `[on] player setup connect`
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Cancellable**: true
 - **ContextValues**:
    - `context-name` returns a single [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
@@ -209,7 +209,7 @@ on player chat:
 - **Description**:
   Called when a player is disconnecting from the server.  
 - **Pattern**: `[on] player setup disconnect`
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Cancellable**: false
 - **ContextValues**:
    - `context-name` returns a single [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
@@ -221,7 +221,7 @@ on player chat:
 - **Patterns**:
    - `[on] boot`
    - `[on] server boot`
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Cancellable**: false
 ## Server Shutdown
 - **Description**:
@@ -229,13 +229,13 @@ on player chat:
 - **Patterns**:
    - `[on] shutdown`
    - `[on] server shutdown`
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Cancellable**: false
 ## Script Loading
 - **Description**:
   Triggered when a script is loaded.  
 - **Pattern**: `[on] [script] load[ing]`
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Cancellable**: false
 - **Cancellable**: false
 - **ContextValues**:

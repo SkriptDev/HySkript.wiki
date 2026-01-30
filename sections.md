@@ -2,7 +2,7 @@
 - **Description**:
   Creates a sub command for a top level command or another sub command.  
 - **Pattern**: `sub command <.+>`
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 ## Execute In World
 - **Description**:
   Executes the code inside the section in the specified world.  
@@ -12,7 +12,7 @@
 execute in world of player:
 	kill player
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 ## Spawn NPC
 - **Description**:
   Spawn an npc at a location.  
@@ -25,7 +25,7 @@ player command /sheep:
 		spawn a sheep at location of player:
 			send "ooOOoo a sheep has joined you" to {_p}
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 ## SecAsync
 - **Pattern**: `async[hronous[ly]]`
 ## SecCase
@@ -41,7 +41,7 @@ player command /sheep:
    - `if %=boolean%`
    - `else if %=boolean%`
    - `else`
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 ## SecFilter
 - **Pattern**: `filter %~objects%`
 ## SecFlatMap
@@ -59,7 +59,7 @@ loop 10 times:
 loop all players:
 	add {_item} to inventory of loop-player
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 ## SecMap
 - **Pattern**: `map %~objects%`
 ## SecSwitch
@@ -74,4 +74,4 @@ while {_var} > 10:
 	remove 1 from {_var}
 	wait 1 minute
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0

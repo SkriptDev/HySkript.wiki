@@ -53,9 +53,9 @@ world command /spawn:
 	trigger:
 		teleport all players to spawn location of context-world
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 ## Function
 - **Description**:
   Creates a function that can be called from other scripts.  
 - **Pattern**: `[(local:local[ ])] func[tion] <^[a-zA-Z0-9_]*>([(params:%*functionparameters%)])[(return: :: <.+>)]`
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
