@@ -1,3 +1,23 @@
+## Entity Damage
+- **Description**:
+  Called when an entity takes damage.  
+  **NOTE**: This event is cancellable but doesn't appear to work when trying to cancel.  
+- **Patterns**:
+   - `[on] entity damage`
+   - `[on] entity damaged`
+- **Examples**:  
+```applescript
+on entity damage:
+	broadcast "Poor %context-victim%" was damaged by %context-damage-amount%
+```
+- **Since**: INSERT VERSION
+- **Cancellable**: true
+- **ContextValues**:
+   - `context-victim` returns a single [entity](https://github.com/SkriptDev/HySkript/wiki/types#entity)
+   - `context-attacker` returns a single [entity](https://github.com/SkriptDev/HySkript/wiki/types#entity)
+   - `context-damage-amount` returns a single [float](https://github.com/SkriptDev/HySkript/wiki/types#float)
+   - `context-damage-source` returns a single [damageSource](https://github.com/SkriptDev/HySkript/wiki/types#damage-source)
+   - `context-damage-cause` returns a single [damageCause](https://github.com/SkriptDev/HySkript/wiki/types#damage-cause)
 ## Entity Remove
 - **Description**:
   Called when an entity is removed from the world.  
@@ -10,7 +30,7 @@
 - **ContextValues**:
    - `context-entity` returns a single [entity](https://github.com/SkriptDev/HySkript/wiki/types#entity)
    - `context-world` returns a single [world](https://github.com/SkriptDev/HySkript/wiki/types#world)
-## Death Event
+## Entity Death
 - **Description**:
   Called when an entity dies.  
   **Patterns**:  
@@ -69,6 +89,12 @@ on player added to world:
    - `[on] player block break`
    - `[on] player break block`
    - `[on] player breaks block`
+- **Examples**:  
+```applescript
+on player break block:
+	if player doesn't have permission "le.breaky.break":
+		cancel event
+```
 - **Since**: INSERT VERSION
 - **Cancellable**: true
 - **ContextValues**:
@@ -103,6 +129,35 @@ on player chat:
    - `[on] player drain from world`
 - **Since**: INSERT VERSION
 - **Cancellable**: false
+## Player Drop Item
+- **Description**:
+  Called when a player drops an item.  
+  This is called before the item is actually dropped but after the player tries to drop.  
+  Cancelling this event will prevent the item from being dropped but the player will lose the item.  
+- **Patterns**:
+   - `[on] player drop item`
+   - `[on] player dropped item`
+- **Since**: INSERT VERSION
+- **Cancellable**: true
+- **ContextValues**:
+   - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
+   - `context-throw-speed` returns a single [float](https://github.com/SkriptDev/HySkript/wiki/types#float)
+   - `context-dropped-itemstack` returns a single [itemstack](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
+## Player Drop Item Request
+- **Description**:
+  Called when a player tries to drops an item.  
+  This event is called before the drop happens.  
+  Cancelling this event will prevent the item from being dropped and the player will keep the item.  
+- **Patterns**:
+   - `[on] player drop item request`
+   - `[on] player request to drop item`
+- **Since**: INSERT VERSION
+- **Cancellable**: true
+- **ContextValues**:
+   - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
+   - `context-slot-id` returns a single [integer](https://github.com/SkriptDev/HySkript/wiki/types#integer)
+   - `context-inventory-section-id` returns a single [integer](https://github.com/SkriptDev/HySkript/wiki/types#integer)
+   - `context-itemstack` returns a single [itemstack](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
 ## Player Join/Quit
 - **Description**:
   Events triggered when a player joins or quits the server.  
