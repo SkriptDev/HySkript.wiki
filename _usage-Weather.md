@@ -7,6 +7,8 @@ cave_goblin
 cave_shallow
 cave_volcanic
 creative_hub
+default_flat
+default_void
 dungeon_cursed_crypt
 dungeon_cursed_crypt_graveyard
 forgotten_temple

@@ -11,7 +11,7 @@ bool, boolean, double, float, int, integer, npc_role, npcrole, player_ref, playe
 - **Description**:
   Represents the types of biomes in the game.  
   This type is auto-generated with values from Hytale.  
-  Currently generated with Hytale Server version `2026.01.27-734d39026`.  
+  Currently generated with Hytale Server version `2026.01.29-301e13929`.  
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Biome)
 - **Since**: INSERT VERSION
@@ -25,7 +25,7 @@ bool, boolean, double, float, int, integer, npc_role, npcrole, player_ref, playe
 - **Description**:
   Represents the groups of blocks in the game.  
   This type is auto-generated with values from Hytale.  
-  Currently generated with Hytale Server version `2026.01.27-734d39026`.  
+  Currently generated with Hytale Server version `2026.01.29-301e13929`.  
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Block-Group)
 - **Since**: INSERT VERSION
@@ -34,7 +34,7 @@ bool, boolean, double, float, int, integer, npc_role, npcrole, player_ref, playe
 - **Description**:
   Represents the types of blocks in the game.  
   This type is auto-generated with values from Hytale.  
-  Currently generated with Hytale Server version `2026.01.27-734d39026`.  
+  Currently generated with Hytale Server version `2026.01.29-301e13929`.  
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-BlockType)
 - **Examples**:  
@@ -57,7 +57,7 @@ set {_block} to blocktype of block at player
 - **Description**:
   Represents the crafting recipes in the game.  
   This type is auto-generated with values from Hytale.  
-  Currently generated with Hytale Server version `2026.01.27-734d39026`.  
+  Currently generated with Hytale Server version `2026.01.29-301e13929`.  
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Crafting-Recipe)
 - **Since**: INSERT VERSION
@@ -71,7 +71,7 @@ set {_block} to blocktype of block at player
 - **Description**:
   Represents the types of damage that can be caused to entities.  
   This type is auto-generated with values from Hytale.  
-  Currently generated with Hytale Server version `2026.01.27-734d39026`.  
+  Currently generated with Hytale Server version `2026.01.29-301e13929`.  
 - **Usage**:  
 `
 bludgeoning, command, drowning, elemental, environment, environmental, fall, fire, ice, outofworld, physical, poison, projectile, slashing, suffocation
@@ -101,7 +101,7 @@ above, below, down, down from, east, north, south, up, up from, west
 - **Description**:
   Represents the types of effects that can be applied to entities.  
   This type is auto-generated with values from Hytale.  
-  Currently generated with Hytale Server version `2026.01.27-734d39026`.  
+  Currently generated with Hytale Server version `2026.01.29-301e13929`.  
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Entity-Effect)
 - **Since**: INSERT VERSION
@@ -110,7 +110,7 @@ above, below, down, down from, east, north, south, up, up from, west
 - **Description**:
   Represents the types of stats that can be applied to entities.  
   This type is auto-generated with values from Hytale.  
-  Currently generated with Hytale Server version `2026.01.27-734d39026`.  
+  Currently generated with Hytale Server version `2026.01.29-301e13929`.  
 - **Usage**:  
 `
 ammo, deployablepreview, glidingactive, health, immunity, magiccharges, mana, oxygen, signaturecharges, signatureenergy, stamina, staminaregendelay, unknown
@@ -121,7 +121,7 @@ ammo, deployablepreview, glidingactive, health, immunity, magiccharges, mana, ox
 - **Description**:
   Represents the types of environments in the game.  
   This type is auto-generated with values from Hytale.  
-  Currently generated with Hytale Server version `2026.01.27-734d39026`.  
+  Currently generated with Hytale Server version `2026.01.29-301e13929`.  
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Environment)
 - **Since**: INSERT VERSION
@@ -130,7 +130,7 @@ ammo, deployablepreview, glidingactive, health, immunity, magiccharges, mana, ox
 - **Description**:
   Represents the types of fluids in the game.  
   This type is auto-generated with values from Hytale.  
-  Currently generated with Hytale Server version `2026.01.27-734d39026`.  
+  Currently generated with Hytale Server version `2026.01.29-301e13929`.  
 - **Usage**:  
 `
 empty, lava, lava_source, poison, poison_source, slime, slime_red, slime_red_source, slime_source, tar, tar_source, unknown, water, water_finite, water_source
@@ -141,7 +141,7 @@ empty, lava, lava_source, poison, poison_source, slime, slime_red, slime_red_sou
 - **Description**:
   Represents the types of interactions that can be performed by entities.  
   This type is auto-generated with values from Hytale.  
-  Currently generated with Hytale Server version `2026.01.27-734d39026`.  
+  Currently generated with Hytale Server version `2026.01.29-301e13929`.  
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Interaction)
 - **Since**: INSERT VERSION
@@ -164,7 +164,7 @@ PutAll, QuickStack, Sort, TakeAll
 - **Description**:
   Represents the types of items in the game.  
   This type is auto-generated with values from Hytale.  
-  Currently generated with Hytale Server version `2026.01.27-734d39026`.  
+  Currently generated with Hytale Server version `2026.01.29-301e13929`.  
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Item)
 - **Examples**:  
@@ -233,7 +233,7 @@ coming soon
 - **Description**:
   Represents the types of projectiles in the game.  
   This type is auto-generated with values from Hytale.  
-  Currently generated with Hytale Server version `2026.01.27-734d39026`.  
+  Currently generated with Hytale Server version `2026.01.29-301e13929`.  
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Projectile)
 - **Since**: INSERT VERSION
@@ -242,7 +242,7 @@ coming soon
 - **Description**:
   Represents the types of resources in the game, such as woods and stones.  
   This type is auto-generated with values from Hytale.  
-  Currently generated with Hytale Server version `2026.01.27-734d39026`.  
+  Currently generated with Hytale Server version `2026.01.29-301e13929`.  
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Resource-Type)
 - **Since**: INSERT VERSION
@@ -256,7 +256,7 @@ coming soon
 - **Description**:
   Represents the types of sounds in the game.  
   This type is auto-generated with values from Hytale.  
-  Currently generated with Hytale Server version `2026.01.27-734d39026`.  
+  Currently generated with Hytale Server version `2026.01.29-301e13929`.  
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Sound-Event)
 - **Since**: INSERT VERSION
@@ -292,7 +292,7 @@ set {_uuid} to uuid of {_player}
 - **Description**:
   Represents the types of weather in the game.  
   This type is auto-generated with values from Hytale.  
-  Currently generated with Hytale Server version `2026.01.27-734d39026`.  
+  Currently generated with Hytale Server version `2026.01.29-301e13929`.  
 - **Usage**:  
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Weather)
 - **Since**: INSERT VERSION

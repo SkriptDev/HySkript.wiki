@@ -991,6 +991,8 @@ sfx_sword_t1_block_local
 sfx_sword_t1_lunge_charge_local
 sfx_sword_t1_lunge_local
 sfx_sword_t1_shove_local
+sfx_sword_t1_swing
+sfx_sword_t1_swing_down
 sfx_sword_t1_swing_down_local
 sfx_sword_t1_swing_lr_local
 sfx_sword_t1_swing_rl_local
@@ -1002,6 +1004,8 @@ sfx_sword_t2_signature_part_1
 sfx_sword_t2_signature_part_1_local
 sfx_sword_t2_signature_part_2
 sfx_sword_t2_signature_part_2_local
+sfx_sword_t2_swing
+sfx_sword_t2_swing_down
 sfx_sword_t2_swing_down_local
 sfx_sword_t2_swing_lr_local
 sfx_sword_t2_swing_rl_local

@@ -3417,6 +3417,7 @@ rock_volcanic_cobble_roof_shallow
 rock_volcanic_cobble_roof_steep
 rock_volcanic_cobble_stairs
 rock_volcanic_cobble_wall
+rock_volcanic_cracked_incandescent
 rock_volcanic_cracked_lava
 rock_volcanic_cracked_poisoned
 rock_volcanic_half

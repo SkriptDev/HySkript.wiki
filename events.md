@@ -62,6 +62,21 @@ on player added to world:
 ```
 - **Since**: INSERT VERSION
 - **Cancellable**: false
+## Player Block Break
+- **Description**:
+  Called when a player breaks a block.  
+- **Patterns**:
+   - `[on] player block break`
+   - `[on] player break block`
+   - `[on] player breaks block`
+- **Since**: INSERT VERSION
+- **Cancellable**: true
+- **ContextValues**:
+   - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
+   - `context-block` returns a single [block](https://github.com/SkriptDev/HySkript/wiki/types#block)
+   - `context-world` returns a single [world](https://github.com/SkriptDev/HySkript/wiki/types#world)
+   - `context-blocktype` returns a single [blockType](https://github.com/SkriptDev/HySkript/wiki/types#blocktype)
+   - `context-item-in-hand` returns a single [itemstack](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
 ## Player Chat
 - **Description**:
   Event triggered when a player sends a message in chat.  

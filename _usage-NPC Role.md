@@ -180,6 +180,7 @@ raptor_cave
 rat
 raven
 rex_cave
+risen_gunner
 risen_knight
 salmon
 scarak_broodmother
