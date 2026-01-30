@@ -175,8 +175,8 @@ set {_i} to itemstack of Food_Fish_Grilled
 - **Can Be Serialized**: true
 ## Item Container
 > [!WARNING]
-> **This is an experimental feature!**
-> Things may not work as expected and may change without notice.
+> **This is an experimental feature!**  
+> Things may not work as expected and may change without notice.  
 - **Description**:
   Represents an item container within an inventory (such as the armor container).  
 - **Since**: INSERT VERSION
