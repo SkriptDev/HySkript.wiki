@@ -23,9 +23,9 @@ set {_block} to block at player's location
 - **Since**: 1.0.0
 - **Return Type**: [block](https://github.com/SkriptDev/HySkript/wiki/types#block)
 
-## Block Type
+## Block Type at Location
 - **Description**:
-  Returns the BlockType at a given location in a world.  
+  Get/set the BlockType at a given location in a world.  
 - **Patterns**:
    - `block[ ]type at %vector3i% in %world%`
    - `block[ ]type at %location%`
@@ -33,10 +33,27 @@ set {_block} to block at player's location
 ```applescript
 set {_block} to blocktype at location of player
 set {_block} to blocktype at vector3i(1, 2, 3) in world of player
+set blocktype at location of player to empty # This is how Hytale refers to air
 if blocktype at vector3i(1,1,1) = rock_stone_brick:
 ```
 - **Since**: 1.0.0
 - **Return Type**: [blockType](https://github.com/SkriptDev/HySkript/wiki/types#blocktype)
+
+## Block Type of Block
+- **Description**:
+  Get/set the BlockType of a block.  
+- **Pattern**: `block[ ]type of %blocks%`
+- **Examples**:  
+```applescript
+on player block break:
+	if context-blocktype = ore_copper_stone:
+		cancel event
+		set blocktype of context-block to rock_Stone
+
+set blocktype of {_block} to empty # This is how Hytale refers to air
+```
+- **Since**: INSERT VERSION
+- **Return Type**: [blockTypes](https://github.com/SkriptDev/HySkript/wiki/types#blocktype)
 
 ## Chat Message
 - **Description**:

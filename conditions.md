@@ -8,6 +8,19 @@ if player has permission "hytale.admin":
 ```
 - **Since**: 1.0.0
 - **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
+## Player is Crouching
+- **Description**:
+  Checks if the player is crouching.  
+- **Patterns**:
+   - `%players% (is|are)[(( not|n't))] crouching`
+   - `%players% (isn't|is not|aren't|are not) crouching`
+- **Examples**:  
+```applescript
+if player is crouching:
+	message "You are crouching!"
+```
+- **Since**: INSERT VERSION
+- **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
 ## Compare
 - **Description**:
   Compares two expressions/objects.  

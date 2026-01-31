@@ -200,7 +200,7 @@ set {_i} to itemstack of Food_Fish_Grilled
   Represents a location in a world.  
   A location contains a world, a position (vector3d) and a rotation (vector3f).  
 - **Since**: 1.0.0
-- **Can Be Serialized**: false
+- **Can Be Serialized**: true
 ## Message
 - **Description**:
   Represents a stylized message sent to a message receiver.  
