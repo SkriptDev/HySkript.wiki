@@ -1,7 +1,9 @@
 ## Permission
 - **Description**:
-  Checks if the specified player(s) have the specified permission.  
-- **Pattern**: `%players/playerRefs% (has|have) permission %strings%`
+  Checks if the specified players/playerrefs/uuids have/don't have the specified permissions.  
+- **Patterns**:
+   - `%players/playerRefs/uuid% (has|have) permission %strings%`
+   - `%players/playerRefs/uuid% (don't|do not|doesn't|does not) (has|have) permission %strings%`
 - **Examples**:  
 ```applescript
 if player has permission "hytale.admin":

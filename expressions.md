@@ -24,6 +24,29 @@ set {_block} to block at player's location
 - **Since**: 1.0.0
 - **Return Type**: [block](https://github.com/SkriptDev/HySkript/wiki/types#block)
 
+## Block Fluid
+- **Description**:
+  Get the fluid at a location/block.  
+- **Pattern**: `fluid (at|of) %locations/blocks%`
+- **Examples**:  
+```applescript
+set {_fluid} to fluid at player's location
+set fluid of block at player's location to slime_red
+```
+- **Since**: INSERT VERSION
+- **Return Type**: [fluid](https://github.com/SkriptDev/HySkript/wiki/types#fluid)
+
+## Block Fluid Level
+- **Description**:
+  Get.set the fluid level of a block.  
+- **Pattern**: `[block] fluid level of %locations/blocks%`
+- **Examples**:  
+```applescript
+set fluid level of block at player's location to 8
+```
+- **Since**: INSERT VERSION
+- **Return Type**: [number](https://github.com/SkriptDev/HySkript/wiki/types#number)
+
 ## Block Type at Location
 - **Description**:
   Get/set the BlockType at a given location in a world.  
@@ -70,9 +93,12 @@ on chat:
 - **Since**: 1.0.0
 - **Return Type**: [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
-## ExprClassInfoOf
+## Class Info
+- **Description**:
+  Returns the name of the class/type of the given object.  
 - **Pattern**: `class[ ]info of %objects%`
-- **Return Type**: [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
+- **Since**: 1.0.0
+- **Return Type**: [strings](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
 ## Console
 - **Description**:
@@ -131,6 +157,21 @@ clear inventory of player
 - **Since**: 1.0.0
 - **Return Type**: [inventories](https://github.com/SkriptDev/HySkript/wiki/types#inventory)
 
+## Itemstack in Inventory Slot
+- **Description**:
+  Get/set/delete the itemstack in a slot of an Inventory or ItemContainer.  
+  When using Inventory, this will combine all ItemContainers in the inventory and grab from there.  
+- **Pattern**: `itemstack in slot %number% of %inventory/itemContainer%`
+- **Examples**:  
+```applescript
+set {_item} to itemstack in slot 3 of inventory of player
+delete itemstack in slot 3 of inventory of player
+delete itemstack in slot 2 of hotbar item container of inventory of player
+set itemstack in slot 1 of hotbar item container of inventory of player to itemstack of ingredient_poop
+```
+- **Since**: INSERT VERSION
+- **Return Type**: [itemStack](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
+
 ## Item Container of Inventory
 - **Description**:
   Returns different item containers of an inventory.  
@@ -170,6 +211,18 @@ set {_item} to itemtype of {_item}
 - **Since**: 1.0.0
 - **Return Type**: [items](https://github.com/SkriptDev/HySkript/wiki/types#item)
 
+## Itemstacks in Inventory/ItemContainer
+- **Description**:
+  Returns all itemstacks in an Inventory or ItemContainer.  
+- **Pattern**: `itemstacks in %inventory/itemContainer%`
+- **Examples**:  
+```applescript
+set {_items::*} to itemstacks in inventory of player
+loop itemstacks in inventory of player:
+```
+- **Since**: INSERT VERSION
+- **Return Type**: [itemStacks](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
+
 ## Location Direction
 - **Description**:
   Returns a location at the specified direction and location with an optional offset.  
@@ -185,12 +238,12 @@ set {_loc} to location 3 blocks below location of player
 - **Since**: 1.0.0
 - **Return Type**: [location](https://github.com/SkriptDev/HySkript/wiki/types#location)
 
-## Location of Entity
+## Location of Block/Entity
 - **Description**:
-  Returns the location of an entity.  
+  Returns the location of a block or entity.  
 - **Patterns**:
-   - `%entities%'[s] location`
-   - `[the] location of %entities%`
+   - `location[s] of %blocks/entities%`
+   - `%entities/blocks%'[s] location[s]`
 - **Examples**:  
 ```applescript
 set {_loc} to location of context-player
@@ -331,6 +384,28 @@ teleport player to random element out of respawn locations of player in world of
 ```
 - **Since**: 1.0.0
 - **Return Type**: [locations](https://github.com/SkriptDev/HySkript/wiki/types#location)
+
+## Target Block of Player
+- **Description**:
+  Returns the block the player is looking at.  
+- **Pattern**: `target block of %player%`
+- **Examples**:  
+```applescript
+set {_block} to target block of player
+```
+- **Since**: INSERT VERSION
+- **Return Type**: [block](https://github.com/SkriptDev/HySkript/wiki/types#block)
+
+## Target Entity of Entity
+- **Description**:
+  Returns the target entity of the given entity.  
+- **Pattern**: `target entity of %entity%`
+- **Examples**:  
+```applescript
+set {_target} to target entity of player
+```
+- **Since**: INSERT VERSION
+- **Return Type**: [entity](https://github.com/SkriptDev/HySkript/wiki/types#entity)
 
 ## UUID of Object
 - **Description**:

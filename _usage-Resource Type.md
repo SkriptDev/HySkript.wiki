@@ -1,4 +1,7 @@
 # Usage: Resource Type
+<details>
+<summary>Values</summary>
+
 ```yaml
 bone
 books
@@ -125,3 +128,6 @@ wood_tropicalwood_greenwood_trunk
 wood_tropicalwood_trunk
 wood_trunk
 ```
+
+</details>
+

@@ -1,4 +1,7 @@
 # Usage: Biome
+<details>
+<summary>Values</summary>
+
 ```yaml
 arches
 basic
@@ -70,3 +73,6 @@ volcanic1_river
 volcanic1_shore
 zone4
 ```
+
+</details>
+

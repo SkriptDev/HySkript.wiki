@@ -1,4 +1,7 @@
 # Usage: Block Group
+<details>
+<summary>Values</summary>
+
 ```yaml
 fullblocks_aqua
 fullblocks_aqua_brick
@@ -44,3 +47,6 @@ fullblocks_tropicalwood
 fullblocks_volcanic
 fullblocks_volcanic_brick
 ```
+
+</details>
+

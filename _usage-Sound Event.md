@@ -1,4 +1,7 @@
 # Usage: Sound Event
+<details>
+<summary>Values</summary>
+
 ```yaml
 empty
 sfx_alchemy_bench_close
@@ -1166,3 +1169,6 @@ sfx_zombie_pursuit
 sfx_zombie_scratchback
 sfx_zombie_spawn
 ```
+
+</details>
+

@@ -1,4 +1,7 @@
 # Usage: NPC Role
+<details>
+<summary>Values</summary>
+
 ```yaml
 antelope
 archaeopteryx
@@ -741,3 +744,6 @@ zombie_burnt
 zombie_frost
 zombie_sand
 ```
+
+</details>
+

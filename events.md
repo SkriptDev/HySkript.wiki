@@ -102,7 +102,8 @@ on player break block:
    - `context-block` returns a single [block](https://github.com/SkriptDev/HySkript/wiki/types#block)
    - `context-world` returns a single [world](https://github.com/SkriptDev/HySkript/wiki/types#world)
    - `context-blocktype` returns a single [blockType](https://github.com/SkriptDev/HySkript/wiki/types#blocktype)
-   - `context-item-in-hand` returns a single [itemStack](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
+   - `context-item-in-hand` returns a single [item](https://github.com/SkriptDev/HySkript/wiki/types#item)
+   - `context-itemstack-in-hand` returns a single [itemStack](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
 ## Player Chat
 - **Description**:
   Event triggered when a player sends a message in chat.  
@@ -172,6 +173,7 @@ on player chat:
 ## Player Mouse Button
 - **Description**:
   Called when a player clicks on their mouse.  
+  **NOTE**: This event appears to be broken internally and doesn't seem to call  
 - **Patterns**:
    - `[on] player mouse button`
    - `[on] player mouse click`
@@ -185,6 +187,7 @@ on player chat:
 ## Player Mouse Motion
 - **Description**:
   Called when a player moves their mouse.  
+  **NOTE**: This event appears to be broken internally and doesn't seem to call  
 - **Patterns**:
    - `[on] player mouse motion`
    - `[on] player mouse move`

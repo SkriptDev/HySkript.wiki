@@ -1,4 +1,7 @@
 # Usage: Crafting Recipe
+<details>
+<summary>Values</summary>
+
 ```yaml
 alchemy_cauldron_big_recipe_generated_0
 alchemy_cauldron_recipe_generated_0
@@ -1644,3 +1647,6 @@ wood_village_wall_red_full_recipe_generated_0
 wood_village_wall_white_full_recipe_generated_0
 wood_village_wall_yellow_full_recipe_generated_0
 ```
+
+</details>
+

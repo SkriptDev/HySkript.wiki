@@ -1,4 +1,7 @@
 # Usage: Weather
+<details>
+<summary>Values</summary>
+
 ```yaml
 blood_moon
 cave_deep
@@ -89,3 +92,6 @@ zone4_wastes
 zone4_wastes_rain
 zone4_wastes_rain_heavy
 ```
+
+</details>
+

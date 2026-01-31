@@ -1,4 +1,7 @@
 # Usage: Projectile
+<details>
+<summary>Values</summary>
+
 ```yaml
 arrow_fire
 arrow_frost
@@ -87,3 +90,6 @@ trork_hunter_axe
 trork_sentry_spear
 wand_wood_rotten_corruption_orb
 ```
+
+</details>
+

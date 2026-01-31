@@ -1,4 +1,7 @@
 # Usage: Environment
+<details>
+<summary>Values</summary>
+
 ```yaml
 default
 dungeon_goblinlair_duke
@@ -118,3 +121,6 @@ zone3_underground
 zone4_overground
 zone4_underground
 ```
+
+</details>
+
