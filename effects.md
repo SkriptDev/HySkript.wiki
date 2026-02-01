@@ -55,6 +55,21 @@ on chat:
    - `(wait|halt) [for] %duration%`
    - `(wait|halt) (until|while) %=boolean% [for %*duration%]`
 - **Since**: 1.0.0
+## Drop Item
+- **Description**:
+  Drops the specified items.  
+- **Patterns**:
+   - `drop %items/itemStacks% at %location%`
+   - `drop %items/itemStacks% at %location% with pickup delay %duration%`
+   - `drop %items/itemStacks% at %location% with velocity %vector3f%`
+   - `drop %items/itemStacks% at %location% with velocity %vector3f% [and] [with] pickup delay %duration%`
+- **Examples**:  
+```applescript
+drop ingredient_poop at location of player
+drop {_itemstack} at location of player with pickup delay 10 seconds
+drop {_i} at location of player with velocity vector3f(0,1,0) and with pickup delay 5 seconds
+```
+- **Since**: 1.0.0
 ## Kick Player
 - **Description**:
   Kicks the specified players with an optional reason.  

@@ -10,6 +10,19 @@ if player has permission "hytale.admin":
 ```
 - **Since**: 1.0.0
 - **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
+## Inventory Can Hold
+- **Description**:
+  Checks if the inventory can hold the given items.  
+- **Patterns**:
+   - `%inventory/itemContainer% can hold %itemStacks%`
+   - `%inventory/itemContainer% (can't|cannot) hold %itemStacks%`
+- **Examples**:  
+```applescript
+if inventory of player can hold itemstack of ingredient_poop:
+if inventory of player can hold {_itemstack}:
+```
+- **Since**: 1.0.0
+- **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
 ## Player is Crouching
 - **Description**:
   Checks if the player is crouching.  
@@ -21,7 +34,7 @@ if player has permission "hytale.admin":
 if player is crouching:
 	message "You are crouching!"
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
 ## Compare
 - **Description**:

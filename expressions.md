@@ -1,5 +1,6 @@
 
 
+
 ## All Players
 - **Description**:
   Returns all players in the server or in a specific world.  
@@ -33,7 +34,7 @@ set {_block} to block at player's location
 set {_fluid} to fluid at player's location
 set fluid of block at player's location to slime_red
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Return Type**: [fluid](https://github.com/SkriptDev/HySkript/wiki/types#fluid)
 
 ## Block Fluid Level
@@ -44,7 +45,7 @@ set fluid of block at player's location to slime_red
 ```applescript
 set fluid level of block at player's location to 8
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Return Type**: [number](https://github.com/SkriptDev/HySkript/wiki/types#number)
 
 ## Block Type at Location
@@ -76,7 +77,7 @@ on player block break:
 
 set blocktype of {_block} to empty # This is how Hytale refers to air
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Return Type**: [blockTypes](https://github.com/SkriptDev/HySkript/wiki/types#blocktype)
 
 ## Chat Message
@@ -169,7 +170,7 @@ delete itemstack in slot 3 of inventory of player
 delete itemstack in slot 2 of hotbar item container of inventory of player
 set itemstack in slot 1 of hotbar item container of inventory of player to itemstack of ingredient_poop
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Return Type**: [itemStack](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
 
 ## Item Container of Inventory
@@ -220,7 +221,7 @@ set {_item} to itemtype of {_item}
 set {_items::*} to itemstacks in inventory of player
 loop itemstacks in inventory of player:
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Return Type**: [itemStacks](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
 
 ## Location Direction
@@ -393,7 +394,7 @@ teleport player to random element out of respawn locations of player in world of
 ```applescript
 set {_block} to target block of player
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Return Type**: [block](https://github.com/SkriptDev/HySkript/wiki/types#block)
 
 ## Target Entity of Entity
@@ -404,7 +405,7 @@ set {_block} to target block of player
 ```applescript
 set {_target} to target entity of player
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Return Type**: [entity](https://github.com/SkriptDev/HySkript/wiki/types#entity)
 
 ## UUID of Object

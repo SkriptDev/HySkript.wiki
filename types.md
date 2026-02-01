@@ -173,6 +173,11 @@ set {_i} to itemstack of Food_Fish_Grilled
 ```
 - **Since**: 1.0.0
 - **Can Be Serialized**: true
+## Item Component
+- **Description**:
+  Represents the component of a dropped item.  
+- **Since**: 1.0.0
+- **Can Be Serialized**: true
 ## Item Container
 > [!WARNING]
 > **This is an experimental feature!**  

@@ -3,6 +3,21 @@
   Creates a sub command for a top level command or another sub command.  
 - **Pattern**: `sub command <.+>`
 - **Since**: 1.0.0
+## Drop Item
+- **Description**:
+  Drops the specified items.  
+- **Patterns**:
+   - `drop %item/itemStack% at %location%`
+   - `drop %item/itemStack% at %location% with pickup delay %duration%`
+   - `drop %item/itemStack% at %location% with velocity %vector3f%`
+   - `drop %item/itemStack% at %location% with velocity %vector3f% [and] [with] pickup delay %duration%`
+- **Examples**:  
+```applescript
+drop ingredient_poop at location of player
+drop {_itemstack} at location of player with pickup delay 10 seconds
+drop {_i} at location of player with velocity vector3f(0,1,0) and with pickup delay 5 seconds
+```
+- **Since**: 1.0.0
 ## Execute In World
 - **Description**:
   Executes the code inside the section in the specified world.  
