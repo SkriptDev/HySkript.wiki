@@ -27,7 +27,7 @@ if inventory of player can hold {_itemstack}:
 - **Description**:
   Checks if the player is crouching.  
 - **Patterns**:
-   - `%players% (is|are)[(( not|n't))] crouching`
+   - `%players% (is|are) crouching`
    - `%players% (isn't|is not|aren't|are not) crouching`
 - **Examples**:  
 ```applescript
@@ -35,6 +35,18 @@ if player is crouching:
 	message "You are crouching!"
 ```
 - **Since**: 1.0.0
+- **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
+## Chance
+- **Description**:
+  Checks if a certain chance has been met.  
+  You can either use a percent `10%` or a decimal `0.1`.  
+- **Pattern**: `chance of %number%[(1:%)]`
+- **Examples**:  
+```applescript
+if chance of 10%:
+	kill all players
+```
+- **Since**: INSERT VERSION
 - **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
 ## Compare
 - **Description**:

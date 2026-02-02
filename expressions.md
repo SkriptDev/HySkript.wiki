@@ -59,6 +59,33 @@ set fluid level of block at player's location to 8
 - **Since**: 1.0.0
 - **Return Type**: [number](https://github.com/SkriptDev/HySkript/wiki/types#number)
 
+## Block Iterator
+- **Description**:
+  Get all blocks within (cuboid) or between (straight line) two locations.  
+- **Patterns**:
+   - `blocks within %location% and %location%`
+   - `blocks between %location% and %location%`
+- **Examples**:  
+```applescript
+loop blocks within {_loc1} and {_loc2}:
+	set blocktype of loop-value to rock_stone
+```
+- **Since**: INSERT VERSION
+- **Return Type**: [blocks](https://github.com/SkriptDev/HySkript/wiki/types#block)
+
+## Block Sphere
+- **Description**:
+  Get all blocks within a sphere of a given radius around a location.  
+- **Pattern**: `blocks in radius %number% (of|around) %location%`
+- **Examples**:  
+```applescript
+set {_blocks::*} to blocks in radius 5 of player's location
+loop blocks in radius 5 of player's location:
+	set blocktype of loop-block to empty
+```
+- **Since**: INSERT VERSION
+- **Return Type**: [blocks](https://github.com/SkriptDev/HySkript/wiki/types#block)
+
 ## Block Type at Location
 - **Description**:
   Get/set the BlockType at a given location in a world.  
@@ -601,6 +628,7 @@ set world spawn of world of player to location of player
 
 
 
+
 ## Amount
 - **Description**:
   Returns the amount of elements in a given list.  
@@ -622,12 +650,6 @@ if size of all players > 10:
    - `%number%[ ]*[ ]%number%`
    - `%number%[ ]/[ ]%number%`
    - `%number%[ ]^[ ]%number%`
-- **Return Type**: [number](https://github.com/SkriptDev/HySkript/wiki/types#number)
-
-## ExprBinaryMathFunctions
-- **Patterns**:
-   - `log[arithm] [base] %number% of %number%`
-   - `root %number% of %number%`
 - **Return Type**: [number](https://github.com/SkriptDev/HySkript/wiki/types#number)
 
 ## Boolean Operators

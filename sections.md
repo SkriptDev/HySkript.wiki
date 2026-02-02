@@ -47,8 +47,6 @@ player command /sheep:
 - **Patterns**:
    - `(case|when) %*objects%`
    - `([by] default|otherwise)`
-## SecChance
-- **Pattern**: `chance of %number%[(1:%)]`
 ## Condition
 - **Description**:
   Executes code within its section if a condition is verified to be true.  
@@ -77,8 +75,22 @@ loop all players:
 - **Since**: 1.0.0
 ## SecMap
 - **Pattern**: `map %~objects%`
-## SecSwitch
+## Switch
+- **Description**:
+  This section will run the code of the first matching case.  
 - **Pattern**: `(switch|given|match) %object%`
+- **Examples**:  
+```applescript
+on entity damage:
+	switch npc type of context-victim:
+		case sheep:
+			send "Sheep was damage" to all players
+		case cow:
+			send "Cow was damaged" to all players
+		default:
+			send "Something else was damaged" to all players
+```
+- **Since**: 1.0.0
 ## While Loop
 - **Description**:
   This section will continue to execute/loop until the condition is no longer met.  

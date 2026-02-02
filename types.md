@@ -188,7 +188,7 @@ set {_i} to itemstack of Food_Fish_Grilled
 ## Item Container
 > [!WARNING]
 > **This is an experimental feature!**  
-> Things may not work as expected and may change without notice.  
+> This syntax element is experimental and may change in the future, use with caution.
 - **Description**:
   Represents an item container within an inventory (such as the armor container).  
 - **Since**: 1.0.0
