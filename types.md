@@ -146,6 +146,13 @@ empty, lava, lava_source, poison, poison_source, slime, slime_red, slime_red_sou
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Interaction)
 - **Since**: 1.0.0
 - **Can Be Serialized**: false
+## Interaction Type
+- **Description**:
+  Represents the types of interactions that can be performed on a block.  
+- **Usage**:  
+[Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Interaction-Type)
+- **Since**: 1.0.0
+- **Can Be Serialized**: false
 ## Inventory
 - **Description**:
   Represents an inventory of an entity or block.  

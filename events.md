@@ -99,12 +99,12 @@ on player break block:
 - **Since**: 1.0.0
 - **Cancellable**: true
 - **ContextValues**:
-   - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
    - `context-block` returns a single [block](https://github.com/SkriptDev/HySkript/wiki/types#block)
    - `context-world` returns a single [world](https://github.com/SkriptDev/HySkript/wiki/types#world)
    - `context-blocktype` returns a single [blockType](https://github.com/SkriptDev/HySkript/wiki/types#blocktype)
    - `context-item-in-hand` returns a single [item](https://github.com/SkriptDev/HySkript/wiki/types#item)
    - `context-itemstack-in-hand` returns a single [itemStack](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
+   - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
 ## Player Chat
 - **Description**:
   Event triggered when a player sends a message in chat.  
@@ -122,6 +122,21 @@ on player chat:
    - `context-message` returns a single [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
    - `context-sender` returns a single [playerRef](https://github.com/SkriptDev/HySkript/wiki/types#player-ref)
    - `context-playerref` returns a single [playerRef](https://github.com/SkriptDev/HySkript/wiki/types#player-ref)
+## Block Damage
+- **Description**:
+  Called when a block is damaged by a player.  
+- **Patterns**:
+   - `[on] player damage block`
+   - `[on] block damaged by player`
+- **Since**: 1.0.0
+- **Cancellable**: true
+- **ContextValues**:
+   - `context-block` returns a single [block](https://github.com/SkriptDev/HySkript/wiki/types#block)
+   - `context-blocktype` returns a single [blockType](https://github.com/SkriptDev/HySkript/wiki/types#blocktype)
+   - `context-itemstack-in-hand` returns a single [itemStack](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
+   - `context-damage` returns a single [number](https://github.com/SkriptDev/HySkript/wiki/types#number)
+   - `context-current-damage` returns a single [number](https://github.com/SkriptDev/HySkript/wiki/types#number)
+   - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
 ## Player Drain From World
 - **Description**:
   Really not sure...  
@@ -142,10 +157,10 @@ on player chat:
 - **Since**: 1.0.0
 - **Cancellable**: true
 - **ContextValues**:
-   - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
    - `context-throw-speed` returns a single [float](https://github.com/SkriptDev/HySkript/wiki/types#float)
    - `context-dropped-item` returns a single [item](https://github.com/SkriptDev/HySkript/wiki/types#item)
    - `context-dropped-itemstack` returns a single [itemStack](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
+   - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
 ## Player Drop Item Request
 - **Description**:
   Called when a player tries to drops an item.  
@@ -157,11 +172,11 @@ on player chat:
 - **Since**: 1.0.0
 - **Cancellable**: true
 - **ContextValues**:
-   - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
    - `context-slot-id` returns a single [integer](https://github.com/SkriptDev/HySkript/wiki/types#integer)
    - `context-inventory-section-id` returns a single [integer](https://github.com/SkriptDev/HySkript/wiki/types#integer)
    - `context-item` returns a single [item](https://github.com/SkriptDev/HySkript/wiki/types#item)
    - `context-itemstack` returns a single [itemStack](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
+   - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
 ## Player Join/Quit
 - **Description**:
   Events triggered when a player joins or quits the server.  
@@ -183,10 +198,10 @@ on player chat:
 - **Since**: 1.0.0
 - **Cancellable**: true
 - **ContextValues**:
-   - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
    - `context-item` returns a single [item](https://github.com/SkriptDev/HySkript/wiki/types#item)
    - `context-target-entity` returns a single [entity](https://github.com/SkriptDev/HySkript/wiki/types#entity)
    - `context-target-block` returns a single [vector3i](https://github.com/SkriptDev/HySkript/wiki/types#vector3i)
+   - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
 ## Player Mouse Motion
 - **Description**:
   Called when a player moves their mouse.  
@@ -197,10 +212,10 @@ on player chat:
 - **Since**: 1.0.0
 - **Cancellable**: true
 - **ContextValues**:
-   - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
    - `context-item` returns a single [item](https://github.com/SkriptDev/HySkript/wiki/types#item)
    - `context-target-entity` returns a single [entity](https://github.com/SkriptDev/HySkript/wiki/types#entity)
    - `context-target-block` returns a single [vector3i](https://github.com/SkriptDev/HySkript/wiki/types#vector3i)
+   - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
 ## Player Setup Connect
 - **Description**:
   Called when a player is connecting to the server.  
@@ -221,6 +236,27 @@ on player chat:
    - `context-name` returns a single [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
    - `context-uuid` returns a single [uuid](https://github.com/SkriptDev/HySkript/wiki/types#uuid)
    - `context-reason` returns a single [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
+## Player Use Block
+- **Description**:
+  Called when a player uses a block.  
+  Pre is cancellable, post is not.  
+- **Patterns**:
+   - `[on] player use block`
+   - `[on] pre player use block`
+   - `[on] before player uses block`
+   - `[on] post player use block`
+   - `[on] after player uses block`
+- **Since**: 1.0.0
+- **Cancellable**: true
+- **ContextValues**:
+   - `context-blocktype` returns a single [blockType](https://github.com/SkriptDev/HySkript/wiki/types#blocktype)
+   - `context-blocktype` returns a single [blockType](https://github.com/SkriptDev/HySkript/wiki/types#blocktype)
+   - `context-block` returns a single [block](https://github.com/SkriptDev/HySkript/wiki/types#block)
+   - `context-block` returns a single [block](https://github.com/SkriptDev/HySkript/wiki/types#block)
+   - `context-interaction-type` returns a single [interactiontype](https://github.com/SkriptDev/HySkript/wiki/types#interaction-type)
+   - `context-interaction-type` returns a single [interactiontype](https://github.com/SkriptDev/HySkript/wiki/types#interaction-type)
+   - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
+   - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
 ## Server Boot
 - **Description**:
   Called when the server is starting up.  

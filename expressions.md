@@ -1,6 +1,17 @@
 
 
 
+## Active Slot
+- **Description**:
+  Get/set the active slot of a living entity.  
+  **Note**: This seems extremely borked on the server, so please use with caution.  
+- **Patterns**:
+   - `active hot[ ]bar slot of %livingEntities%`
+   - `active (utility|off[ ]hand) slot of %livingEntities%`
+   - `active tool slot of %livingEntities%`
+- **Since**: 1.0.0
+- **Return Type**: [numbers](https://github.com/SkriptDev/HySkript/wiki/types#number)
+
 ## All Players
 - **Description**:
   Returns all players in the server or in a specific world.  
@@ -67,7 +78,12 @@ if blocktype at vector3i(1,1,1) = rock_stone_brick:
 ## Block Type of Block
 - **Description**:
   Get/set the BlockType of a block.  
-- **Pattern**: `block[ ]type of %blocks%`
+  **Settings**:  
+  I don't really know what this does yet, but from testing:  
+  - `0` = Without block update, with particles).  
+  - `4` = Without block update, without particles (default)  
+  - `256` = With block update, with particles.  
+- **Pattern**: `block[ ]type of %blocks% [with settings %number%]`
 - **Examples**:  
 ```applescript
 on player block break:
@@ -79,6 +95,19 @@ set blocktype of {_block} to empty # This is how Hytale refers to air
 ```
 - **Since**: 1.0.0
 - **Return Type**: [blockTypes](https://github.com/SkriptDev/HySkript/wiki/types#blocktype)
+
+## Cast
+- **Description**:
+  Casts an object to a specific type.  
+- **Pattern**: `<.+> as %*type%`
+- **Examples**:  
+```applescript
+set {_i} to ingredient_poop as Item
+set {_bt} to ingredient_poop as BlockType
+set {_f} to 1 as Float
+```
+- **Since**: 1.0.0
+- **Return Type**: [object](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
 ## Chat Message
 - **Description**:
@@ -111,6 +140,17 @@ send "Hello Mr Console!" to console
 ```
 - **Since**: 1.0.0
 - **Return Type**: [commandSenders](https://github.com/SkriptDev/HySkript/wiki/types#command-sender)
+
+## Distance Between Locations
+- **Description**:
+  Returns the distance between two locations.  
+- **Pattern**: `distance between %location% and %location%`
+- **Examples**:  
+```applescript
+set {_distance} to distance between player's location and location of target block
+```
+- **Since**: 1.0.0
+- **Return Type**: [number](https://github.com/SkriptDev/HySkript/wiki/types#number)
 
 ## Entity Health
 - **Description**:
@@ -145,6 +185,25 @@ reset immunity stat of all players
 - **Since**: 1.0.0
 - **Return Type**: [number](https://github.com/SkriptDev/HySkript/wiki/types#number)
 
+## Held Item
+- **Description**:
+  Get/set the item in the hotbar, utility or tool slot of a living entity.  
+  **Slots**:  
+  - **Hotbar**: The item in your main hand.  
+  - **Utility**: The off-hand slot, used for secondary items like shields or tools.When setting, if you don't actively have your utility slot in use, the first slot will be set and used.  
+  - **Tool**: Not really sure what this is.  
+- **Patterns**:
+   - `(held|hot[ ]bar) item of %livingEntities%`
+   - `(utility|off[ ]hand) item of %livingEntities%`
+   - `tool [item] of %livingEntities%`
+- **Examples**:  
+```applescript
+set held item of player to itemstack of ingredient_poop
+set utility item of player to itemstack of furniture_crude_torch
+```
+- **Since**: 1.0.0
+- **Return Type**: [itemStack](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
+
 ## Inventory
 - **Description**:
   Returns the inventory of a living entity.  
@@ -172,6 +231,18 @@ set itemstack in slot 1 of hotbar item container of inventory of player to items
 ```
 - **Since**: 1.0.0
 - **Return Type**: [itemStack](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
+
+## Inventory Slots
+- **Description**:
+  Returns all slots in an Inventory or ItemContainer as numbers.  
+- **Pattern**: `slots (of|in) %inventory/itemContainer%`
+- **Examples**:  
+```applescript
+loop slots of inventory of player:
+loop slots of hotbar item container of inventory of player:
+```
+- **Since**: 1.0.0
+- **Return Type**: [numbers](https://github.com/SkriptDev/HySkript/wiki/types#number)
 
 ## Item Container of Inventory
 - **Description**:
@@ -201,13 +272,15 @@ add itemstack of 3 of Food_Fish_Grilled to inventory of player
 
 ## Item Type
 - **Description**:
-  Returns the item type of an itemstack.  
+  Returns the item type of an ItemStack, BlockType or Block.  
+  If the Block/BlockType doesn't have an associated item, it returns null.  
 - **Patterns**:
-   - `%itemStack%'[s] item[[ ]type]`
-   - `[the] item[[ ]type] of %itemStack%`
+   - `%itemStack/blockType/block%'[s] item[[ ]type]`
+   - `[the] item[[ ]type] of %itemStack/blockType/block%`
 - **Examples**:  
 ```applescript
 set {_item} to itemtype of {_item}
+set {_item} to itemtype of block at player's location
 ```
 - **Since**: 1.0.0
 - **Return Type**: [items](https://github.com/SkriptDev/HySkript/wiki/types#item)
@@ -227,6 +300,7 @@ loop itemstacks in inventory of player:
 ## Location Direction
 - **Description**:
   Returns a location at the specified direction and location with an optional offset.  
+  The parser is broken, and even thought 'of' is optional, you have to put it.  
 - **Patterns**:
    - `location %direction% [of] %location%`
    - `location %number% [block[s]] %direction% [of] %location%`
@@ -243,8 +317,8 @@ set {_loc} to location 3 blocks below location of player
 - **Description**:
   Returns the location of a block or entity.  
 - **Patterns**:
-   - `location[s] of %blocks/entities%`
-   - `%entities/blocks%'[s] location[s]`
+   - `%blocks/entities%'[s] location`
+   - `[the] location of %blocks/entities%`
 - **Examples**:  
 ```applescript
 set {_loc} to location of context-player
@@ -258,10 +332,10 @@ set {_loc} to location of context-player
   The translated option will use a translation key from the game's lang file instead of a raw string.  
   The formatted option will parse the string as a TinyMessage string.  
 - **Patterns**:
-   - `[new] [raw] message from %string%`
-   - `[new] translated message from %string%`
-   - `[new] message translation from %string%`
-   - `[new] formatted message from %string%`
+   - `[new] [raw] message [from] %string%`
+   - `[new] translated message [from] %string%`
+   - `[new] message translation [from] %string%`
+   - `[new] formatted [message] [from] %string%`
 - **Examples**:  
 ```applescript
 on player ready:

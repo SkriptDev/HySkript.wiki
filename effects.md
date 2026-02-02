@@ -1,30 +1,54 @@
-## Ban Player
+## EffBreakBlock
 - **Description**:
-  Ban/unban the specified players with an optional reason, duration and by whom.  
-  If the sender is not specified, the ban will be issued by the console.  
-  If the duration is not specified, the ban will be permanent.  
-- **Patterns**:
-   - `ban %players/playerRefs/uuids%`
-   - `ban %players/playerRefs/uuids% by %commandSender%`
-   - `ban %players/playerRefs/uuids% for %duration%`
-   - `ban %players/playerRefs/uuids% for %duration% by %commandSender%`
-   - `ban %players/playerRefs/uuids% (for reason|due to|because) %string%`
-   - `ban %players/playerRefs/uuids% (for reason|due to|because) %string% by %commandSender%`
-   - `ban %players/playerRefs/uuids% for %duration% (for reason|due to|because) %string%`
-   - `ban %players/playerRefs/uuids% for %duration% (for reason|due to|because) %string% by %commandSender%`
-   - `unban %players/playerRefs/uuids%`
+  Breaks the specified blocks.  
+  **Settings**:  
+  I don't really know what this does yet, but from testing:  
+  - `-1` = Breaks the block without particles and performs update of block above (ie: break if it can't be supported).  
+  - `0-3` = Breaks the block with particles.  
+  - `4+` = Breaks the block without particles.  
+  - `256` = Breaks the block with particles and performs update of block above (default).  
+  - Any other number doesn't do anything different than the few stated above.  
+- **Pattern**: `break %blocks% [with settings %number%]`
 - **Examples**:  
 ```applescript
-ban player
-ban {_player} by player
-ban player for 10 minutes
-ban {_player} for 1 week by {_player}
-ban player due to "You cheated!"
-ban {_someUUID} due to "You cheated!" by player
-ban {_p} for 1 hour due to "You cheated!"
-ban {_p} for 10 minutes due to "Be nicer in chat" by player
-unban player
-unban {_uuid}
+break target block of player with settings 0
+```
+- **Since**: 1.0.0
+## Drop Item
+- **Description**:
+  Drops the specified items.  
+- **Patterns**:
+   - `drop %items/itemStacks% at %location%`
+   - `drop %items/itemStacks% at %location% with pickup delay %duration%`
+   - `drop %items/itemStacks% at %location% with velocity %vector3f%`
+   - `drop %items/itemStacks% at %location% with velocity %vector3f% [and] [with] pickup delay %duration%`
+- **Examples**:  
+```applescript
+drop ingredient_poop at location of player
+drop {_itemstack} at location of player with pickup delay 10 seconds
+drop {_i} at location of player with velocity vector3f(0,1,0) and with pickup delay 5 seconds
+```
+- **Since**: 1.0.0
+## Kill Entity
+- **Description**:
+  Kills the specified entities with an optional damage cause.  
+- **Patterns**:
+   - `kill %entities%`
+   - `kill %entities% with damage cause %damageCause%`
+- **Examples**:  
+```applescript
+kill all players
+kill all players with damage cause slashing
+```
+- **Since**: 1.0.0
+## Teleport
+- **Description**:
+  Teleport entities to a location.  
+- **Pattern**: `teleport %entities% to %location%`
+- **Examples**:  
+```applescript
+teleport all players to {_location}
+teleport player to bed location of player
 ```
 - **Since**: 1.0.0
 ## Broadcast
@@ -55,19 +79,42 @@ on chat:
    - `(wait|halt) [for] %duration%`
    - `(wait|halt) (until|while) %=boolean% [for %*duration%]`
 - **Since**: 1.0.0
-## Drop Item
+## Send Message
 - **Description**:
-  Drops the specified items.  
-- **Patterns**:
-   - `drop %items/itemStacks% at %location%`
-   - `drop %items/itemStacks% at %location% with pickup delay %duration%`
-   - `drop %items/itemStacks% at %location% with velocity %vector3f%`
-   - `drop %items/itemStacks% at %location% with velocity %vector3f% [and] [with] pickup delay %duration%`
+  Sends a message to a command sender such as a player or the console.  
+- **Pattern**: `send [message[s]] %objects% [to %-messageReceivers%]`
 - **Examples**:  
 ```applescript
-drop ingredient_poop at location of player
-drop {_itemstack} at location of player with pickup delay 10 seconds
-drop {_i} at location of player with velocity vector3f(0,1,0) and with pickup delay 5 seconds
+send "Welcome to the server" to player
+```
+- **Since**: 1.0.0
+## Ban Player
+- **Description**:
+  Ban/unban the specified players with an optional reason, duration and by whom.  
+  If the sender is not specified, the ban will be issued by the console.  
+  If the duration is not specified, the ban will be permanent.  
+- **Patterns**:
+   - `ban %players/playerRefs/uuids%`
+   - `ban %players/playerRefs/uuids% by %commandSender%`
+   - `ban %players/playerRefs/uuids% for %duration%`
+   - `ban %players/playerRefs/uuids% for %duration% by %commandSender%`
+   - `ban %players/playerRefs/uuids% (for reason|due to|because) %string%`
+   - `ban %players/playerRefs/uuids% (for reason|due to|because) %string% by %commandSender%`
+   - `ban %players/playerRefs/uuids% for %duration% (for reason|due to|because) %string%`
+   - `ban %players/playerRefs/uuids% for %duration% (for reason|due to|because) %string% by %commandSender%`
+   - `unban %players/playerRefs/uuids%`
+- **Examples**:  
+```applescript
+ban player
+ban {_player} by player
+ban player for 10 minutes
+ban {_player} for 1 week by {_player}
+ban player due to "You cheated!"
+ban {_someUUID} due to "You cheated!" by player
+ban {_p} for 1 hour due to "You cheated!"
+ban {_p} for 10 minutes due to "Be nicer in chat" by player
+unban player
+unban {_uuid}
 ```
 - **Since**: 1.0.0
 ## Kick Player
@@ -81,37 +128,6 @@ drop {_i} at location of player with velocity vector3f(0,1,0) and with pickup de
 kick all players due to "Cheating!"
 kick player due to "Bad chat message!"
 kick all players
-```
-- **Since**: 1.0.0
-## Kill Entity
-- **Description**:
-  Kills the specified entities with an optional damage cause.  
-- **Patterns**:
-   - `kill %entities%`
-   - `kill %entities% with damage cause %damageCause%`
-- **Examples**:  
-```applescript
-kill all players
-kill all players with damage cause slashing
-```
-- **Since**: 1.0.0
-## Send Message
-- **Description**:
-  Sends a message to a command sender such as a player or the console.  
-- **Pattern**: `send [message[s]] %strings/messages% [to %-messageReceivers%]`
-- **Examples**:  
-```applescript
-send "Welcome to the server" to player
-```
-- **Since**: 1.0.0
-## Teleport
-- **Description**:
-  Teleport entities to a location.  
-- **Pattern**: `teleport %entities% to %location%`
-- **Examples**:  
-```applescript
-teleport all players to {_location}
-teleport player to bed location of player
 ```
 - **Since**: 1.0.0
 ## EffAsync
