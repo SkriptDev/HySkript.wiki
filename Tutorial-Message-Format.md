@@ -1,5 +1,7 @@
 Using the message expression, you can create fancy colourful messages.  
 
+HySkript uses [**TinyMessage**](https://github.com/Zoltus/TinyMessage) to format messages similarly to MiniMessage on PaperMC.
+
 ### Supported Tags
 
 | Tag | Aliases               | Example | Description |
@@ -15,3 +17,14 @@ Using the message expression, you can create fancy colourful messages.
 
 ### Named Colors
 `black`, `dark_blue`, `dark_green`, `dark_aqua`, `dark_red`, `dark_purple`, `gold`, `gray`, `dark_gray`, `blue`, `green`, `aqua`, `red`, `light_purple`, `yellow`, `white`
+
+## Examples:
+### Chat Format:
+```vb
+on player chat:
+	set {_message} to formatted message from "[<aqua>MyServer<reset>] <red>%name of context-playerref%<reset>: %context-message%"
+	set context-message-format to {_message}
+```
+<img width="356" height="73" alt="Screenshot 2026-02-03 at 2 01 43 PM" src="https://github.com/user-attachments/assets/ac4f80a3-53db-404c-bca9-ffe74b76c0cb" />
+
+
