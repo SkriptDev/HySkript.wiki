@@ -18,18 +18,6 @@ on entity damage:
    - `context-damage-amount` returns a single [float](https://github.com/SkriptDev/HySkript/wiki/types#float)
    - `context-damage-source` returns a single [damageSource](https://github.com/SkriptDev/HySkript/wiki/types#damage-source)
    - `context-damage-cause` returns a single [damageCause](https://github.com/SkriptDev/HySkript/wiki/types#damage-cause)
-## Entity Remove
-- **Description**:
-  Called when an entity is removed from the world.  
-- **Patterns**:
-   - `[on] entity remove`
-   - `[on] entity removed`
-   - `[on] entity removal`
-- **Since**: 1.0.0
-- **Cancellable**: false
-- **ContextValues**:
-   - `context-entity` returns a single [entity](https://github.com/SkriptDev/HySkript/wiki/types#entity)
-   - `context-world` returns a single [world](https://github.com/SkriptDev/HySkript/wiki/types#world)
 ## Entity Death
 - **Description**:
   Called when an entity dies.  
@@ -59,6 +47,32 @@ on death of player:
    - `context-death-info` returns a single [damage](https://github.com/SkriptDev/HySkript/wiki/types#damage)
    - `context-lost-items` returns multiple [items](https://github.com/SkriptDev/HySkript/wiki/types#item)
    - `context-lost-itemstacks` returns multiple [itemStacks](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
+## Entity Interactively Pickup Item
+- **Description**:
+  Called when picking up an item after interacting, such as clicking `F` on a block.  
+- **Patterns**:
+   - `[on] entity interactively pickup item`
+   - `[on] entity interactively picked up item`
+   - `[on] player interactively pickup item`
+   - `[on] player interactively picked up item`
+- **Since**: 1.0.0
+- **Cancellable**: true
+- **ContextValues**:
+   - `context-entity` returns a single [entity](https://github.com/SkriptDev/HySkript/wiki/types#entity)
+   - `context-item-stack` returns a single [itemStack](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
+   - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
+## Entity Remove
+- **Description**:
+  Called when an entity is removed from the world.  
+- **Patterns**:
+   - `[on] entity remove`
+   - `[on] entity removed`
+   - `[on] entity removal`
+- **Since**: 1.0.0
+- **Cancellable**: false
+- **ContextValues**:
+   - `context-entity` returns a single [entity](https://github.com/SkriptDev/HySkript/wiki/types#entity)
+   - `context-world` returns a single [world](https://github.com/SkriptDev/HySkript/wiki/types#world)
 ## Living Entity Inventory Change
 - **Description**:
   Called when a living entity's inventory changes.  
@@ -103,11 +117,16 @@ on player break block:
    - `context-world` returns a single [world](https://github.com/SkriptDev/HySkript/wiki/types#world)
    - `context-blocktype` returns a single [blockType](https://github.com/SkriptDev/HySkript/wiki/types#blocktype)
    - `context-item-in-hand` returns a single [item](https://github.com/SkriptDev/HySkript/wiki/types#item)
+   - `context-world` returns a single [world](https://github.com/SkriptDev/HySkript/wiki/types#world)
+   - `context-blocktype` returns a single [blockType](https://github.com/SkriptDev/HySkript/wiki/types#blocktype)
+   - `context-item-in-hand` returns a single [item](https://github.com/SkriptDev/HySkript/wiki/types#item)
    - `context-itemstack-in-hand` returns a single [itemStack](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
    - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
 ## Player Chat
 - **Description**:
   Event triggered when a player sends a message in chat.  
+  The message can be changed by setting `context-message`.  
+  The message format can be changed by setting `context-message-format` (to a Message) or `context-format` (to a String).  
 - **Pattern**: `[on] [player] chat`
 - **Examples**:  
 ```applescript
@@ -115,11 +134,17 @@ on player chat:
 	if name of context-sender = "bob":
 		cancel event
 		send "You said: %message% and we cancelled that!!!" to context-sender
+
+on player chat:
+	set {_message} to formatted message from "[<blue>MyServer<reset>] <red>%name of context-playerref%<reset>: %context-message%"
+	set context-message-format to {_message}
 ```
 - **Since**: 1.0.0
 - **Cancellable**: true
 - **ContextValues**:
    - `context-message` returns a single [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
+   - `context-message-format` returns a single [message](https://github.com/SkriptDev/HySkript/wiki/types#message)
+   - `context-format` returns a single [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
    - `context-sender` returns a single [playerRef](https://github.com/SkriptDev/HySkript/wiki/types#player-ref)
    - `context-playerref` returns a single [playerRef](https://github.com/SkriptDev/HySkript/wiki/types#player-ref)
 ## Block Damage
@@ -215,6 +240,29 @@ on player chat:
    - `context-item` returns a single [item](https://github.com/SkriptDev/HySkript/wiki/types#item)
    - `context-target-entity` returns a single [entity](https://github.com/SkriptDev/HySkript/wiki/types#entity)
    - `context-target-block` returns a single [vector3i](https://github.com/SkriptDev/HySkript/wiki/types#vector3i)
+   - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
+## Player Place Block
+- **Description**:
+  Called when a player places a block.  
+- **Patterns**:
+   - `[on] player place block`
+   - `[on] player places block`
+   - `[on] player placed block`
+- **Examples**:  
+```applescript
+on player place block:
+	set {_past} to past context-blocktype
+	set {_future} to context-blocktype
+	broadcast "%context-player% placed %{_future}% over %{_past}%"
+```
+- **Since**: 1.0.0
+- **Cancellable**: true
+- **ContextValues**:
+   - `context-item-in-hand` returns a single [item](https://github.com/SkriptDev/HySkript/wiki/types#item)
+   - `context-itemstack-in-hand` returns a single [itemStack](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
+   - `context-blocktype` returns a single [blockType](https://github.com/SkriptDev/HySkript/wiki/types#blocktype)
+   - `context-blocktype` returns a single [blockType](https://github.com/SkriptDev/HySkript/wiki/types#blocktype)
+   - `context-block` returns a single [block](https://github.com/SkriptDev/HySkript/wiki/types#block)
    - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
 ## Player Setup Connect
 - **Description**:

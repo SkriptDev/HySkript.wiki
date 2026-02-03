@@ -28,6 +28,21 @@ execute in world of player:
 	kill player
 ```
 - **Since**: 1.0.0
+## Play Sound
+> [!WARNING]
+> **This is an experimental feature!**  
+> This seems a bit messy/buggy and may change in the future.
+- **Description**:
+  Play a sound at a location or to players.  
+  **Entries**:  
+   - `to-players` = The players/playerRefs to send the sound to (must use either this or `location`).  
+   - `location` = The location to play the sound at (must use either this or `to-players`).  
+   - `volume` = The volume of the sound ([optional] default: 1.0).  
+   - `pitch` = The pitch of the sound ([optional] default: 1.0).  
+   - `3d` = Whether the sound should be 3D ([optional, `location` is required for this] default: false).  
+   - `sound-category` = The category of the sound ([optional] default: ambient).  
+- **Pattern**: `play sound %soundevent%`
+- **Since**: 1.0.0
 ## Spawn NPC
 - **Description**:
   Spawn an npc at a location.  
@@ -43,10 +58,24 @@ player command /sheep:
 - **Since**: 1.0.0
 ## SecAsync
 - **Pattern**: `async[hronous[ly]]`
-## SecCase
+## Case
+- **Description**:
+  This section will only be executed if the expression matches the given expression.  
 - **Patterns**:
    - `(case|when) %*objects%`
    - `([by] default|otherwise)`
+- **Examples**:  
+```applescript
+on entity damage:
+	switch npc type of context-victim:
+		case sheep:
+			send "Sheep was damage" to all players
+		case cow:
+			send "Cow was damaged" to all players
+		default:
+			send "Something else was damaged" to all players
+```
+- **Since**: 1.0.0
 ## Condition
 - **Description**:
   Executes code within its section if a condition is verified to be true.  

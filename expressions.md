@@ -70,7 +70,7 @@ set fluid level of block at player's location to 8
 loop blocks within {_loc1} and {_loc2}:
 	set blocktype of loop-value to rock_stone
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Return Type**: [blocks](https://github.com/SkriptDev/HySkript/wiki/types#block)
 
 ## Block Sphere
@@ -83,7 +83,7 @@ set {_blocks::*} to blocks in radius 5 of player's location
 loop blocks in radius 5 of player's location:
 	set blocktype of loop-block to empty
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Return Type**: [blocks](https://github.com/SkriptDev/HySkript/wiki/types#block)
 
 ## Block Type at Location
@@ -150,6 +150,18 @@ on chat:
 - **Since**: 1.0.0
 - **Return Type**: [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
+## Chunk At Location
+- **Description**:
+  Get the chunk at a location.  
+- **Pattern**: `chunk[s] at %locations%`
+- **Examples**:  
+```applescript
+set {_chunk} to chunk at player's location
+regenerate chunk at player's location
+```
+- **Since**: 1.0.0
+- **Return Type**: [chunk](https://github.com/SkriptDev/HySkript/wiki/types#chunk)
+
 ## Class Info
 - **Description**:
   Returns the name of the class/type of the given object.  
@@ -211,6 +223,18 @@ reset immunity stat of all players
 ```
 - **Since**: 1.0.0
 - **Return Type**: [number](https://github.com/SkriptDev/HySkript/wiki/types#number)
+
+## Entity Velocity
+- **Description**:
+  Get/set/add to the velocity of an entity.  
+- **Pattern**: `velocit(y|ies) of %entities%`
+- **Examples**:  
+```applescript
+set velocity of player to vector3d(1, 2, 3)
+add vector3d(1, 2, 3) to velocity of target entity of player
+```
+- **Since**: 1.0.0
+- **Return Type**: [vector3ds](https://github.com/SkriptDev/HySkript/wiki/types#vector3d)
 
 ## Held Item
 - **Description**:

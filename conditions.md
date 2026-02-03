@@ -46,7 +46,7 @@ if player is crouching:
 if chance of 10%:
 	kill all players
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
 ## Compare
 - **Description**:

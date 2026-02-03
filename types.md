@@ -272,6 +272,15 @@ coming soon
   Represents the Hytale server.  
 - **Since**: 1.0.0
 - **Can Be Serialized**: false
+## Sound Category
+- **Description**:
+  Represents a sound category.  
+- **Usage**:  
+`
+Ambient, Music, SFX, UI
+`
+- **Since**: 1.0.0
+- **Can Be Serialized**: false
 ## Sound Event
 - **Description**:
   Represents the types of sounds in the game.  
@@ -320,6 +329,11 @@ set {_uuid} to uuid of {_player}
 ## World
 - **Description**:
   Represents a world in the game.  
+- **Since**: 1.0.0
+- **Can Be Serialized**: false
+## Zone
+- **Description**:
+  Represents a zone in the game.  
 - **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Boolean

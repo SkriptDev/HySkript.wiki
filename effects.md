@@ -41,6 +41,17 @@ kill all players
 kill all players with damage cause slashing
 ```
 - **Since**: 1.0.0
+## Spawn NPC
+- **Description**:
+  Spawn an npc at a location.  
+- **Pattern**: `spawn [(a|an)] %npcrole% at %location%`
+- **Examples**:  
+```applescript
+player command /sheep:
+	trigger:
+		spawn a sheep at location of player
+```
+- **Since**: 1.0.0
 ## Teleport
 - **Description**:
   Teleport entities to a location.  
@@ -128,6 +139,15 @@ unban {_uuid}
 kick all players due to "Cheating!"
 kick player due to "Bad chat message!"
 kick all players
+```
+- **Since**: 1.0.0
+## Chunk Regenerate
+- **Description**:
+  Regenerates the specified chunks.  
+- **Pattern**: `regenerate %chunks%`
+- **Examples**:  
+```applescript
+regenerate chunk at player's location
 ```
 - **Since**: 1.0.0
 ## EffAsync
