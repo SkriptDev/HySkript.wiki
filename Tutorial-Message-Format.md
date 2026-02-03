@@ -28,3 +28,12 @@ on player chat:
 <img width="356" height="73" alt="Screenshot 2026-02-03 at 2 01 43 PM" src="https://github.com/user-attachments/assets/ac4f80a3-53db-404c-bca9-ffe74b76c0cb" />
 
 
+### Join Message:
+```vb
+on player ready:
+	send formatted "[<gradient:#CB07F2:#07F2F2>Cool Server<reset>] <yellow>Welcome to the server <green>%name of context-player%"
+```
+<img width="356" height="91" alt="Screenshot 2026-02-03 at 2 06 48 PM" src="https://github.com/user-attachments/assets/132954c5-7c64-4b52-ae92-04bbd7c618ab" />
+
+
+
