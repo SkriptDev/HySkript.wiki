@@ -1,12 +1,19 @@
 Using the message expression, you can create fancy colourful messages.  
 
-## Translated Message:
-(todo)
+# Translated Message:
+You can use message translations from the Hytale lang files.  
+This would also support modded lang files.
 
-## Formatted Message:
+## Syntax:
+`[new] translated message [from] %string%`
+
+## Example:
+`set {_m} to translated message from ""`
+
+# Formatted Message:
 HySkript uses [**TinyMessage**](https://github.com/Zoltus/TinyMessage) to format messages similarly to MiniMessage on PaperMC.
 
-### Syntax:
+## Syntax:
 `[new] formatted [message] [from] %string%`
 
 ### Supported Tags
@@ -22,7 +29,7 @@ HySkript uses [**TinyMessage**](https://github.com/Zoltus/TinyMessage) to format
 | `<link:URL>` | `<url:link>`          | `<link:https://google.com>click</link>` | Creates clickable link |
 | `<reset>` | `<r>`                 | `<b>bold<reset>normal` | Resets all formatting |
 
-### Named Colors
+## Named Colors
 `black`, `dark_blue`, `dark_green`, `dark_aqua`, `dark_red`, `dark_purple`, `gold`, `gray`, `dark_gray`, `blue`, `green`, `aqua`, `red`, `light_purple`, `yellow`, `white`
 
 ## Examples:
