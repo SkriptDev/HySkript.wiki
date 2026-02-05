@@ -1,5 +1,7 @@
 Using the message expression, you can create fancy colourful messages.  
 
+
+## Formatted Message:
 HySkript uses [**TinyMessage**](https://github.com/Zoltus/TinyMessage) to format messages similarly to MiniMessage on PaperMC.
 
 ### Supported Tags
