@@ -8,7 +8,7 @@ This would also support modded lang files.
 `[new] translated message [from] %string%`
 
 ## Example:
-`set {_m} to translated message from ""`
+`set {_m} to translated message from "server.chat.playerMessage"`
 
 # Formatted Message:
 HySkript uses [**TinyMessage**](https://github.com/Zoltus/TinyMessage) to format messages similarly to MiniMessage on PaperMC.
