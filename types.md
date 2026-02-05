@@ -1,7 +1,7 @@
 ## Active Entity Effect
 - **Description**:
   Represents an active EntityEffect applied to an entity.  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Argument Type
 - **Description**:
@@ -147,7 +147,7 @@ empty, fire, lava, lava_source, poison, poison_source, slime, slime_red, slime_r
 `
 Adventure, Creative
 `
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Interaction
 - **Description**:
@@ -273,12 +273,12 @@ coming soon
 ## Relative Block Position
 - **Description**:
   Represents a block position relative to another block position.  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Relative Position
 - **Description**:
   Represents a position relative to another position.  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Resource Type
 - **Description**:
@@ -325,7 +325,7 @@ set {_uuid} to uuid of {_player}
 - **Description**:
   Represents a vector in 2D space using floats.  
   Often used for mouse position on screen.  
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Vector3d
 - **Description**:

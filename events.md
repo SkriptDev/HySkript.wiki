@@ -127,7 +127,7 @@ on player break block:
 - **Description**:
   Called when a player's game-mode is changed.  
 - **Pattern**: `[on] [player(s| )] game[(-| )]mode change[s]`
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Cancellable**: true
 - **ContextValues**:
    - `context-game[(-| )]mode` returns a single [gamemode](https://github.com/SkriptDev/HySkript/wiki/types#gamemode)
@@ -224,6 +224,8 @@ on player chat:
 - **Cancellable**: false
 - **ContextValues**:
    - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
+   - `context-playerref` returns a single [playerRef](https://github.com/SkriptDev/HySkript/wiki/types#player-ref)
+   - `context-player-ref` returns a single [playerRef](https://github.com/SkriptDev/HySkript/wiki/types#player-ref)
 ## Player Mouse Button
 - **Description**:
   Called when a player clicks on their mouse.  

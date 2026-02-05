@@ -12,7 +12,7 @@
 ```applescript
 if remaining effect duration of {_effect} is less than 10 seconds:
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Return Type**: [durations](https://github.com/SkriptDev/HySkript/wiki/types#duration)
 
 ## Active Entity Effect - Entity Effect
@@ -21,7 +21,7 @@ if remaining effect duration of {_effect} is less than 10 seconds:
 - **Patterns**:
    - `%activeEntityEffects%'[s] entity effect`
    - `[the] entity effect of %activeEntityEffects%`
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Return Type**: [entityEffects](https://github.com/SkriptDev/HySkript/wiki/types#entity-effect)
 
 ## Active Entity Effects
@@ -35,7 +35,7 @@ set {_a::*} to active entity effects of player
 remove freeze from active entity effects of player
 clear active entity effects of all players
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Return Type**: [activeEntityEffects](https://github.com/SkriptDev/HySkript/wiki/types#active-entity-effect)
 
 ## Active Slot
@@ -247,7 +247,7 @@ loop entities of type cow in radius 5 around {_loc}:
 loop entities within {_loc1} and {_loc2}:
 loop entities of type sheep within {_loc1} and {_loc2}
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Return Type**: [entities](https://github.com/SkriptDev/HySkript/wiki/types#entity)
 
 ## Entity Health
@@ -305,7 +305,7 @@ add vector3d(1, 2, 3) to velocity of target entity of player
 ```applescript
 set {_gm} to game-mode of context-player
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Return Type**: [gamemodes](https://github.com/SkriptDev/HySkript/wiki/types#gamemode)
 
 ## Held Item
@@ -584,7 +584,7 @@ set {_groups::*} to permission groups of player
 add "some.group" to permission groups of player
 remove "some.group" from permission groups of player
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Return Type**: [strings](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
 ## Player Permissions
@@ -600,7 +600,7 @@ remove "some.perm" from permissions of player
 add "some.perm" to permissions of player
 add "some.perm" to permssions of group "some.group"
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Return Type**: [strings](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
 ## Player Respawn Locations
@@ -631,7 +631,7 @@ player command /LeTP <relative:relative_position:"Location to TP to">:
 		teleport player to {_loc}
 # Typing '/letp ~ ~10 ~' would teleport you 10 blocks above your location
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 - **Return Type**: [location](https://github.com/SkriptDev/HySkript/wiki/types#location)
 
 ## Target Block of Player

@@ -42,7 +42,7 @@ drop {_i} at location of player with velocity vector3f(0,1,0) and with pickup de
 apply freeze to player for 1 minute
 apply infinite entity effect freeze to all players
 ```
-- **Since**: INSERT VERSION
+- **Since**: 1.0.0
 ## Kill Entity
 - **Description**:
   Kills the specified entities with an optional damage cause.  
