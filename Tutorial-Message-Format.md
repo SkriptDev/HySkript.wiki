@@ -1,8 +1,13 @@
 Using the message expression, you can create fancy colourful messages.  
 
+## Translated Message:
+(todo)
 
 ## Formatted Message:
 HySkript uses [**TinyMessage**](https://github.com/Zoltus/TinyMessage) to format messages similarly to MiniMessage on PaperMC.
+
+### Syntax:
+`[new] formatted [message] [from] %string%`
 
 ### Supported Tags
 
