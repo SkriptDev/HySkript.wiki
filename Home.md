@@ -18,4 +18,5 @@ Welcome to the HySkript wiki!
 ## Tutorials:
 - [Commands](https://github.com/SkriptDev/HySkript/wiki/Tutorial-Commands)
 - [Functions](https://github.com/SkriptDev/HySkript/wiki/Tutorial-Functions)
+- [Message Format](https://github.com/SkriptDev/HySkript/wiki/Tutorial-Message-Format)
 - [Variables](https://github.com/SkriptDev/HySkript/wiki/Tutorial-Variables)
