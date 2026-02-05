@@ -89,6 +89,7 @@ goblin_lobber_patrol
 goblin_miner
 goblin_miner_patrol
 goblin_ogre
+goblin_ogre_tutorial
 goblin_scavenger
 goblin_scavenger_battleaxe
 goblin_scavenger_sword
@@ -367,6 +368,7 @@ template_goblin_duke_phase_3
 template_goblin_lobber
 template_goblin_miner
 template_goblin_ogre
+template_goblin_ogre_tutorial
 template_goblin_scavenger
 template_goblin_scrapper
 template_goblin_thief
@@ -575,6 +577,7 @@ test_maintain_distance_melee
 test_manual_beacon
 test_model_change
 test_movement_state_sheep
+test_multiple_interactions
 test_notify_action
 test_npcgroup_sensor
 test_offhand_swap

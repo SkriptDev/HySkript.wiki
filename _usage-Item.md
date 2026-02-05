@@ -374,6 +374,8 @@ fish_trilobite_black_item
 fish_trilobite_item
 fish_trout_rainbow_item
 fish_whale_humpback_item
+flamethrower_goblin
+fluid_fire
 fluid_lava
 fluid_poison
 fluid_slime
@@ -1806,6 +1808,7 @@ rock_ledge_cobble_pillar_base
 rock_ledge_cobble_pillar_middle
 rock_ledge_cobble_stairs
 rock_ledge_cobble_wall
+rock_lime
 rock_lime_brick
 rock_lime_brick_beam
 rock_lime_brick_decorative
@@ -1824,6 +1827,8 @@ rock_lime_cobble_pillar_base
 rock_lime_cobble_pillar_middle
 rock_lime_cobble_stairs
 rock_lime_cobble_wall
+rock_lime_stalactite_large
+rock_lime_stalactite_small
 rock_magma_cooled
 rock_magma_cooled_half
 rock_marble
@@ -2144,6 +2149,8 @@ rubble_calcite
 rubble_calcite_medium
 rubble_ice
 rubble_ice_medium
+rubble_lime
+rubble_lime_medium
 rubble_marble
 rubble_marble_medium
 rubble_quartzite
@@ -2232,6 +2239,7 @@ soil_grass_sunny
 soil_grass_wet
 soil_gravel
 soil_gravel_half
+soil_gravel_lime
 soil_gravel_mossy
 soil_gravel_mossy_half
 soil_gravel_sand

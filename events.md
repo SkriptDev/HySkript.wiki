@@ -84,6 +84,7 @@ on death of player:
 - **Cancellable**: false
 - **ContextValues**:
    - `context-entity` returns a single [entity](https://github.com/SkriptDev/HySkript/wiki/types#entity)
+   - `context-item-container` returns a single [itemContainer](https://github.com/SkriptDev/HySkript/wiki/types#item-container)
 ## Player Add To World
 - **Description**:
   Called when a player joins a world.  
@@ -121,6 +122,16 @@ on player break block:
    - `context-blocktype` returns a single [blockType](https://github.com/SkriptDev/HySkript/wiki/types#blocktype)
    - `context-item-in-hand` returns a single [item](https://github.com/SkriptDev/HySkript/wiki/types#item)
    - `context-itemstack-in-hand` returns a single [itemStack](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
+   - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
+## Player Change GameMode
+- **Description**:
+  Called when a player's game-mode is changed.  
+- **Pattern**: `[on] [player(s| )] game[(-| )]mode change[s]`
+- **Since**: INSERT VERSION
+- **Cancellable**: true
+- **ContextValues**:
+   - `context-game[(-| )]mode` returns a single [gamemode](https://github.com/SkriptDev/HySkript/wiki/types#gamemode)
+   - `context-game[(-| )]mode` returns a single [gamemode](https://github.com/SkriptDev/HySkript/wiki/types#gamemode)
    - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
 ## Player Chat
 - **Description**:

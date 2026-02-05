@@ -295,6 +295,19 @@ add vector3d(1, 2, 3) to velocity of target entity of player
 - **Since**: 1.0.0
 - **Return Type**: [vector3ds](https://github.com/SkriptDev/HySkript/wiki/types#vector3d)
 
+## GameMode of a player
+- **Description**:
+  Returns the game mode of a player.  
+- **Patterns**:
+   - `%players%'[s] game[(-| )]mode`
+   - `[the] game[(-| )]mode of %players%`
+- **Examples**:  
+```applescript
+set {_gm} to game-mode of context-player
+```
+- **Since**: INSERT VERSION
+- **Return Type**: [gamemodes](https://github.com/SkriptDev/HySkript/wiki/types#gamemode)
+
 ## Held Item
 - **Description**:
   Get/set the item in the hotbar, utility or tool slot of a living entity.  

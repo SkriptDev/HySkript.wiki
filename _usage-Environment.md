@@ -95,7 +95,9 @@ env_zone3_mage_towers
 env_zone3_mineshafts
 env_zone3_mountains
 env_zone3_outlander
+env_zone3_outlander_village
 env_zone3_shores
+env_zone3_trork
 env_zone3_tundra
 env_zone4
 env_zone4_caves
@@ -103,11 +105,15 @@ env_zone4_caves_volcanic
 env_zone4_crucible
 env_zone4_dungeons
 env_zone4_encounters
+env_zone4_encounters_forest
 env_zone4_forests
 env_zone4_jungles
 env_zone4_mage_towers
 env_zone4_sewers
 env_zone4_shores
+env_zone4_villages
+env_zone4_villages_forests
+env_zone4_villages_swamp
 env_zone4_volcanoes
 env_zone4_wastes
 unknown

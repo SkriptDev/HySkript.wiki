@@ -913,6 +913,10 @@ sfx_skeleton_search_2
 sfx_skeleton_spawn_1
 sfx_skeleton_spawn_2
 sfx_skeleton_walk
+sfx_sleep_fail
+sfx_sleep_notification
+sfx_sleep_notification_loop
+sfx_sleep_success
 sfx_snake_alerted
 sfx_snake_death
 sfx_snake_hurt
