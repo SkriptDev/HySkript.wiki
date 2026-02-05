@@ -1,4 +1,4 @@
-Using the message expression, you can create fancy colourful messages.  
+Messages in Hytale support different formatting such as colours and translations. 
 
 # Translated Message:
 You can use message translations from the Hytale lang files.  
@@ -11,6 +11,7 @@ This would also support modded lang files.
 `set {_m} to translated message from "server.chat.playerMessage"`
 
 # Formatted Message:
+Using the formatted message expression, you can create fancy colourful messages. 
 HySkript uses [**TinyMessage**](https://github.com/Zoltus/TinyMessage) to format messages similarly to MiniMessage on PaperMC.
 
 ## Syntax:
