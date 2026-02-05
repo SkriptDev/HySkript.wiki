@@ -226,6 +226,7 @@ on player chat:
    - `context-item` returns a single [item](https://github.com/SkriptDev/HySkript/wiki/types#item)
    - `context-target-entity` returns a single [entity](https://github.com/SkriptDev/HySkript/wiki/types#entity)
    - `context-target-block` returns a single [vector3i](https://github.com/SkriptDev/HySkript/wiki/types#vector3i)
+   - `context-screen-point` returns a single [vector2f](https://github.com/SkriptDev/HySkript/wiki/types#vector2f)
    - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
 ## Player Mouse Motion
 - **Description**:
@@ -240,6 +241,7 @@ on player chat:
    - `context-item` returns a single [item](https://github.com/SkriptDev/HySkript/wiki/types#item)
    - `context-target-entity` returns a single [entity](https://github.com/SkriptDev/HySkript/wiki/types#entity)
    - `context-target-block` returns a single [vector3i](https://github.com/SkriptDev/HySkript/wiki/types#vector3i)
+   - `context-screen-point` returns a single [vector2f](https://github.com/SkriptDev/HySkript/wiki/types#vector2f)
    - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
 ## Player Place Block
 - **Description**:
@@ -336,8 +338,11 @@ on player place block:
 ## EvtAtTime
 - **Pattern**: `at %*time%`
 - **Cancellable**: false
-## EvtPeriodical
+## Periodical
+- **Description**:
+  Triggered every interval of a certain duration.  
 - **Pattern**: `every %*duration%`
+- **Since**: 1.0.0
 - **Cancellable**: false
 ## EvtWhen
 - **Pattern**: `when %=boolean%`

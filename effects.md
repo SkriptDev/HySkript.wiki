@@ -29,6 +29,20 @@ drop {_itemstack} at location of player with pickup delay 10 seconds
 drop {_i} at location of player with velocity vector3f(0,1,0) and with pickup delay 5 seconds
 ```
 - **Since**: 1.0.0
+## Apply Entity Effect
+- **Description**:
+  Apply an entity effect to an entity for a given duration.  
+  You have the option to extend or overwrite any current effect (Default will ignore).  
+  You can also apply an infinite effect, which will last forever.  
+- **Patterns**:
+   - `apply [entity[ ]effect] %entityEffect% to %livingEntities% for %duration% [to (extend|overwrite)]`
+   - `apply infinite [entity[ ]effect] %entityEffect% to %livingEntities%`
+- **Examples**:  
+```applescript
+apply freeze to player for 1 minute
+apply infinite entity effect freeze to all players
+```
+- **Since**: INSERT VERSION
 ## Kill Entity
 - **Description**:
   Kills the specified entities with an optional damage cause.  
@@ -93,6 +107,7 @@ on chat:
 ## Send Message
 - **Description**:
   Sends a message to a command sender such as a player or the console.  
+  See [Message Format](https://github.com/SkriptDev/HySkript/wiki/Tutorial-Message-Format) on the wikifor info about formatting messages.  
 - **Pattern**: `send [message[s]] %objects% [to %-messageReceivers%]`
 - **Examples**:  
 ```applescript
@@ -152,33 +167,64 @@ regenerate chunk at player's location
 - **Since**: 1.0.0
 ## EffAsync
 - **Pattern**: `async[hronous[ly]] [(do|execute)] <.+>`
-## EffChange
+## Change
+- **Description**:
+  Changes the value of an expression.  
 - **Patterns**:
    - `set %~objects% to %objects%`
    - `%~objects% = %objects%`
    - `add %objects% to %~objects%`
+   - `give %objects% to %~objects%`
    - `%~objects% += %objects%`
    - `remove %objects% from %~objects%`
    - `%~objects% -= %objects%`
    - `remove (all|every) %objects% from %~objects%`
    - `(delete|clear) %~objects%`
    - `reset %~objects%`
-## EffContinue
+- **Examples**:  
+```applescript
+set {_a} to 10
+add 5 to {_a}
+remove 3 from {_a}
+delete {_a}
+reset {_a}
+```
+- **Since**: 1.0.0
+## Continue Loop
+- **Description**:
+  Skips the current looped value and continues to the next one in the list, if it exists.  
 - **Pattern**: `continue [%*integer% loop[s]]`
-## EffDoIf
+- **Since**: 1.0.0
+## Do If
+- **Description**:
+  Runs this effect if a given condition succeeds.  
 - **Pattern**: `[(do|execute)] <.+?>[,] [only] if %=boolean%`
-## EffEscape
+- **Since**: 1.0.0
+## Escape
+- **Description**:
+  Skips the next given amount of lines and runs the code after.  
+  Note that lines that have more indentation than this one are not considered in the amount.  
 - **Pattern**: `escape %integer% [(level|line)[s]]`
-## EffExit
+- **Since**: 1.0.0
+## Exit
+- **Description**:
+  Exits the entire trigger, preventing all upcoming statements to not get triggered. There's also a possibility to only exit certain sections. If more sections are exited than the total amount of nested sections, the trigger will stop. Note that stopping loops also stops while-loops.  
 - **Patterns**:
    - `(exit|stop) [[the] trigger]`
    - `(exit|stop) [(a|the [current]|this)] (section|loop|condition[al])`
    - `(exit|stop) %*integer% (section|loop|condition[al])[s]`
    - `(exit|stop) (every|all [[of] the]) (section|loop|condition[al])[s]`
-## EffInlineCondition
+- **Since**: 1.0.0
+## Inline Condition
+- **Description**:
+  Runs the next line of this section if a condition is met.  
 - **Pattern**: `continue [only] if %=boolean%`
-## EffReturn
+- **Since**: 1.0.0
+## Return
+- **Description**:
+  Returns one or more values to a corresponding section, such as in a function.  
 - **Pattern**: `return %objects%`
+- **Since**: 1.0.0
 ## ExecExprListOperators
 - **Patterns**:
    - `extract [the] (last|first|%integer%(st|nd|rd|th)) element out [of] %objects%`

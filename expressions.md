@@ -1,6 +1,43 @@
 
 
 
+## Active Entity Effect - Duration
+- **Description**:
+  Returns the duration of an ActiveEntityEffect.  
+  You can get the initial duration or the remaining duration. Will default to remaining if not explicitly specified.  
+- **Patterns**:
+   - `%activeEntityEffects%'[s] [(remaining|initial)] effect duration`
+   - `[the] [(remaining|initial)] effect duration of %activeEntityEffects%`
+- **Examples**:  
+```applescript
+if remaining effect duration of {_effect} is less than 10 seconds:
+```
+- **Since**: INSERT VERSION
+- **Return Type**: [durations](https://github.com/SkriptDev/HySkript/wiki/types#duration)
+
+## Active Entity Effect - Entity Effect
+- **Description**:
+  Returns the EntityEffect of an ActiveEntityEffect.  
+- **Patterns**:
+   - `%activeEntityEffects%'[s] entity effect`
+   - `[the] entity effect of %activeEntityEffects%`
+- **Since**: INSERT VERSION
+- **Return Type**: [entityEffects](https://github.com/SkriptDev/HySkript/wiki/types#entity-effect)
+
+## Active Entity Effects
+- **Description**:
+  Returns all active effects of an entity.  
+  You can also remove an EntityEffect from this list or clear all effects at once.  
+- **Pattern**: `active entity effects of %livingEntities%`
+- **Examples**:  
+```applescript
+set {_a::*} to active entity effects of player
+remove freeze from active entity effects of player
+clear active entity effects of all players
+```
+- **Since**: INSERT VERSION
+- **Return Type**: [activeEntityEffects](https://github.com/SkriptDev/HySkript/wiki/types#active-entity-effect)
+
 ## Active Slot
 - **Description**:
   Get/set the active slot of a living entity.  
@@ -180,6 +217,7 @@ send "Hello Mr Console!" to console
 - **Since**: 1.0.0
 - **Return Type**: [commandSenders](https://github.com/SkriptDev/HySkript/wiki/types#command-sender)
 
+
 ## Distance Between Locations
 - **Description**:
   Returns the distance between two locations.  
@@ -190,6 +228,27 @@ set {_distance} to distance between player's location and location of target blo
 ```
 - **Since**: 1.0.0
 - **Return Type**: [number](https://github.com/SkriptDev/HySkript/wiki/types#number)
+
+## Entities in Radius/Cuboid
+- **Description**:
+  Get all entities within a radius around a location or within a cuboid.  
+  You can optionally include an NPCRole to filter the entities by type.  
+- **Patterns**:
+   - `[all] entities in radius %number% (around|of) %location%`
+   - `[all] entities of type[s] %npcroles% in radius %number% (around|of) %location%`
+   - `[all] entities within %location% and %location%`
+   - `[all] entities of type[s] %npcroles% within %location% and %location%`
+- **Examples**:  
+```applescript
+loop entities in radius 10 around player:
+	if npctype of loop-entity is sheep:
+		kill loop-entity
+loop entities of type cow in radius 5 around {_loc}:
+loop entities within {_loc1} and {_loc2}:
+loop entities of type sheep within {_loc1} and {_loc2}
+```
+- **Since**: INSERT VERSION
+- **Return Type**: [entities](https://github.com/SkriptDev/HySkript/wiki/types#entity)
 
 ## Entity Health
 - **Description**:
@@ -382,6 +441,7 @@ set {_loc} to location of context-player
   Create a new message from a string.  
   The translated option will use a translation key from the game's lang file instead of a raw string.  
   The formatted option will parse the string as a TinyMessage string.  
+  See [Message Format](https://github.com/SkriptDev/HySkript/wiki/Tutorial-Message-Format) on the wikifor more info.  
 - **Patterns**:
    - `[new] [raw] message [from] %string%`
    - `[new] translated message [from] %string%`
@@ -458,6 +518,12 @@ on player ready:
 ## Message Properties
 - **Description**:
   Get/set different properties of a message.  
+- **Patterns**:
+   - `bold [message] property of %message%`
+   - `italic [message] property of %message%`
+   - `monospace [message] property of %message%`
+   - `underlined [message] property of %message%`
+   - `markup enabled [message] property of %message%`
 - **Examples**:  
 ```applescript
 set bold property of {_msg} to true
@@ -495,6 +561,35 @@ set {_w} to name of world of player
 - **Since**: 1.0.0
 - **Return Type**: [strings](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
+## Player Permission Groups
+- **Description**:
+  Returns the permission groups of a player.  
+- **Pattern**: `permission group[s] of %players/playerRefs/uuids%`
+- **Examples**:  
+```applescript
+set {_groups::*} to permission groups of player
+add "some.group" to permission groups of player
+remove "some.group" from permission groups of player
+```
+- **Since**: INSERT VERSION
+- **Return Type**: [strings](https://github.com/SkriptDev/HySkript/wiki/types#string)
+
+## Player Permissions
+- **Description**:
+  Get/add/remove all permissions of a Player, PlayerRef, UUID or String (a group).  
+- **Patterns**:
+   - `[all] permissions of %players/playerRefs/uuids%`
+   - `[all] permissions of group[s] %strings%`
+- **Examples**:  
+```applescript
+loop all permissions of player:
+remove "some.perm" from permissions of player
+add "some.perm" to permissions of player
+add "some.perm" to permssions of group "some.group"
+```
+- **Since**: INSERT VERSION
+- **Return Type**: [strings](https://github.com/SkriptDev/HySkript/wiki/types#string)
+
 ## Player Respawn Locations
 - **Description**:
   Get the respawn locations of a player.  
@@ -510,6 +605,21 @@ teleport player to random element out of respawn locations of player in world of
 ```
 - **Since**: 1.0.0
 - **Return Type**: [locations](https://github.com/SkriptDev/HySkript/wiki/types#location)
+
+## Resolve Relative Position
+- **Description**:
+  Resolves a relative position to a location.  
+- **Pattern**: `resolve %relativePosition/relativeBlockPosition% for %location%`
+- **Examples**:  
+```applescript
+player command /LeTP <relative:relative_position:"Location to TP to">:
+	trigger:
+		set {_loc} to resolve {_relative} for location of player
+		teleport player to {_loc}
+# Typing '/letp ~ ~10 ~' would teleport you 10 blocks above your location
+```
+- **Since**: INSERT VERSION
+- **Return Type**: [location](https://github.com/SkriptDev/HySkript/wiki/types#location)
 
 ## Target Block of Player
 - **Description**:
@@ -667,13 +777,16 @@ if size of all players > 10:
 - **Since**: 1.0.0
 - **Return Type**: [numbers](https://github.com/SkriptDev/HySkript/wiki/types#number)
 
-## ExprArithmeticOperators
+## Arithmetic Operators
+- **Description**:
+  Performs arithmetic operations on two numbers.  
 - **Patterns**:
    - `%number%[ ]+[ ]%number%`
    - `%number%[ ]-[ ]%number%`
    - `%number%[ ]*[ ]%number%`
    - `%number%[ ]/[ ]%number%`
    - `%number%[ ]^[ ]%number%`
+- **Since**: 1.0.0
 - **Return Type**: [number](https://github.com/SkriptDev/HySkript/wiki/types#number)
 
 ## Boolean Operators
@@ -692,12 +805,18 @@ if not {_boolean}:
 - **Since**: 1.0.0
 - **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
 
-## ExprColorFromHex
+## Color from Hex
+- **Description**:
+  Creates a color from its hexadecimal value.  
 - **Pattern**: `[the] color (from|of) [the] hex[adecimal] [value] %string%`
+- **Since**: 1.0.0
 - **Return Type**: [color](https://github.com/SkriptDev/HySkript/wiki/types#color)
 
-## ExprColorFromRGB
+## Color from RGB
+- **Description**:
+  Creates a color from its RGB values.  
 - **Pattern**: `[the] color (from|of) [the] rgb[a] [value] %integers%`
+- **Since**: 1.0.0
 - **Return Type**: [color](https://github.com/SkriptDev/HySkript/wiki/types#color)
 
 ## Color Value
@@ -709,10 +828,13 @@ if not {_boolean}:
 - **Since**: 1.0.0
 - **Return Type**: [objects](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
-## ExprDateAgoLater
+## Date Ago/Later
+- **Description**:
+  Returns the date that is a certain duration ago or in the future.  
 - **Patterns**:
    - `%duration% (ago|in the past|before [the] [date] %date%)`
    - `%duration% (later|in the future|(from|after) [the] [date] %date%)`
+- **Since**: 1.0.0
 - **Return Type**: [date](https://github.com/SkriptDev/HySkript/wiki/types#date)
 
 ## Formatted Date
@@ -727,14 +849,20 @@ set {_time} to now formatted as "hh:mm:ss"
 - **Since**: 1.0.0
 - **Return Type**: [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
-## ExprDateFromUnix
+## Date from Unix
+- **Description**:
+  Returns the date corresponding to a given timestamp.  
 - **Pattern**: `[the] date (from|of) [the] [(1:unix)] timestamp %integer%`
+- **Since**: 1.0.0
 - **Return Type**: [date](https://github.com/SkriptDev/HySkript/wiki/types#date)
 
-## ExprDateInformation
+## Date Information
+- **Description**:
+  Gets information about a certain date.  
 - **Patterns**:
    - `[the] (year[s]|month[s]|day[s] (of|in) year|day[s] (of|in) month|day[s] (of|in) week|hour[s]|minute[s]|second[s]|milli[second][s]) (of|in) %date/time%`
    - `[the] (era|month|(weekday|day [(of|in) week])) [name] (of|in) [date] %date%`
+- **Since**: 1.0.0
 - **Return Type**: [object](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
 ## Current Date
@@ -754,26 +882,38 @@ set {_time} to now formatted as "hh:mm:ss"
 - **Since**: 1.0.0
 - **Return Type**: [numbers](https://github.com/SkriptDev/HySkript/wiki/types#number)
 
-## ExprDateTodayAt
+## Today At
+- **Description**:
+  Returns the date of today at a given time. If no time is specified, it will return the date of today at midnight.  
 - **Pattern**: `today [at %time%]`
+- **Since**: 1.0.0
 - **Return Type**: [date](https://github.com/SkriptDev/HySkript/wiki/types#date)
 
-## ExprDifference
+## Difference
+- **Description**:
+  Returns the difference between two values.  
 - **Pattern**: `[the] difference (between|of) %object% and %object%`
+- **Since**: 1.0.0
 - **Return Type**: [object](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
-## ExprDurationSinceUntil
+## Duration Since/Until
+- **Description**:
+  Gets the duration between the given date and the current date.  
 - **Patterns**:
    - `[the] (duration|time) [passed] since [date] %date%`
    - `[the] (duration|time) (until|till) [date] %date%`
+- **Since**: 1.0.0
 - **Return Type**: [duration](https://github.com/SkriptDev/HySkript/wiki/types#duration)
 
-## ExprElement
+## Element
+- **Description**:
+  Gets a certain element or multiple elements out of a list of objects.  
 - **Patterns**:
    - `([the] first|[the] last|[a] random|[the] %integer%(st|nd|rd|th)) element [out] of %objects%`
    - `[the] (first|last) %integer% elements [out] of %objects%`
    - `%integer% random elements [out] of %objects%`
    - `%objects%[%integer%]`
+- **Since**: 1.0.0
 - **Return Type**: [object](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
 
@@ -803,15 +943,21 @@ loop {_var::*}
 - **Since**: 1.0.0
 - **Return Type**: [object](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
-## ExprMutableList
+## Mutable List
+- **Description**:
+  Reverses, shuffles or sorts a list.  
 - **Patterns**:
    - `reverse[d] %objects%`
    - `shuffle[d] %objects%`
    - `sort[ed] %objects%`
+- **Since**: 1.0.0
 - **Return Type**: [objects](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
-## ExprParseAs
+## Parse As
+- **Description**:
+  Parses a string as a given type.  
 - **Pattern**: `%string% parsed as %*type% [(using format|formatted as) %string%]`
+- **Since**: 1.0.0
 - **Return Type**: [object](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
 ## Random Number
@@ -828,15 +974,20 @@ set {_random} to random number between 10.5 and 20.5
 - **Since**: 1.0.0
 - **Return Type**: [number](https://github.com/SkriptDev/HySkript/wiki/types#number)
 
-## ExprRange
+## Range
+- **Description**:
+  Returns a range of values between two endpoints.  
 - **Pattern**: `[the] range from %object% to %object%`
+- **Since**: 1.0.0
 - **Return Type**: [objects](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
 ## ExprSingleParameter
 - **Pattern**: `[the] (input|parameter)`
 - **Return Type**: [object](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
-## ExprStringCase
+## Cased String
+- **Description**:
+  Converts a string to a different case format.  
 - **Patterns**:
    - `%strings% in (upper|lower)[ ]case`
    - `(upper|lower)[ ]case %strings%`
@@ -852,72 +1003,87 @@ set {_random} to random number between 10.5 and 20.5
    - `%strings% in [(upper|lower|capital)[ ]]kebab[ ]case`
    - `[(upper|lower|capital)[ ]]kebab[ ]case %strings%`
    - `(reverse[d]|mirror[ed]) %string%`
+- **Since**: 1.0.0
 - **Return Type**: [strings](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
-## ExprStringCharAt
+## Character At
+- **Description**:
+  Returns the character(s) at a given position(s) in a string.  
 - **Pattern**: `[the] char[acter][s] at [(ind(ex[es]|ices)|pos[ition][s])] %integers% (of|in) %string%`
+- **Since**: 1.0.0
 - **Return Type**: [strings](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
-## ExprStringChars
+## Characters
+- **Description**:
+  Gets all uppercase, lowercase, digit, special or whitespace characters in a string.  
 - **Patterns**:
    - `[all [[of] the]] upper[ ]case char[acter]s in %strings%`
    - `[all [[of] the]] lower[ ]case char[acter]s in %strings%`
    - `[all [[of] the]] digit char[acter]s in %strings%`
    - `[all [[of] the]] special char[acter]s in %strings%`
    - `[all [[of] the]] [white[ ]]space char[acter]s in %strings%`
+- **Since**: 1.0.0
 - **Return Type**: [strings](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
-## ExprStringOccurrence
+## Occurrence
+- **Description**:
+  Returns the index of the first or last occurrence of a given string in a string.  
 - **Pattern**: `[the] (0:first|1:last) occurrence of %string% in %string%`
+- **Since**: 1.0.0
 - **Return Type**: [number](https://github.com/SkriptDev/HySkript/wiki/types#number)
 
-## ExprStringSplitJoin
+## Join/Split
+- **Description**:
+  Joins multiple strings together using a delimiter, splits a given string using a delimiter, or splits that string in multiple string of a certain length.  
 - **Patterns**:
    - `(concat[enate]|join) %strings% [(with|using|by) [[the] delimiter] %string%]`
    - `(split %string%|%string% split) (at|using|by) [[the] (delimiter|regex [pattern])] %string%`
    - `(split %string%|%string% split) (using|every) %integer% [char[acter][s]]`
+- **Since**: 1.0.0
 - **Return Type**: [strings](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
-## ExprSubstring
+## Substring
+- **Description**:
+  Extracts a part of a string.  
 - **Patterns**:
    - `[the] (part|sub[ ](text|string)) of %string% (between|from) [(ind(ex[es]|ices)|char[acter][s])] %integer% (and|to) [(index|char[acter])] %integer%`
    - `[the] (first|last) [%integer%] char[acter][s] (of|in) %string%`
    - `[the] %integer% (first|last) char[acter]s (of|in) %string%`
+- **Since**: 1.0.0
 - **Return Type**: [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
-## ExprTernary
+## Ternary
+- **Description**:
+  Returns the first object if the boolean is true, otherwise the second object.  
 - **Patterns**:
    - `%objects% if %=boolean%[,] (otherwise|else) %objects%`
    - `%=boolean% ? %objects% : %objects%`
+- **Since**: 1.0.0
 - **Return Type**: [objects](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
-## ExprUnaryMathFunctions
-- **Patterns**:
-   - `(abs %number%||%number%|)`
-   - `%number%!`
-   - `factorial of %number%`
-   - `(sqrt|square root of) %number%`
-   - `floor[ed] %number%`
-   - `ceil[(ing|ed)] %number%`
-   - `round[ed] %number%`
-   - `sin %number%`
-   - `cos %number%`
-   - `tan %number%`
-   - `asin %number%`
-   - `acos %number%`
-   - `atan %number%`
-   - `sinh %number%`
-   - `cosh %number%`
-   - `tanh %number%`
-   - `ln %number%`
-- **Return Type**: [number](https://github.com/SkriptDev/HySkript/wiki/types#number)
+## Type Values
+- **Description**:
+  Get all values of a certain type.  
+- **Pattern**: `[all] [type] values of %*type%`
+- **Examples**:  
+```applescript
+loop all type values of SomeType:
+```
+- **Since**: 1.0.0
+- **Return Type**: [objects](https://github.com/SkriptDev/HySkript/wiki/types#object)
 
-## ExprVariableIndices
+## Variable Indices
+- **Description**:
+  Returns all indices of a given list variable.  
 - **Pattern**: `[all [[of] the]] ind(exes|ices) of %^objects%`
+- **Since**: 1.0.0
 - **Return Type**: [strings](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
-## ExprWhether
+## Whether
+- **Description**:
+  A wrapper that turns a condition into a boolean expression than can be used anywhere.  
 - **Pattern**: `whether %~=boolean%`
+- **Since**: 1.0.0
 - **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
 
 ## LitFunctionParameter
@@ -933,9 +1099,12 @@ set {_random} to random number between 10.5 and 20.5
 - **Since**: 1.0.0
 - **Return Type**: [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
 
-## LitTimeConstants
+## Time Constants
+- **Description**:
+  Midnight, noon, and midday time constants, as well as the ability to use expressions like '12 o' clock' for literal usage.  
 - **Patterns**:
    - `(noon|midday|midnight)`
    - `%*integer% o'[ ]clock`
+- **Since**: ALPHA
 - **Return Type**: [time](https://github.com/SkriptDev/HySkript/wiki/types#time)
 

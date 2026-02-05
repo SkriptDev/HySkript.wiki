@@ -1,10 +1,13 @@
+## Active Entity Effect
+- **Description**:
+  Represents an active EntityEffect applied to an entity.  
+- **Since**: INSERT VERSION
+- **Can Be Serialized**: false
 ## Argument Type
 - **Description**:
   Represents the types of arguments that can be used in commands.  
 - **Usage**:  
-`
-bool, boolean, double, float, int, integer, npc_role, npcrole, player_ref, playerref, role, rotation, string, text, uuid, vector3f, vector3i, world
-`
+[Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Argument-Type)
 - **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Biome
@@ -258,6 +261,16 @@ coming soon
 [Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Projectile)
 - **Since**: 1.0.0
 - **Can Be Serialized**: false
+## Relative Block Position
+- **Description**:
+  Represents a block position relative to another block position.  
+- **Since**: INSERT VERSION
+- **Can Be Serialized**: false
+## Relative Position
+- **Description**:
+  Represents a position relative to another position.  
+- **Since**: INSERT VERSION
+- **Can Be Serialized**: false
 ## Resource Type
 - **Description**:
   Represents the types of resources in the game, such as woods and stones.  
@@ -299,6 +312,12 @@ set {_uuid} to uuid of {_player}
 ```
 - **Since**: 1.0.0
 - **Can Be Serialized**: true
+## Vector2f
+- **Description**:
+  Represents a vector in 2D space using floats.  
+  Often used for mouse position on screen.  
+- **Since**: INSERT VERSION
+- **Can Be Serialized**: false
 ## Vector3d
 - **Description**:
   Represents a vector in 3D space using doubles.  

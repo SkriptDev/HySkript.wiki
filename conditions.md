@@ -82,15 +82,21 @@ if {_list::*} contains player:
 ```
 - **Since**: 1.0.0
 - **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
-## CondExprDateCompare
+## Compare Date
+- **Description**:
+  Checks if a date is a certain duration before or after the current date.  
 - **Patterns**:
    - `%dates% (was|were)( more|(n't| not) less) than %duration% [ago]`
    - `%dates% (was|were)((n't| not) more| less) than %duration% [ago]`
+- **Since**: 1.0.0
 - **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
-## CondExprIsDivisible
+## Is Divisible
+- **Description**:
+  Checks if a number is divisible by another number.  
 - **Patterns**:
    - `%numbers% (is|are) divisible by %integer%`
    - `%numbers% (is|are)( not|n't) divisible by %integer%`
+- **Since**: 1.0.0
 - **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
 ## Is Empty
 - **Description**:
@@ -128,13 +134,19 @@ if {_var} is set:
 ```
 - **Since**: 1.0.0
 - **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
-## CondExprMatch
+## Match
+- **Description**:
+  Checks if the given strings match a certain regex expression.  
 - **Pattern**: `%strings% [(1:do[es](n't| not))] [(2:part[ial]ly)] match[es] %strings%`
+- **Since**: 1.0.0
 - **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
-## CondExprStartsEnds
+## Starts/Ends With
+- **Description**:
+  Checks if a given string starts or ends with a certain string.  
 - **Patterns**:
    - `%strings% (start|end)[s] with %strings%`
    - `%strings% do[es](n't| not) (start|end) with %strings%`
+- **Since**: 1.0.0
 - **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
 - **Return Type**: [objects](https://github.com/SkriptDev/HySkript/wiki/types#object)
 - **Return Type**: [strings](https://github.com/SkriptDev/HySkript/wiki/types#string)
