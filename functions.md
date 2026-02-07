@@ -18,17 +18,6 @@ set {_loc} to location(1, 100, 1, world of player)
 ```
 - **Since**: 1.0.0
 - **Return Type**: [location](https://github.com/SkriptDev/HySkript/wiki/types#location)
-## Mod
-- **Description**:
-  Returns the remainder of the division of the first number by the second one.  
-- **Pattern**: `mod(i:number, m:number)`
-- **Examples**:  
-```applescript
-set {_remainder} to mod(10, 3)
-if mod({_var}, 2) = 0:
-```
-- **Since**: 1.0.0
-- **Return Type**: [number](https://github.com/SkriptDev/HySkript/wiki/types#number)
 ## Vector3d
 - **Description**:
   Creates a vector3d with double coordinates.  
@@ -69,3 +58,14 @@ set {_world} to world("default")
 ```
 - **Since**: 1.0.0
 - **Return Type**: [world](https://github.com/SkriptDev/HySkript/wiki/types#world)
+## Mod
+- **Description**:
+  Returns the remainder of the division of the first number by the second one.  
+- **Pattern**: `mod(i:number, m:number)`
+- **Examples**:  
+```applescript
+set {_remainder} to mod(10, 3)
+if mod({_var}, 2) = 0:
+```
+- **Since**: 1.0.0
+- **Return Type**: [number](https://github.com/SkriptDev/HySkript/wiki/types#number)

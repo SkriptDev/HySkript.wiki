@@ -19,6 +19,7 @@
   - `Description` = The description for your command that will show in the commands gui (optional).  
   - `Permission` = The permission required to execute the command (optional).  
   - `Aliases` = A list of aliases for the command (optional).  
+  - `Trigger` = The code that will be executed when the command is executed (optional).  
 - **Patterns**:
    - `[global] command <.+>`
    - `player command <.+>`

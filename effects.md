@@ -14,6 +14,22 @@
 break target block of player with settings 0
 ```
 - **Since**: 1.0.0
+## Damage
+- **Description**:
+  Damages entities with a specified amount of damage.  
+- **Patterns**:
+   - `damage %entities% by %number%`
+   - `make %entity% damage %entities% by %number%`
+   - `damage %entities% by %number% with cause %damageCause%`
+   - `make %entity% damage %entities% by %number% with cause %damageCause%`
+- **Examples**:  
+```applescript
+damage player by 5
+make player damage {_e} by 5
+damage entities in radius 5 around player by 5 with cause Environmental
+make player damage {_e::*} by 5 with cause Environmental
+```
+- **Since**: 1.0.0
 ## Drop Item
 - **Description**:
   Drops the specified items.  
@@ -41,6 +57,20 @@ drop {_i} at location of player with velocity vector3f(0,1,0) and with pickup de
 ```applescript
 apply freeze to player for 1 minute
 apply infinite entity effect freeze to all players
+```
+- **Since**: 1.0.0
+## Perform Interaction
+- **Description**:
+  Performs a root interaction on an entity.  
+  If an InteractionType is not specified, the `primary` InteractionType will be performed.  
+- **Patterns**:
+   - `perform [root] interaction %rootinteraction% on %entity%`
+   - `perform [root] interaction %rootinteraction% on %entity% at %location%`
+   - `perform %interactiontype% [root] interaction %rootinteraction% on %entity%`
+   - `perform %interactiontype% [root] interaction %rootinteraction% on %entity% at %location%`
+- **Examples**:  
+```applescript
+perform interaction Shovel_Dig on player
 ```
 - **Since**: 1.0.0
 ## Kill Entity
@@ -100,9 +130,24 @@ on chat:
 ## Delay
 - **Description**:
   Delays the execution of the next statements for a specified duration.  
+  Allows for conditional delays based on a boolean condition.  
+  Supports execution in specific worlds and conditional.  
+  If the world is not provided, a world will be chosen based on the event used.  
 - **Patterns**:
    - `(wait|halt) [for] %duration%`
-   - `(wait|halt) (until|while) %=boolean% [for %*duration%]`
+   - `(wait|halt) in [world] %world% [for] %duration%`
+   - `(wait|halt) (until|while) %=boolean%`
+   - `(wait|halt) in [world] %world% (until|while) %=boolean%`
+- **Since**: 1.0.0
+## Execute Command
+- **Description**:
+  Execute a command as a player or console.  
+- **Pattern**: `execute %commandSenders% command %string%`
+- **Examples**:  
+```applescript
+execute player command "/inv clear"
+execute console command "/stop"
+```
 - **Since**: 1.0.0
 ## Send Message
 - **Description**:
@@ -112,6 +157,19 @@ on chat:
 - **Examples**:  
 ```applescript
 send "Welcome to the server" to player
+```
+- **Since**: 1.0.0
+## Send Title
+- **Description**:
+  Sends a title to players/worlds with an optional subtitle.  
+  The title can be major or minor, depending on the syntax used.  
+  Not sure what `major` is for, it doesn't seem to do anything different.  
+- **Patterns**:
+   - `send [(major)] title %string/message% to %players/playerRefs/worlds%`
+   - `send [(major)] title %string/message% with (subtitle|secondary title) %string/message% to %players/playerRefs/worlds%`
+- **Examples**:  
+```applescript
+send major title "Hello World!" to player
 ```
 - **Since**: 1.0.0
 ## Ban Player
@@ -143,6 +201,18 @@ unban player
 unban {_uuid}
 ```
 - **Since**: 1.0.0
+## Connect
+- **Description**:
+  Connects the specified players to another server.  
+  If port is excluded, it defaults to `5520` (Hytale's default port).  
+  See [PLAYER REFERRAL](https://support.hytale.com/hc/en-us/articles/45326769420827-Hytale-Server-Manual#multiserver-architecture) for more info.  
+- **Patterns**:
+   - `(connect|transfer|refer) %players/playerRefs% to %string%`
+   - `(connect|transfer|refer) %players/playerRefs% to %string% on port %number%`
+- **Examples**:  
+```applescript
+connect all players to "https://someserver.net"
+```
 ## Kick Player
 - **Description**:
   Kicks the specified players with an optional reason.  
@@ -163,6 +233,23 @@ kick all players
 - **Examples**:  
 ```applescript
 regenerate chunk at player's location
+```
+- **Since**: 1.0.0
+## Explosion
+> [!WARNING]
+> **This is an experimental feature!**  
+> Currently no sound/particles.
+- **Description**:
+  Creates an explosion at the specified location(s) with customizable block and entity damage radii.  
+- **Patterns**:
+   - `create explosion at %locations%`
+   - `create explosion with radius %number% at %locations%`
+   - `"create explosion with block radius %number% [and] with entity radius %number% at %locations%"`
+- **Examples**:  
+```applescript
+create explosion at {location}
+create explosion with radius 10 at {location}
+create explosion with block radius 10 and with entity radius 15 at {location}
 ```
 - **Since**: 1.0.0
 ## EffAsync

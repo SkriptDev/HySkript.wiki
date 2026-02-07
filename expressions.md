@@ -545,9 +545,9 @@ set monospace property of {_msg} to false
 - **Since**: 1.0.0
 - **Return Type**: [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
 
-## NPC Type of Entity
+## NPC Role of Entity
 - **Description**:
-  Returns the NPC type of an NPC entity.  
+  Get/set the NPC role of an NPC entity.  
 - **Patterns**:
    - `%entities%'[s] npc (type|role)`
    - `[the] npc (type|role) of %entities%`
@@ -555,6 +555,7 @@ set monospace property of {_msg} to false
 ```applescript
 set {_type} to npc type of target entity
 if npc type of {_entity} = sheep:
+set npc role of target entity of player to cow
 ```
 - **Since**: 1.0.0
 - **Return Type**: [npcroles](https://github.com/SkriptDev/HySkript/wiki/types#npc-role)

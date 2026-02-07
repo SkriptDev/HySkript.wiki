@@ -18,6 +18,7 @@ on entity damage:
    - `context-damage-amount` returns a single [float](https://github.com/SkriptDev/HySkript/wiki/types#float)
    - `context-damage-source` returns a single [damageSource](https://github.com/SkriptDev/HySkript/wiki/types#damage-source)
    - `context-damage-cause` returns a single [damageCause](https://github.com/SkriptDev/HySkript/wiki/types#damage-cause)
+   - `context-world` returns a single [world](https://github.com/SkriptDev/HySkript/wiki/types#world)
 ## Entity Death
 - **Description**:
   Called when an entity dies.  
@@ -47,6 +48,10 @@ on death of player:
    - `context-death-info` returns a single [damage](https://github.com/SkriptDev/HySkript/wiki/types#damage)
    - `context-lost-items` returns multiple [items](https://github.com/SkriptDev/HySkript/wiki/types#item)
    - `context-lost-itemstacks` returns multiple [itemStacks](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
+   - `context-show-death-menu` returns a single [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
+   - `context-death-message` returns a single [message](https://github.com/SkriptDev/HySkript/wiki/types#message)
+   - `context-death-message-string` returns a single [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
+   - `context-world` returns a single [world](https://github.com/SkriptDev/HySkript/wiki/types#world)
 ## Entity Interactively Pickup Item
 - **Description**:
   Called when picking up an item after interacting, such as clicking `F` on a block.  
@@ -61,6 +66,7 @@ on death of player:
    - `context-entity` returns a single [entity](https://github.com/SkriptDev/HySkript/wiki/types#entity)
    - `context-item-stack` returns a single [itemStack](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
    - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
+   - `context-world` returns a single [world](https://github.com/SkriptDev/HySkript/wiki/types#world)
 ## Entity Remove
 - **Description**:
   Called when an entity is removed from the world.  
@@ -85,6 +91,7 @@ on death of player:
 - **ContextValues**:
    - `context-entity` returns a single [entity](https://github.com/SkriptDev/HySkript/wiki/types#entity)
    - `context-item-container` returns a single [itemContainer](https://github.com/SkriptDev/HySkript/wiki/types#item-container)
+   - `context-world` returns a single [world](https://github.com/SkriptDev/HySkript/wiki/types#world)
 ## Player Add To World
 - **Description**:
   Called when a player joins a world.  
@@ -98,6 +105,10 @@ on player added to world:
 ```
 - **Since**: 1.0.0
 - **Cancellable**: false
+- **ContextValues**:
+   - `context-should-broadcast` returns a single [boolean](https://github.com/SkriptDev/HySkript/wiki/types#boolean)
+   - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
+   - `context-world` returns a single [world](https://github.com/SkriptDev/HySkript/wiki/types#world)
 ## Player Block Break
 - **Description**:
   Called when a player breaks a block.  
@@ -115,7 +126,6 @@ on player break block:
 - **Cancellable**: true
 - **ContextValues**:
    - `context-block` returns a single [block](https://github.com/SkriptDev/HySkript/wiki/types#block)
-   - `context-world` returns a single [world](https://github.com/SkriptDev/HySkript/wiki/types#world)
    - `context-blocktype` returns a single [blockType](https://github.com/SkriptDev/HySkript/wiki/types#blocktype)
    - `context-item-in-hand` returns a single [item](https://github.com/SkriptDev/HySkript/wiki/types#item)
    - `context-world` returns a single [world](https://github.com/SkriptDev/HySkript/wiki/types#world)
@@ -123,6 +133,7 @@ on player break block:
    - `context-item-in-hand` returns a single [item](https://github.com/SkriptDev/HySkript/wiki/types#item)
    - `context-itemstack-in-hand` returns a single [itemStack](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
    - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
+   - `context-world` returns a single [world](https://github.com/SkriptDev/HySkript/wiki/types#world)
 ## Player Change GameMode
 - **Description**:
   Called when a player's game-mode is changed.  
@@ -133,6 +144,7 @@ on player break block:
    - `context-game[(-| )]mode` returns a single [gamemode](https://github.com/SkriptDev/HySkript/wiki/types#gamemode)
    - `context-game[(-| )]mode` returns a single [gamemode](https://github.com/SkriptDev/HySkript/wiki/types#gamemode)
    - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
+   - `context-world` returns a single [world](https://github.com/SkriptDev/HySkript/wiki/types#world)
 ## Player Chat
 - **Description**:
   Event triggered when a player sends a message in chat.  
@@ -158,6 +170,29 @@ on player chat:
    - `context-format` returns a single [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
    - `context-sender` returns a single [playerRef](https://github.com/SkriptDev/HySkript/wiki/types#player-ref)
    - `context-playerref` returns a single [playerRef](https://github.com/SkriptDev/HySkript/wiki/types#player-ref)
+## Player Craft Recipe
+> [!WARNING]
+> **This is an experimental feature!**  
+> These events don't seem to be called right now, server issues?!?!
+- **Description**:
+  Called when a player crafts a recipe.  
+- **Patterns**:
+   - `[on] player craft recipe`
+   - `[on] pre player craft recipe`
+   - `[on] post player craft recipe`
+- **Examples**:  
+```applescript
+on player craft recipe:
+	if context-recipe-id = "Salvage_Rock_Lime_Cobble":
+		cancel event
+```
+- **Since**: 1.0.0
+- **Cancellable**: true
+- **ContextValues**:
+   - `context-quantity` returns a single [integer](https://github.com/SkriptDev/HySkript/wiki/types#integer)
+   - `context-recipe` returns a single [craftingrecipe](https://github.com/SkriptDev/HySkript/wiki/types#crafting-recipe)
+   - `context-recipe-id` returns a single [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
+   - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
 ## Block Damage
 - **Description**:
   Called when a block is damaged by a player.  
@@ -173,9 +208,24 @@ on player chat:
    - `context-damage` returns a single [number](https://github.com/SkriptDev/HySkript/wiki/types#number)
    - `context-current-damage` returns a single [number](https://github.com/SkriptDev/HySkript/wiki/types#number)
    - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
+   - `context-world` returns a single [world](https://github.com/SkriptDev/HySkript/wiki/types#world)
+## Player Discover Zone
+> [!WARNING]
+> **This is an experimental feature!**  
+> This event doesn't seem to be called right now, server issues?!?!
+- **Description**:
+  Called when a player discovers a zone.  
+- **Pattern**: `[on] player discover zone`
+- **Since**: 1.0.0
+- **Cancellable**: false
+- **ContextValues**:
+   - `context-zone-name` returns a single [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
+   - `context-region-name` returns a single [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
+   - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
+   - `context-world` returns a single [world](https://github.com/SkriptDev/HySkript/wiki/types#world)
 ## Player Drain From World
 - **Description**:
-  Really not sure...  
+  Called when a world is unloaded and players are  moved out of it.  
 - **Patterns**:
    - `[on] drain player from world`
    - `[on] player drained from world`
@@ -197,6 +247,7 @@ on player chat:
    - `context-dropped-item` returns a single [item](https://github.com/SkriptDev/HySkript/wiki/types#item)
    - `context-dropped-itemstack` returns a single [itemStack](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
    - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
+   - `context-world` returns a single [world](https://github.com/SkriptDev/HySkript/wiki/types#world)
 ## Player Drop Item Request
 - **Description**:
   Called when a player tries to drops an item.  
@@ -213,6 +264,7 @@ on player chat:
    - `context-item` returns a single [item](https://github.com/SkriptDev/HySkript/wiki/types#item)
    - `context-itemstack` returns a single [itemStack](https://github.com/SkriptDev/HySkript/wiki/types#item-stack)
    - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
+   - `context-world` returns a single [world](https://github.com/SkriptDev/HySkript/wiki/types#world)
 ## Player Join/Quit
 - **Description**:
   Events triggered when a player joins or quits the server.  
@@ -279,6 +331,7 @@ on player place block:
    - `context-blocktype` returns a single [blockType](https://github.com/SkriptDev/HySkript/wiki/types#blocktype)
    - `context-block` returns a single [block](https://github.com/SkriptDev/HySkript/wiki/types#block)
    - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
+   - `context-world` returns a single [world](https://github.com/SkriptDev/HySkript/wiki/types#world)
 ## Player Setup Connect
 - **Description**:
   Called when a player is connecting to the server.  
@@ -320,6 +373,8 @@ on player place block:
    - `context-interaction-type` returns a single [interactiontype](https://github.com/SkriptDev/HySkript/wiki/types#interaction-type)
    - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
    - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
+   - `context-world` returns a single [world](https://github.com/SkriptDev/HySkript/wiki/types#world)
+   - `context-world` returns a single [world](https://github.com/SkriptDev/HySkript/wiki/types#world)
 ## Server Boot
 - **Description**:
   Called when the server is starting up.  
@@ -345,8 +400,13 @@ on player place block:
 - **Cancellable**: false
 - **ContextValues**:
    - `context-player` returns a single [player](https://github.com/SkriptDev/HySkript/wiki/types#player)
-   - `context-sender` returns a single [commandSender](https://github.com/SkriptDev/HySkript/wiki/types#command-sender)
    - `context-world` returns a single [world](https://github.com/SkriptDev/HySkript/wiki/types#world)
+   - `context-world` returns a single [world](https://github.com/SkriptDev/HySkript/wiki/types#world)
+   - `context-sender` returns a single [commandSender](https://github.com/SkriptDev/HySkript/wiki/types#command-sender)
+   - `context-sender` returns a single [commandSender](https://github.com/SkriptDev/HySkript/wiki/types#command-sender)
+   - `context-sender` returns a single [commandSender](https://github.com/SkriptDev/HySkript/wiki/types#command-sender)
+   - `context-command` returns a single [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
+   - `context-command` returns a single [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
    - `context-command` returns a single [string](https://github.com/SkriptDev/HySkript/wiki/types#string)
 ## EvtAtTime
 - **Pattern**: `at %*time%`

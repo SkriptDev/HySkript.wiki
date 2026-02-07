@@ -43,6 +43,25 @@ execute in world of player:
    - `sound-category` = The category of the sound ([optional] default: ambient).  
 - **Pattern**: `play sound %soundevent%`
 - **Since**: 1.0.0
+## Send Notification
+- **Description**:
+  Send a notification to players, worlds, or the universe.  
+  **Entries**:  
+  - `secondary-message`: Optional secondary message to display in the notification.  
+  - `itemstack`: Optional itemstack to display in the notification.  
+  - `icon`: Optional icon to display in the notification.  
+  - `style`: Optional style to use for the notification.  
+  **NOTE**: Regarding ItemStacks, if you send multiple notifications with the same ItemStack, the client will stack them and just keep adding quantity.  
+- **Pattern**: `send notification %string/message% [to %players/playerRefs/worlds%]`
+- **Examples**:  
+```applescript
+send notification "Hello Player!" to player:
+	itemstack: itemstack of ingredient_stick
+send notification "You better be careful!!!" to world of player:
+	itemstack: itemstack of deco_fire
+	style: danger
+```
+- **Since**: 1.0.0
 ## Spawn NPC
 - **Description**:
   Spawn an npc at a location.  

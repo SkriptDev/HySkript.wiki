@@ -13,10 +13,6 @@
 ## Biome
 - **Description**:
   Represents the types of biomes in the game.  
-  This type is auto-generated with values from Hytale.  
-  Currently generated with Hytale Server version `2026.02.05-bd949ff90 (pre-release)`.  
-- **Usage**:  
-[Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Biome)
 - **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Block
@@ -27,19 +23,11 @@
 ## Block Group
 - **Description**:
   Represents the groups of blocks in the game.  
-  This type is auto-generated with values from Hytale.  
-  Currently generated with Hytale Server version `2026.02.05-bd949ff90 (pre-release)`.  
-- **Usage**:  
-[Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Block-Group)
 - **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## BlockType
 - **Description**:
   Represents the types of blocks in the game.  
-  This type is auto-generated with values from Hytale.  
-  Currently generated with Hytale Server version `2026.02.05-bd949ff90 (pre-release)`.  
-- **Usage**:  
-[Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-BlockType)
 - **Examples**:  
 ```applescript
 set {_block} to blocktype of block at player
@@ -59,10 +47,6 @@ set {_block} to blocktype of block at player
 ## Crafting Recipe
 - **Description**:
   Represents the crafting recipes in the game.  
-  This type is auto-generated with values from Hytale.  
-  Currently generated with Hytale Server version `2026.02.05-bd949ff90 (pre-release)`.  
-- **Usage**:  
-[Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Crafting-Recipe)
 - **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Damage
@@ -73,12 +57,6 @@ set {_block} to blocktype of block at player
 ## Damage Cause
 - **Description**:
   Represents the types of damage that can be caused to entities.  
-  This type is auto-generated with values from Hytale.  
-  Currently generated with Hytale Server version `2026.02.05-bd949ff90 (pre-release)`.  
-- **Usage**:  
-`
-bludgeoning, command, drowning, elemental, environment, environmental, fall, fire, ice, outofworld, physical, poison, projectile, slashing, suffocation
-`
 - **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Damage Source
@@ -97,47 +75,27 @@ above, below, down, down from, east, north, south, up, up from, west
 - **Can Be Serialized**: false
 ## Entity
 - **Description**:
-  Represents any entity in the game, including players and mobs.  
+  Represents any Entity in the game, including Players and NPCs.  
 - **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Entity Effect
 - **Description**:
   Represents the types of effects that can be applied to entities.  
-  This type is auto-generated with values from Hytale.  
-  Currently generated with Hytale Server version `2026.02.05-bd949ff90 (pre-release)`.  
-- **Usage**:  
-[Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Entity-Effect)
 - **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Entity Stat Type
 - **Description**:
   Represents the types of stats that can be applied to entities.  
-  This type is auto-generated with values from Hytale.  
-  Currently generated with Hytale Server version `2026.02.05-bd949ff90 (pre-release)`.  
-- **Usage**:  
-`
-ammo, deployablepreview, glidingactive, health, immunity, magiccharges, mana, oxygen, signaturecharges, signatureenergy, stamina, staminaregendelay, unknown
-`
 - **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Environment
 - **Description**:
   Represents the types of environments in the game.  
-  This type is auto-generated with values from Hytale.  
-  Currently generated with Hytale Server version `2026.02.05-bd949ff90 (pre-release)`.  
-- **Usage**:  
-[Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Environment)
 - **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Fluid
 - **Description**:
   Represents the types of fluids in the game.  
-  This type is auto-generated with values from Hytale.  
-  Currently generated with Hytale Server version `2026.02.05-bd949ff90 (pre-release)`.  
-- **Usage**:  
-`
-empty, fire, lava, lava_source, poison, poison_source, slime, slime_red, slime_red_source, slime_source, tar, tar_source, unknown, water, water_finite, water_source
-`
 - **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## GameMode
@@ -145,17 +103,13 @@ empty, fire, lava, lava_source, poison, poison_source, slime, slime_red, slime_r
   Represents a game mode.  
 - **Usage**:  
 `
-Adventure, Creative
+adventure, creative
 `
 - **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Interaction
 - **Description**:
   Represents the types of interactions that can be performed by entities.  
-  This type is auto-generated with values from Hytale.  
-  Currently generated with Hytale Server version `2026.02.05-bd949ff90 (pre-release)`.  
-- **Usage**:  
-[Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Interaction)
 - **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Interaction Type
@@ -175,17 +129,13 @@ Adventure, Creative
   Represents the types of actions that can be performed in an inventory.  
 - **Usage**:  
 `
-PutAll, QuickStack, Sort, TakeAll
+putall, quickstack, sort, takeall
 `
 - **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Item
 - **Description**:
   Represents the types of items in the game.  
-  This type is auto-generated with values from Hytale.  
-  Currently generated with Hytale Server version `2026.02.05-bd949ff90 (pre-release)`.  
-- **Usage**:  
-[Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Item)
 - **Examples**:  
 ```applescript
 set {_i} to itemstack of Food_Fish_Grilled
@@ -235,6 +185,15 @@ set {_i} to itemstack of Food_Fish_Grilled
   Represents a receiver of messages such as a player or the console.  
 - **Since**: 1.0.0
 - **Can Be Serialized**: false
+## Notification Style
+- **Description**:
+  Represents the style of a notification sent to players.  
+- **Usage**:  
+`
+danger, default, success, warning
+`
+- **Since**: 1.0.0
+- **Can Be Serialized**: false
 ## NPC Entity
 - **Description**:
   Represents an NPC entity in the game.  
@@ -264,10 +223,6 @@ coming soon
 ## Projectile
 - **Description**:
   Represents the types of projectiles in the game.  
-  This type is auto-generated with values from Hytale.  
-  Currently generated with Hytale Server version `2026.02.05-bd949ff90 (pre-release)`.  
-- **Usage**:  
-[Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Projectile)
 - **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Relative Block Position
@@ -283,10 +238,11 @@ coming soon
 ## Resource Type
 - **Description**:
   Represents the types of resources in the game, such as woods and stones.  
-  This type is auto-generated with values from Hytale.  
-  Currently generated with Hytale Server version `2026.02.05-bd949ff90 (pre-release)`.  
-- **Usage**:  
-[Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Resource-Type)
+- **Since**: 1.0.0
+- **Can Be Serialized**: false
+## Interaction - Root
+- **Description**:
+  Represents the types of root interactions that can be performed by entities.  
 - **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Server
@@ -299,17 +255,13 @@ coming soon
   Represents a sound category.  
 - **Usage**:  
 `
-Ambient, Music, SFX, UI
+ambient, music, sfx, ui
 `
 - **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## Sound Event
 - **Description**:
   Represents the types of sounds in the game.  
-  This type is auto-generated with values from Hytale.  
-  Currently generated with Hytale Server version `2026.02.05-bd949ff90 (pre-release)`.  
-- **Usage**:  
-[Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Sound-Event)
 - **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## UUID
@@ -348,10 +300,6 @@ set {_uuid} to uuid of {_player}
 ## Weather
 - **Description**:
   Represents the types of weather in the game.  
-  This type is auto-generated with values from Hytale.  
-  Currently generated with Hytale Server version `2026.02.05-bd949ff90 (pre-release)`.  
-- **Usage**:  
-[Click Here](https://github.com/SkriptDev/HySkript/wiki/_usage-Weather)
 - **Since**: 1.0.0
 - **Can Be Serialized**: false
 ## World
