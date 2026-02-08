@@ -1,19 +1,8 @@
 Welcome to the HySkript wiki!
 
-> [!IMPORTANT]
-> These docs have very little details due to the base skript-parser being undocumented.  
-> More docs will be added soon™️ 
-
 ## Syntax Docs:
-- [Types](https://github.com/SkriptDev/HySkript/wiki/types)
-- [Structures](https://github.com/SkriptDev/HySkript/wiki/structures)
-- [Events](https://github.com/SkriptDev/HySkript/wiki/events)
-- [Effects](https://github.com/SkriptDev/HySkript/wiki/effects)
-- [Expressions](https://github.com/SkriptDev/HySkript/wiki/expressions)
-- [Expression Effects](https://github.com/SkriptDev/HySkript/wiki/effect-expressions)
-- [Conditions](https://github.com/SkriptDev/HySkript/wiki/conditions)
-- [Sections](https://github.com/SkriptDev/HySkript/wiki/sections)
-- [Functions](https://github.com/SkriptDev/HySkript/wiki/functions)
+Available on SkriptHub:  
+[![SkriptHubViewTheDocs](http://skripthub.net/static/addon/ViewTheDocsButton.png)](https://skripthub.net/hyskript/docs/?addon=HySkript)
 
 ## Tutorials:
 - [Commands](https://github.com/SkriptDev/HySkript/wiki/Tutorial-Commands)
