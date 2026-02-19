@@ -45,3 +45,8 @@ For example the change effect, it will allow you to modify something such as a v
 Expressions are bits of code that will return something and often times will let you change something.  
 For example, the held item expression `held item of player` will return the ItemStack the player is holding in their hand.  
 This has a changer which allows you to change the item in their hand to another item.  
+
+## Conditions:  
+Conditions are essentially expressions that return a boolean value.  
+They also sometimes have changers.  
+The can be used in the condition section which allows you to execute code only if a specific requirement (condition) is met.
