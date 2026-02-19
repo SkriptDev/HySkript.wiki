@@ -5,9 +5,13 @@
 Are you new to HySkript and don't know where to start?  
 Well you've come to the right place.
 
-## Files:
-Scripts are written in a text file with the file extension `.sk`  
-Simply create a new text file in your scripts folder, rename it to include the sk extension, such as `test.sk`, and you're ready to start scripting.
+## Creating a Script File:
+Scripts are written in a text file with the file extension `.sk`.  
+Scripts will go in the `mods/skript_HySkript/scripts/` directory.
+Simply create a new text file in your scripts folder, rename it to include the sk extension, such as `test.sk`, and you're ready to start scripting.  
+The scripts folder also supports scripts in sub directories.  
+**Note**: Scripts/folders starting with `-` will be disabled. Ex: `-my_script.sk` will not load.
+
 
 ## Basic Structure:
 A script is broken down into pieces, and the top level piece will always be a structure (such as a command or function) or an event.  
