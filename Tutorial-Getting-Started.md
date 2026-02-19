@@ -22,7 +22,8 @@ And you can reload a single script: `/sk reload my_script`
 
 # Basic Structure:
 A script is broken down into pieces, and the top level piece will always be a structure (such as a command or function) or an event.  
-From here we can use effects (syntax that will do something), conditions (syntax that will check something) and expressions (syntax that can get/modify something).
+From here we can use effects (syntax that will do something), conditions (syntax that will check something) and expressions (syntax that can get/modify something).  
+Check out the [**Commands Tutorial**](https://github.com/SkriptDev/HySkript/wiki/Tutorial-Commands) and [**Functions Tutorial**](https://github.com/SkriptDev/HySkript/wiki/Tutorial-Functions) for more detailed descriptions.
 
 ## Types:
 Types represent different object types in HySkript, such as Number, Player, World.  
