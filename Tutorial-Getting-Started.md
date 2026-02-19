@@ -12,6 +12,12 @@ Simply create a new text file in your scripts folder, rename it to include the s
 The scripts folder also supports scripts in sub directories.  
 **Note**: Scripts/folders starting with `-` will be disabled. Ex: `-my_script.sk` will not load.
 
+## Reloading Scripts:
+Scripts can be reloaded during server runtime.  
+Simply use the `/sk reload` command.  
+You can reload all scripts: `/sk reload scripts`  
+And you can reload a single script: `/sk reload my_script`
+
 
 ## Basic Structure:
 A script is broken down into pieces, and the top level piece will always be a structure (such as a command or function) or an event.  
