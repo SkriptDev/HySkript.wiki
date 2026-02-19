@@ -5,6 +5,7 @@ Available on SkriptHub:
 [![SkriptHubViewTheDocs](http://skripthub.net/static/addon/ViewTheDocsButton.png)](https://skripthub.net/hyskript/docs/?addon=HySkript)
 
 ## Tutorials:
+- [Getting Started](https://github.com/SkriptDev/HySkript/wiki/Tutorial-Getting-Started)  
 - [Commands](https://github.com/SkriptDev/HySkript/wiki/Tutorial-Commands)
 - [Functions](https://github.com/SkriptDev/HySkript/wiki/Tutorial-Functions)
 - [Message Format](https://github.com/SkriptDev/HySkript/wiki/Tutorial-Message-Format)
