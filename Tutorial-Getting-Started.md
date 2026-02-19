@@ -5,6 +5,7 @@
 Are you new to HySkript and don't know where to start?  
 Well you've come to the right place.
 
+# Setup:
 ## Creating a Script File:
 Scripts are written in a text file with the file extension `.sk`.  
 Scripts will go in the `mods/skript_HySkript/scripts/` directory.
@@ -19,7 +20,7 @@ You can reload all scripts: `/sk reload scripts`
 And you can reload a single script: `/sk reload my_script`
 
 
-## Basic Structure:
+# Basic Structure:
 A script is broken down into pieces, and the top level piece will always be a structure (such as a command or function) or an event.  
 From here we can use effects (syntax that will do something), conditions (syntax that will check something) and expressions (syntax that can get/modify something).
 
@@ -37,5 +38,10 @@ When the event is triggered by the game, your code within this structure will be
 ## Sections:
 
 ## Effects:
+Effects are lines of code that will do/execute something.  
+For example the change effect, it will allow you to modify something such as a variable or an expression.  
 
 ## Expressions:
+Expressions are bits of code that will return something and often times will let you change something.  
+For example, the held item expression `held item of player` will return the ItemStack the player is holding in their hand.  
+This has a changer which allows you to change the item in their hand to another item.  
